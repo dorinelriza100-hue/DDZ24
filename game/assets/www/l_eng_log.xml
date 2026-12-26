@@ -1,0 +1,1153 @@
+<?xml version="1.0" ?>
+
+<list>
+
+<!--Player phrases-->
+
+<text>
+	<id>0</id>
+	<name></name>
+</text>
+
+<text>
+	<id>1</id>
+	<name>I'm no longer bleeding.</name>
+</text>
+
+<text>
+	<id>2</id>
+	<name>I feel healthy.</name>
+</text>
+
+<text>
+	<id>3</id>
+	<name>I can feel blood dripping.</name>
+</text>
+
+<text>
+	<id>4</id>
+	<name>I'm freezing.</name>
+</text>
+
+<text>
+	<id>5</id>
+	<name>I'm dying of starvation.</name>
+</text>
+
+<text>
+	<id>6</id>
+	<name>I'm dying of dehydration.</name>
+</text>
+
+<text>
+	<id>7</id>
+	<name>I found something in this trunk.</name>
+</text>
+
+<text>
+	<id>8</id>
+	<name>There is nothing in this trunk.</name>
+</text>
+
+<!--Player phrase: when no ammo for reloading-->
+<text>
+	<id>9</id>
+	<name>No more ammo.</name>
+</text>
+<!--Player phrase: when ranged weapon is empited-->
+<text>
+	<id>10</id>
+	<name>Mag empty.</name>
+</text>
+
+<text>
+	<id>11</id>
+	<name>Weapon ruined!</name>
+</text>
+
+<text>
+	<id>12</id>
+	<name>There's no water in this pump.</name>
+</text>
+
+<text>
+	<id>13</id>
+	<name>I don't want to drink.</name>
+</text>
+
+<text>
+	<id>14</id>
+	<name>I've eaten a raw steak.</name>
+</text>
+
+<text>
+	<id>15</id>
+	<name>I need a water pump for that.</name>
+</text>
+
+<text>
+	<id>16</id>
+	<name>I've filled it with a waterpump.</name>
+</text>
+
+<text>
+	<id>17</id>
+	<name>I've eaten </name>
+</text>
+
+<text>
+	<id>18</id>
+	<name>I've drunk </name>
+</text>
+
+<text>
+	<id>19</id>
+	<name>I've used </name>
+</text>
+
+<text>
+	<id>32</id>
+	<name>Weapon fully loaded.</name>
+</text>
+
+<text>
+	<id>33</id>
+	<name>Ammo loaded.</name>
+</text>
+
+<!--Player phrase: when trying to load wrong ammo-->
+<text>
+	<id>34</id>
+	<name>It doesn't fit there.</name>
+</text>
+
+<text>
+	<id>35</id>
+	<name>I've applied bandage.</name>
+</text>
+
+<text>
+	<id>36</id>
+	<name>I'm not bleeding.</name>
+</text>
+
+<text>
+	<id>37</id>
+	<name>Blood transfusion completed.</name>
+</text>
+
+<!--Player phrase: when trying to load battery to nvg/headlamp-->
+<text>
+	<id>38</id>
+	<name>Battery installed.</name>
+</text>
+
+<text>
+	<id>39</id>
+	<name>I need a headlamp or NVG.</name>
+</text>
+
+<text>
+	<id>40</id>
+	<name>I need a fireplace kit on the ground to ignite.</name>
+</text>
+
+<text>
+	<id>41</id>
+	<name>I've drunk whiskey.</name>
+</text>
+
+<text>
+	<id>42</id>
+	<name>Saline transfusion complete.</name>
+</text>
+
+<text>
+	<id>43</id>
+	<name>I've eaten vitamins.</name>
+</text>
+
+<text>
+	<id>44</id>
+	<name>Weapon ruined.</name>
+</text>
+
+<text>
+	<id>45</id>
+	<name>Weapon cleaned.</name>
+</text>
+
+<text>
+	<id>46</id>
+	<name>I've eaten tetracycline.</name>
+</text>
+
+<text>
+	<id>47</id>
+	<name>Vehicle fueled.</name>
+</text>
+
+<text>
+	<id>48</id>
+	<name>I need a drivable vehicle for that.</name>
+</text>
+
+<text>
+	<id>49</id>
+	<name>Bottle empty.</name>
+</text>
+
+<text>
+	<id>50</id>
+	<name>I've drunk from the water bottle.</name>
+</text>
+
+<text>
+	<id>51</id>
+	<name>Canteen empty.</name>
+</text>
+
+<text>
+	<id>52</id>
+	<name>I've drunk from the canteen.</name>
+</text>
+
+<text>
+	<id>53</id>
+	<name>Landmine planted.</name>
+</text>
+
+<text>
+	<id>54</id>
+	<name>Beartrap planted.</name>
+</text>
+
+<text>
+	<id>55</id>
+	<name>Vehicle repaired.</name>
+</text>
+
+<text>
+	<id>56</id>
+	<name>I've cooked a steak.</name>
+</text>
+
+<text>
+	<id>57</id>
+	<name>I need an active fireplace for that.</name>
+</text>
+
+<text>
+	<id>58</id>
+	<name>I've eaten cooked steak.</name>
+</text>
+
+<text>
+	<id>59</id>
+	<name>I've drunk a Nuko Cola. Feels great!</name>
+</text>
+
+<text>
+	<id>60</id>
+	<name>Prey skinned.</name>
+</text>
+
+<text>
+	<id>61</id>
+	<name>Nothing to flay.</name>
+</text>
+
+<text>
+	<id>62</id>
+	<name>No free slots.</name>
+</text>
+
+<text>
+	<id>63</id>
+	<name>Knife ruined.</name>
+</text>
+
+<text>
+	<id>64</id>
+	<name>I need more wooden sticks for that.</name>
+</text>
+
+<text>
+	<id>65</id>
+	<name>Headlamp ruined.</name>
+</text>
+
+<text>
+	<id>66</id>
+	<name>NVG ruined.</name>
+</text>
+
+<text>
+	<id>67</id>
+	<name>I've drunk Kvas.</name>
+</text>
+
+<text>
+	<id>68</id>
+	<name>It requires a pickaxe, pitchfork or shovel.</name>
+</text>
+
+<text>
+	<id>69</id>
+	<name>Not possible to plant here.</name>
+</text>
+
+<text>
+	<id>70</id>
+	<name>Planted.</name>
+</text>
+
+<text>
+	<id>71</id>
+	<name>Deployed.</name>
+</text>
+
+<text>
+	<id>72</id>
+	<name>I need a knife to flay prey.</name>
+</text>
+
+<!-- When trying to switch to firearm and you dont have any  -->
+<text>
+	<id>73</id>
+	<name>I have no ranged weapon.</name>
+</text>
+
+<text>
+	<id>74</id>
+	<name>Tap where to throw the flare.</name>
+</text>
+
+<text>
+	<id>75</id>
+	<name>Tap where to throw the grenade.</name>
+</text>
+
+<text>
+	<id>76</id>
+	<name>It's already full.</name>
+</text>
+
+<text>
+	<id>77</id>
+	<name>I've drunk from the water pump.</name>
+</text>
+
+<text>
+	<id>78</id>
+	<name>I want to eat something.</name>
+</text>
+
+<text>
+	<id>79</id>
+	<name>I want to drink something.</name>
+</text>
+
+<text>
+	<id>80</id>
+	<name>It's pretty cold.</name>
+</text>
+
+<text>
+	<id>81</id>
+	<name>I'm cooling off.</name>
+</text>
+
+<text>
+	<id>82</id>
+	<name>I'm warming up.</name>
+</text>
+
+<text>
+	<id>83</id>
+	<name>I need more battery charge.</name>
+</text>
+
+<text>
+	<id>84</id>
+	<name>Looks like there are no military crashes nearby.</name>
+</text>
+
+<text>
+	<id>85</id>
+	<name>Looks like a military crash site is nearby.</name>
+</text>
+
+<!-- Friend bots phrase: on health lower than 50%  -->
+<text>
+	<id>100</id>
+	<name>Damn, I'm seriously wounded.</name>
+</text>
+
+<!-- Friend bots phrases: when player get into house, bot starts patroling entrance  -->
+<text>
+	<id>101</id>
+	<name>Ok, I'm on the watch.</name>
+</text>
+
+<text>
+	<id>102</id>
+	<name>I will cover while you loot.</name>
+</text>
+
+<!-- Friend bots phrase: when player gets on firing line -->
+<text>
+	<id>103</id>
+	<name>You're blocking the target!</name>
+</text>
+
+<!-- Friend bots phrase: on health lower than 50%  -->
+<text>
+	<id>104</id>
+	<name>Hey! Let's team up!</name>
+</text>
+
+<!-- Enemy Melee bot phrases on getting hit from firearm-->
+<text>
+	<id>105</id>
+	<name>Unfair!</name>
+</text>
+
+<text>
+	<id>106</id>
+	<name>Damn, he has a gun!</name>
+</text>
+
+<text>
+	<id>107</id>
+	<name>Shit!</name>
+</text>
+
+<!-- Enemy Bot with firearm when spots player -->
+<text>
+	<id>108</id>
+	<name>Get over here!</name>
+</text>
+
+<text>
+	<id>109</id>
+	<name>Eat this!</name>
+</text>
+
+<text>
+	<id>110</id>
+	<name>I see you!</name>
+</text>
+
+<text>
+	<id>111</id>
+	<name>Get over here!</name>
+</text>
+
+<text>
+	<id>112</id>
+	<name>He's here!</name>
+</text>
+
+<!-- Additional player phrases -->
+
+<text>
+	<id>125</id>
+	<name>I’m friendly.</name>
+</text>
+
+<text>
+	<id>126</id>
+	<name>Good.</name>
+</text>
+
+<text>
+	<id>127</id>
+	<name>Thanks for repairing the boat for us.</name>
+</text>
+
+<!-- Update 1.2.0 addings -->
+
+<text>
+	<id>86</id>
+	<name>This rifle can't be sawed off.</name>
+</text>
+
+<text>
+	<id>87</id>
+	<name>This door is completely broken.</name>
+</text>
+
+<text>
+	<id>88</id>
+	<name>Gas is here! I need a gas mask!</name>
+</text>
+
+<!-- Update 1.3.0 addings -->
+
+<text>
+	<id>89</id>
+	<name>I need a drivable vehicle for this.</name>
+</text>
+
+<text>
+	<id>90</id>
+	<name>I can't do it from inside of the car.</name>
+</text>
+
+<text>
+	<id>91</id>
+	<name>This vehicle already is in a good condition.</name>
+</text>
+
+<text>
+	<id>92</id>
+	<name>This vehicle already is fully fueled.</name>
+</text>
+
+<!-- 任务 -->
+
+<text>
+	<id>131</id>
+	<name>I have no task for you right now.</name>
+</text>
+
+<text>
+	<id>132</id>
+	<name>I need a lake or a sea for this.</name>
+</text>
+
+<text>
+	<id>133</id>
+	<name>I don't see any fish nearby.</name>
+</text>
+
+<text>
+	<id>135</id>
+	<name>I am not sick.</name>
+</text>
+
+<text>
+	<id>136</id>
+	<name>Thanks again for your help. We are leaving soon.</name>
+</text>
+
+<text>
+	<id>137</id>
+	<name>There is a note with info about some places on the map.</name>
+</text>
+
+<text>
+	<id>138</id>
+	<name>Thanks! Your reward is marked on your map.</name>
+</text>
+
+<text>
+	<id>140</id>
+	<name>Gotcha!</name>
+</text>
+
+<text>
+	<id>141</id>
+	<name>Damn, slipped away.</name>
+</text>
+
+<!-- 1.7 -->
+
+<text>
+	<id>142</id>
+	<name>This item can't be attached.</name>
+</text>
+
+<text>
+	<id>143</id>
+	<name>I have no weapon to switch to.</name>
+</text>
+
+<text>
+	<id>144</id>
+	<name>I can't fit any more.</name>
+</text>
+
+<text>
+	<id>145</id>
+	<name>I don't have that gear.</name>
+</text>
+
+<text>
+	<id>146</id>
+	<name>Out of fuel.</name>
+</text>
+
+<text>
+	<id>147</id>
+	<name>It conflicts with my current helmet.</name>
+</text>
+
+<text>
+	<id>148</id>
+	<name>The gas canister is empty.</name>
+</text>
+
+<text>
+	<id>149</id>
+	<name>There's nothing nearby that needs fuel.</name>
+</text>
+
+<text>
+	<id>150</id>
+	<name>I need a gas station that still has fuel.</name>
+</text>
+
+<text>
+	<id>151</id>
+	<name>The gas station is out of fuel.</name>
+</text>
+
+<text>
+	<id>152</id>
+	<name>The generator is out of fuel.</name>
+</text>
+
+<text>
+	<id>153</id>
+	<name>Weapons, gear and vehicles don't break.</name>
+</text>
+
+<text>
+	<id>154</id>
+	<name>I need to be next to a lake to filter water.</name>
+</text>
+
+<text>
+	<id>155</id>
+	<name>I've filtered some water from the lake.</name>
+</text>
+
+<text>
+	<id>156</id>
+	<name>Tap where to throw the C4.</name>
+</text>
+
+<text>
+	<id>157</id>
+	<name>I'm wounded and the wound keeps bleeding.</name>
+</text>
+
+<text>
+	<id>158</id>
+	<name>I don't have a dog yet.</name>
+</text>
+
+<text>
+	<id>159</id>
+	<name>After death, respawn on the west coast.</name>
+</text>
+
+<text>
+	<id>160</id>
+	<name>Rainproof </name>
+</text>
+
+<text>
+	<id>161</id>
+	<name>Protects against chemical contact</name>
+</text>
+
+<text>
+	<id>162</id>
+	<name>Ignores the looting penalty </name>
+</text>
+
+<text>
+	<id>163</id>
+	<name>Ignores acid on the ground</name>
+</text>
+
+<text>
+	<id>164</id>
+	<name>There's nothing nearby to convert.</name>
+</text>
+
+<text>
+	<id>165</id>
+	<name>It already has this.</name>
+</text>
+
+<text>
+	<id>166</id>
+	<name>I'm soaked; my speed and heat are dropping.</name>
+</text>
+
+<text>
+	<id>167</id>
+	<name>I'm soaked...</name>
+</text>
+
+<text>
+	<id>168</id>
+	<name>I'm sick; I feel awful, thirstier and hungrier.</name>
+</text>
+
+<text>
+	<id>169</id>
+	<name>I've learned about the next island.</name>
+</text>
+
+<text>
+	<id>170</id>
+	<name>Radiation-proof </name>
+</text>
+
+<text>
+	<id>171</id>
+	<name>The air here is highly toxic; I'd better have a gas mask.</name>
+</text>
+
+<text>
+	<id>172</id>
+	<name>There's no more room in the vehicle.</name>
+</text>
+
+<text>
+	<id>173</id>
+	<name>The radiation here is severe; I'd better have at least a Level B protective suit.</name>
+</text>
+
+<text>
+	<id>174</id>
+	<name>I can't strap on any more.</name>
+</text>
+
+<text>
+	<id>175</id>
+	<name>My karma isn't high enough.</name>
+</text>
+
+<text>
+	<id>176</id>
+	<name>Infinite stacking for items</name>
+</text>
+
+<text>
+	<id>177</id>
+	<name>I should be able to take this boat across, but it needs fuel first.</name>
+</text>
+
+<text>
+	<id>178</id>
+	<name>Gas mask is not equipped.</name>
+</text>
+
+<text>
+	<id>179</id>
+	<name>I can't do that.</name>
+</text>
+
+<text>
+	<id>180</id>
+	<name>You need at least 200 XP to open it.</name>
+</text>
+
+<text>
+	<id>181</id>
+	<name>Durability is at max.</name>
+</text>
+
+<text>
+	<id>182</id>
+	<name>Creature health bars hidden, greatly increased infected count</name>
+</text>
+
+<text>
+	<id>183</id>
+	<name>The dead deserve respect.</name>
+</text>
+
+<text>
+	<id>184</id>
+	<name>I don't feel well.</name>
+</text>
+
+<text>
+	<id>185</id>
+	<name>I'm not going to make it...</name>
+</text>
+
+<text>
+	<id>186</id>
+	<name>There's no firearm to store.</name>
+</text>
+
+<text>
+	<id>187</id>
+	<name>Max blood +50%, max food and water doubled</name>
+</text>
+
+<text>
+	<id>188</id>
+	<name>I can't wear any more.</name>
+</text>
+
+<text>
+	<id>189</id>
+	<name>I'm poisoned; I feel awful and my body is getting worse.</name>
+</text>
+
+<text>
+	<id>190</id>
+	<name>Headgear worn on the outside</name>
+</text>
+
+<text>
+	<id>191</id>
+	<name>Headgear worn on the inside</name>
+</text>
+
+<text>
+	<id>192</id>
+	<name>Current infected health and damage multiplier: </name>
+</text>
+
+<text>
+	<id>193</id>
+	<name>My body is paralyzed.</name>
+</text>
+
+<text>
+	<id>194</id>
+	<name>I need a corpse to do that.</name>
+</text>
+
+<text>
+	<id>195</id>
+	<name>This gas canister is full.</name>
+</text>
+
+<text>
+	<id>196</id>
+	<name>There's no dog near me.</name>
+</text>
+
+<text>
+	<id>197</id>
+	<name>Stacks can't be put down here.</name>
+</text>
+
+<text>
+	<id>198</id>
+	<name>This generator's fuel tank is already full.</name>
+</text>
+
+<text>
+	<id>199</id>
+	<name>Run!</name>
+</text>
+
+<text>
+	<id>200</id>
+	<name>Can't be used right now.</name>
+</text>
+
+<text>
+	<id>201</id>
+	<name>Next blood moon in </name>
+</text>
+
+<text>
+	<id>202</id>
+	<name>NPCs with automatic weapons fire continuously</name>
+</text>
+
+<text>
+	<id>203</id>
+	<name>This vehicle can't be reinforced any further.</name>
+</text>
+
+<text>
+	<id>204</id>
+	<name>A new island!</name>
+</text>
+
+<text>
+	<id>205</id>
+	<name>I can't see clearly!</name>
+</text>
+
+<text>
+	<id>206</id>
+	<name>I need a metal sheet.</name>
+</text>
+
+<text>
+	<id>207</id>
+	<name>I need my teammate near me.</name>
+</text>
+
+<text>
+	<id>208</id>
+	<name>That was then, this is now!</name>
+</text>
+
+<text>
+	<id>209</id>
+	<name>Who are you? Just a stray.</name>
+</text>
+
+<text>
+	<id>210</id>
+	<name>Full-auto mode on.</name>
+</text>
+
+<text>
+	<id>211</id>
+	<name>Semi-auto mode on.</name>
+</text>
+
+<text>
+	<id>212</id>
+	<name>There's nothing nearby to pack up.</name>
+</text>
+
+<text>
+	<id>213</id>
+	<name>Fully charged.</name>
+</text>
+
+<text>
+	<id>214</id>
+	<name>Filled with fuel.</name>
+</text>
+
+<text>
+	<id>215</id>
+	<name>There's nothing to dismantle nearby.</name>
+</text>
+
+<text>
+	<id>216</id>
+	<name>Fireproof </name>
+</text>
+
+<text>
+	<id>217</id>
+	<name>The boat is out of fuel.</name>
+</text>
+
+<text>
+	<id>218</id>
+	<name>The boat's fuel tank is full.</name>
+</text>
+
+<text>
+	<id>219</id>
+	<name>Durability is too low.</name>
+</text>
+
+<text>
+	<id>220</id>
+	<name>I need 3 rags.</name>
+</text>
+
+<text>
+	<id>221</id>
+	<name> day(s).</name>
+</text>
+
+<text>
+	<id>222</id>
+	<name>A blood moon is happening.</name>
+</text>
+
+<text>
+	<id>223</id>
+	<name>Bipod deployed.</name>
+</text>
+
+<text>
+	<id>224</id>
+	<name>I'm carrying something in my hands, I can't do that.</name>
+</text>
+
+<text>
+	<id>225</id>
+	<name>I don't have this gear on me.</name>
+</text>
+
+<text>
+	<id>226</id>
+	<name>Only knives, matches, lighters, flares and canteens can be stored here.</name>
+</text>
+
+<text>
+	<id>227</id>
+	<name>Only medical supplies and medicine can be stored here.</name>
+</text>
+
+<text>
+	<id>228</id>
+	<name>Only duct tape, epoxy glue and sewing kits can be stored here.</name>
+</text>
+
+<text>
+	<id>229</id>
+	<name>I'm missing a battery with enough charge.</name>
+</text>
+
+<text>
+	<id>230</id>
+	<name>I've found the location of a bunker.</name>
+</text>
+
+<text>
+	<id>231</id>
+	<name>This gate looks like it has no power; I need to start the power facilities around here.</name>
+</text>
+
+<text>
+	<id>232</id>
+	<name>I need a working generator.</name>
+</text>
+
+<text>
+	<id>233</id>
+	<name>This battery is fully charged.</name>
+</text>
+
+<text>
+	<id>234</id>
+	<name>I've entered a contaminated zone.</name>
+</text>
+
+<text>
+	<id>235</id>
+	<name>I've entered a radiation zone.</name>
+</text>
+
+<text>
+	<id>236</id>
+	<name>I need a campfire and a frying pan in my hands.</name>
+</text>
+
+<text>
+	<id>237</id>
+	<name>I've fried an egg.</name>
+</text>
+
+<text>
+	<id>238</id>
+	<name>I've cooked pepper steak.</name>
+</text>
+
+<text>
+	<id>239</id>
+	<name>I've cooked shakshuka.</name>
+</text>
+
+<text>
+	<id>240</id>
+	<name>Tap to switch. With the backpack open, hold to take off; with it closed, hold to throw.</name>
+</text>
+
+<text>
+	<id>241</id>
+	<name>Tonight is dangerous, I can't sleep.</name>
+</text>
+
+<text>
+	<id>242</id>
+	<name>Remaining amount: </name>
+</text>
+
+<text>
+	<id>243</id>
+	<name>I'm sleepy; my speed and melee skills are dropping.</name>
+</text>
+
+<text>
+	<id>244</id>
+	<name>This slot is missing protective gloves.</name>
+</text>
+
+<text>
+	<id>245</id>
+	<name>This slot is missing protective boots.</name>
+</text>
+
+<text>
+	<id>246</id>
+	<name>No such item nearby.</name>
+</text>
+
+<text>
+	<id>247</id>
+	<name>I need </name>
+</text>
+
+<text>
+	<id>248</id>
+	<name> XP</name>
+</text>
+
+<text>
+	<id>249</id>
+	<name>No such creature nearby.</name>
+</text>
+
+<text>
+	<id>250</id>
+	<name>Stored in build mode.</name>
+</text>
+
+<text>
+	<id>251</id>
+	<name>I'm missing a fuel pack.</name>
+</text>
+
+<text>
+	<id>252</id>
+	<name>The fuelpack is full.</name>
+</text>
+
+<text>
+	<id>253</id>
+	<name>I need to be next to a tent.</name>
+</text>
+
+<text>
+	<id>254</id>
+	<name>Maybe I should come back here at night.</name>
+</text>
+
+<text>
+	<id>255</id>
+	<name>This gun is out of power.</name>
+</text>
+
+<text>
+	<id>256</id>
+	<name>I can't get out of the vehicle in the water.</name>
+</text>
+
+<text>
+	<id>257</id>
+	<name>It's raining acid; I'd better have rain protection.</name>
+</text>
+
+<text>
+	<id>258</id>
+	<name>I need the captain's cabin key.</name>
+</text>
+
+<text>
+	<id>259</id>
+	<name>This motorcycle looks broken; maybe I can fix it.</name>
+</text>
+
+<text>
+	<id>260</id>
+	<name>I've entered a heavy radiation zone.</name>
+</text>
+
+
+</list>

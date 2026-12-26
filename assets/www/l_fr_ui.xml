@@ -1,0 +1,3288 @@
+<?xml version="1.0" ?>
+
+<list>
+<!-- Main menu buttons-->
+<text>
+	<id>1</id>
+	<name>Nouvelle partie</name>
+</text>
+
+<text>
+	<id>2</id>
+	<name>Continuer</name>
+</text>
+
+<text>
+	<id>3</id>
+	<name>Récompenses</name>
+</text>
+
+<text>
+	<id>4</id>
+	<name>Communautés</name>
+</text>
+
+<text>
+	<id>5</id>
+	<name>Mises à jour</name>
+</text>
+
+<text>
+	<id>6</id>
+	<name>Déconnexion</name>
+</text>
+
+<text>
+	<id>7</id>
+	<name>Novice</name>
+</text>
+
+<text>
+	<id>8</id>	
+	<name>Normal</name>
+</text>
+
+<text>
+	<id>9</id>
+	<name>Vétéran</name>
+</text>
+
+<text>
+	<id>10</id>
+	<name>Retour</name>
+</text>
+
+<text>
+	<id>11</id>
+	<name>Continuer</name>
+</text>
+
+<!-- Main menu player achieves labels-->
+
+<text>
+	<id>12</id>
+	<name>Minutes de survie</name>
+</text>
+
+<text>
+	<id>13</id>
+	<name>Infectés tués</name>
+</text>
+
+<text>
+	<id>14</id>
+	<name>Bandits tués</name>
+</text>
+
+<text>
+	<id>15</id>
+	<name>Difficulté</name>
+</text>
+
+<!-- Level loading-->
+
+<text>
+	<id>16</id>
+	<name>Génération du monde</name>
+</text>
+
+<text>
+	<id>18</id>
+	<name>Placement routes (étape 1)</name>
+</text>
+
+<text>
+	<id>19</id>
+	<name>Placement routes (étape 2)</name>
+</text>
+
+<text>
+	<id>20</id>
+	<name>Ajout des cachettes</name>
+</text>
+
+<text>
+	<id>21</id>
+	<name>Quadrillage de la carte</name>
+</text>
+
+<text>
+	<id>22</id>
+	<name>Création mini-carte</name>
+</text>
+
+<!-- Menu btns-->
+
+<text>
+	<id>23</id>
+	<name>Passer tutoriel</name>
+</text>
+
+<text>
+	<id>24</id>
+	<name>Oui</name>
+</text>
+
+<text>
+	<id>25</id>
+	<name>Non</name>
+</text>
+
+<text>
+	<id>26</id>
+	<name>Voulez-vous vraiment passer le tutoriel ?</name>
+</text>
+
+<!--MENU ADDITIONS -->
+
+<text>
+	<id>27</id>
+	<name>Personnage</name>
+</text>
+
+<text>
+	<id>28</id>
+	<name>Statistiques globales</name>
+</text>
+
+<text>
+	<id>29</id>
+	<name>Minutes de survie :</name>
+</text>
+
+<text>
+	<id>30</id>
+	<name>Total infectés tués :</name>
+</text>
+
+<text>
+	<id>31</id>
+	<name>Total bandits tués :</name>
+</text>
+
+<text>
+	<id>32</id>
+	<name>Morts</name>
+</text>
+
+<text>
+	<id>33</id>
+	<name>Avancer: toucher</name>
+</text>
+
+<text>
+	<id>34</id>
+	<name>Avancer: stick</name>
+</text>
+
+<text>
+	<id>35</id>
+	<name>Son : AVEC</name>
+</text>
+
+<text>
+	<id>36</id>
+	<name>Son : SANS</name>
+</text>
+
+<text>
+	<id>37</id>
+	<name>Aller au menu</name>
+</text>
+
+<text>
+	<id>38</id>
+	<name>Bronze</name>
+</text>
+
+<text>
+	<id>39</id>
+	<name>Argent</name>
+</text>
+
+<text>
+	<id>40</id>
+	<name>Or</name>
+</text>
+
+<!-- level changing dialog window -->
+
+<text>
+	<id>41</id>
+	<name>OK</name>
+</text>
+
+<text>
+	<id>42</id>
+	<name>Il vous faut des tas de bois pour réparer ce bateau.</name>
+</text>
+
+<text>
+	<id>43</id>
+	<name>Il vous faut du ruban adhésif pour réparer ce bateau.</name>
+</text>
+
+<text>
+	<id>44</id>
+	<name>Réparer</name>
+</text>
+
+<text>
+	<id>45</id>
+	<name>Partir</name>
+</text>
+
+<text>
+	<id>46</id>
+	<name>Vous pouvez réparer ce bateau avec vos tas de bois.</name>
+</text>
+
+<text>
+	<id>47</id>
+	<name>Vous pouvez réparer ce bateau avec votre ruban adhésif.</name>
+</text>
+
+<text>
+	<id>48</id>
+	<name>Prêt</name>
+</text>
+
+<text>
+	<id>49</id>
+	<name>Pas prêt</name>
+</text>
+
+<text>
+	<id>50</id>
+	<name>Le bateau est réparé. Voulez-vous passer sur l’île suivante ? Vous ne pourrez pas revenir.</name>
+</text>
+
+<text>
+	<id>51</id>
+	<name>Choisir</name>
+</text>
+
+<text>
+	<id>52</id>
+	<name>Vos vivres seront distribués après la publicité. Choisissez une caisse.</name>
+</text>
+
+<text>
+	<id>53</id>
+	<name>Nourriture</name>
+</text>
+
+<text>
+	<id>54</id>
+	<name>Boissons</name>
+</text>
+
+<text>
+	<id>55</id>
+	<name>Pansements</name>
+</text>
+
+<text>
+	<id>56</id>
+	<name>&quot;Bonjour. Voulez-vous faire du troc ? Voilà ce que je propose.&quot;</name>
+</text>
+
+<text>
+	<id>57</id>
+	<name>Offre :</name>
+</text>
+
+<text>
+	<id>58</id>
+	<name>Prix :</name>
+</text>
+
+<text>
+	<id>59</id>
+	<name>Laisse tomber</name>
+</text>
+
+<text>
+	<id>60</id>
+	<name>Troquer</name>
+</text>
+
+<text>
+	<id>61</id>
+	<name>Suivant</name>
+</text>
+
+<text>
+	<id>62</id>
+	<name>Choisir</name>
+</text>
+
+<text>
+	<id>63</id>
+	<name>Bloqué</name>
+</text>
+
+<text>
+	<id>64</id>
+	<name>Actuel</name>
+</text>
+
+<text>
+	<id>65</id>
+	<name>Nouveau personnage débloqué !</name>
+</text>
+
+<text>
+	<id>66</id>
+	<name>Les caisses contiennent de tout. Nourriture, armes, etc.</name>
+</text>
+
+<text>
+	<id>67</id>
+	<name>‼(•'╻'• )꒳ᵒ꒳ᵎᵎᵎ</name>
+</text>
+
+<text>
+	<id>68</id>
+	<name>Options</name>
+</text>
+
+<text>
+	<id>69</id>
+	<name>Position stick</name>
+</text>
+
+<text>
+	<id>70</id>
+	<name>Langue</name>
+</text>
+
+<text>
+	<id>71</id>
+	<name>Billy "Le rouge"
+Pour débloquer : tuer cinq zombies avec n’importe quel fusil.
+N’importe quelle difficulté.
+</name>
+</text>
+
+<text>
+	<id>72</id>
+	<name>Emilio "Le doc"
+Pour débloquer : arrêter six hémorragies.
+N’importe quelle difficulté.
+</name>
+</text>
+
+<text>
+	<id>73</id>
+	<name>Dave "Le roi du ring"
+Pour débloquer : tuer dix zombies à mains nues.
+N’importe quelle difficulté.
+</name>
+</text>
+
+<text>
+	<id>74</id>
+	<name>Lee "Le maniaque"
+Pour débloquer : tuer un bandit survivant avec une hache. 
+Difficulté "Normal" ou "Vétéran".</name>
+</text>
+
+<text>
+	<id>75</id>
+	<name>Sergueï "Le slave"
+Pour débloquer : tuer 3 survivants en une session.
+Difficulté "Normal" ou supérieure.</name>
+</text>
+
+<text>
+	<id>76</id>
+	<name>John "Le biker"
+Pour débloquer : porter simultanément une veste en cuir, un casque de moto et une clé anglaise.
+Difficulté "Normal" ou "Vétéran".</name>
+</text>
+
+<text>
+	<id>77</id>
+	<name>Ganzo "Le dragon"
+Pour débloquer : tuer 4 survivants ennemis équipés d'une arme à feu.
+Difficulté "Vétéran".</name>
+</text>
+
+<text>
+	<id>78</id>
+	<name>Tom "Le survivant"
+Pour débloquer : survivre pendant 7 jours. 
+Difficulté "Vétéran".</name>
+</text>
+
+<text>
+	<id>79</id>
+	<name>Garry "Le vétéran"
+Pour débloquer : porter simultanément un ensemble Gorka complet.
+Difficulté "Vétéran" ou supérieure.</name>
+</text>
+
+<text>
+	<id>80</id>
+	<name>Survivant 1
+Équipement de départ : jean, t-shirt.
+Compétence débloquée : aucune
+</name>
+</text>
+
+<text>
+	<id>81</id>
+	<name>Survivant 2
+Équipement de départ : jean, t-shirt.
+Compétence débloquée : aucune</name>
+</text>
+
+<text>
+	<id>82</id>
+	<name>Survivant 3
+Équipement de départ : jean, t-shirt.
+Compétence débloquée : aucune</name>
+</text>
+
+<text>
+	<id>83</id>
+	<name>Billy "Le rouge"
+Équipement de départ : jean, t-shirt, bandana.
+Compétence débloquée : Tireur d’élite.
+</name>
+</text>
+
+<text>
+	<id>84</id>
+	<name>Emilio "Le doc"
+Équipement de départ : pantalon d'ambulancier, t-shirt, pansement.
+Compétence débloquée : Plaquettes.
+</name>
+</text>
+
+<text>
+	<id>85</id>
+	<name>Dave "Le roi du ring"
+Équipement de départ : jean, t-shirt, charpie.
+Compétence débloquée : Bloqueur.
+</name>
+</text>
+
+<text>
+	<id>86</id>
+	<name>Lee "Le maniaque"
+Équipement de départ : jean, robe, masque à gaz, couteau de boucher.
+Compétence débloquée : Bien chez soi.
+</name>
+</text>
+
+<text>
+	<id>87</id>
+	<name>John "Le biker"
+Équipement de départ : jean, veste en cuir, casque de moto et clé anglaise.
+Compétence débloquée : Sprinteur.
+</name>
+</text>
+
+<text>
+	<id>88</id>
+	<name>Sergueï "Le slave"
+Équipement de départ : pantalon et veste de survêtement, passe-montagne, batte de baseball. Compétence débloquée : Boxeur.
+</name>
+</text>
+
+<text>
+	<id>89</id>
+	<name>Ganzo "Le dragon"
+Équipement de départ : pantalon de chasse, arc, 5 flèches composites.
+Compétences débloquées : Sprinteur, Eskimo.
+</name>
+</text>
+
+<text>
+	<id>90</id>
+	<name>Tom "Le survivant"
+Équipement de départ : jean, t-shirt, chapeau de cow-boy, couteau de chasse, sac.
+Compétences débloquées : Chasseur, Adrénaline.
+</name>
+</text>
+
+<text>
+	<id>91</id>
+	<name>Garry "Le vétéran"
+Équipement de départ : jean, t-shirt, casquette, gilet pare-balles, Colt 1911, munitions.
+Compétences débloquées : Tireur d’élite, Éclaireur.
+</name>
+</text>
+
+<text>
+	<id>95</id>
+	<name>Aucune connexion au centre de largage ! Veuillez rétablir votre connexion Internet.</name>
+</text>
+
+<text>
+	<id>96</id>
+	<name>Aucune connexion au centre de largage !</name>
+</text>
+
+<text>
+	<id>97</id>
+	<name>Réinitialiser</name>
+</text>
+
+<text>
+	<id>98</id>
+	<name>Sauvegarder</name>
+</text>
+
+<text>
+	<id>99</id>
+	<name>!!!</name>
+</text>
+<!-- Achievements-->
+
+
+<text>
+	<id>101</id>
+	<name>C’est long, 24 heures</name>
+</text>
+
+<text>
+	<id>102</id>
+	<name>Maman bobo</name>
+</text>
+
+<text>
+	<id>103</id>
+	<name>Vampire</name>
+</text>
+
+<text>
+	<id>104</id>
+	<name>Enquête aérienne</name>
+</text>
+
+<text>
+	<id>105</id>
+	<name>Pistolero</name>
+</text>
+
+<text>
+	<id>106</id>
+	<name>Bâton de feu</name>
+</text>
+
+<text>
+	<id>107</id>
+	<name>Mitrailleur</name>
+</text>
+
+<text>
+	<id>108</id>
+	<name>Terminator</name>
+</text>
+
+<text>
+	<id>109</id>
+	<name>Robin des bois</name>
+</text>
+
+<text>
+	<id>110</id>
+	<name>Anticorps</name>
+</text>
+
+<text>
+	<id>111</id>
+	<name>Roi des trappeurs</name>
+</text>
+
+<text>
+	<id>112</id>
+	<name>Cueilleur</name>
+</text>
+
+<text>
+	<id>113</id>
+	<name>Tonton flingueur</name>
+</text>
+
+<text>
+	<id>114</id>
+	<name>Tueur de zombies</name>
+</text>
+
+<text>
+	<id>115</id>
+	<name>Touriste</name>
+</text>
+
+<text>
+	<id>116</id>
+	<name>Glouton</name>
+</text>
+
+<text>
+	<id>117</id>
+	<name>Chasseur de coffres</name>
+</text>
+
+<text>
+	<id>118</id>
+	<name>Sodapocalypse</name>
+</text>
+
+<text>
+	<id>119</id>
+	<name>Place forte</name>
+</text>
+
+<text>
+	<id>120</id>
+	<name>Pyromane</name>
+</text>
+
+<text>
+	<id>121</id>
+	<name>Eux ou moi</name>
+</text>
+
+<text>
+	<id>122</id>
+	<name>Ninja</name>
+</text>
+
+<text>
+	<id>123</id>
+	<name>Paysan</name>
+</text>
+
+<text>
+	<id>124</id>
+	<name>Camping</name>
+</text>
+
+<text>
+	<id>125</id>
+	<name>Bûcheron</name>
+</text>
+
+<text>
+	<id>126</id>
+	<name>Compagnon</name>
+</text>
+
+<text>
+	<id>127</id>
+	<name>Boit-sans-soif</name>
+</text>
+
+<text>
+	<id>128</id>
+	<name>Chasseur</name>
+</text>
+
+<text>
+	<id>129</id>
+	<name>⚔️</name>
+</text>
+
+<text>
+	<id>130</id>
+	<name>🚪</name>
+</text>
+
+<text>
+	<id>131</id>
+	<name>Protection complète</name>
+</text>
+
+<text>
+	<id>132</id>
+	<name>Le secret pour cuisiner les gens</name>
+</text>
+
+<text>
+	<id>133</id>
+	<name>L'enfer est vide</name>
+</text>
+<!-- Achievements descriptions-->
+
+<text>
+	<id>151</id>
+	<name>Survivez pendant 1/2/3 jours.</name>
+</text>
+
+<text>
+	<id>152</id>
+	<name>Arrêtez 2/4/6 saignements.</name>
+</text>
+
+<text>
+	<id>153</id>
+	<name>Utilisez 1/2/3 poches de transfusion ou de sérum physiologique.</name>
+</text>
+
+<text>
+	<id>154</id>
+	<name>Trouvez 1/2/3 lieux de crash d’hélicoptères.</name>
+</text>
+
+<text>
+	<id>155</id>
+	<name>Tuez 5/15/30 infectés avec un pistolet.</name>
+</text>
+
+<text>
+	<id>156</id>
+	<name>Tuez 5/15/30 infectés avec un fusil.</name>
+</text>
+
+<text>
+	<id>157</id>
+	<name>Tuez 5/15/30 infectés avec un fusil d'assaut ou une mitraillette.</name>
+</text>
+
+<text>
+	<id>158</id>
+	<name>Survivre à 10/20/30 impacts de balle</name>
+</text>
+
+<text>
+	<id>159</id>
+	<name>Tuez 5/15/30 infectés avec un arc ou une arbalète.</name>
+</text>
+
+<text>
+	<id>160</id>
+	<name>Survivez à 10/20/30 morsures d’infectés ou de loups.</name>
+</text>
+
+<text>
+	<id>161</id>
+	<name>Apprenez toutes les compétences.</name>
+</text>
+
+<text>
+	<id>162</id>
+	<name>Récoltez 5/10/15 baies.</name>
+</text>
+
+<text>
+	<id>163</id>
+	<name>Tuez 5/15/30 infectés avec un semi-automatique ou une carabine à verrou.</name>
+</text>
+
+<text>
+	<id>164</id>
+	<name>Tuez 20/40/80 infectés.</name>
+</text>
+
+<text>
+	<id>165</id>
+	<name>Visitez au moins une ville sur 1/2/3 îles (niveaux).</name>
+</text>
+
+<text>
+	<id>166</id>
+	<name>Faites 15/30/50 repas.</name>
+</text>
+
+<text>
+	<id>167</id>
+	<name>Ouvrez 50/100/150 coffres.</name>
+</text>
+
+<text>
+	<id>168</id>
+	<name>Boire un Nuko Cola</name>
+</text>
+
+<text>
+	<id>169</id>
+	<name>Installez 1/2/3 barricades ou barbelés.</name>
+</text>
+
+<text>
+	<id>170</id>
+	<name>Allumez 1/2/3 feux de camp.</name>
+</text>
+
+<text>
+	<id>171</id>
+	<name>Tuez 1/2/3 survivants.</name>
+</text>
+
+<text>
+	<id>172</id>
+	<name>Évitez les blessures pendant 12/24/36 heures dans le jeu.</name>
+</text>
+
+<text>
+	<id>173</id>
+	<name>Semez 5/10/15 graines.</name>
+</text>
+
+<text>
+	<id>174</id>
+	<name>Installez 1/2/3 tentes civiles.</name>
+</text>
+
+<text>
+	<id>175</id>
+	<name>Abattez 3/6/10 arbres.</name>
+</text>
+
+<text>
+	<id>176</id>
+	<name>Rencontrez un survivant amical.</name>
+</text>
+
+<text>
+	<id>177</id>
+	<name>Buvez 10/20/30 fois.</name>
+</text>
+
+<text>
+	<id>178</id>
+	<name>Écorchez 1/2/3 animaux.</name>
+</text>
+
+<text>
+	<id>179</id>
+	<name>???</name>
+</text>
+
+<text>
+	<id>180</id>
+	<name>???</name>
+</text>
+
+<text>
+	<id>181</id>
+	<name>Equiper une combinaison de protection complète avec un masque à gaz</name>
+</text>
+
+<text>
+	<id>182</id>
+	<name>Cuire la viande humaine une fois</name>
+</text>
+
+<text>
+	<id>183</id>
+	<name>Tuer tous les types d'infectés en difficulté "Cauchemar"</name>
+</text>
+
+<!--TUTORIAL PAD -->
+<text>
+	<id>228</id>
+	<name>COMBAT</name>
+</text>
+
+<text>
+	<id>229</id>
+	<name>Vous pouvez vous battre à mains nues ou avec des armes de mêlée.
+Le combat au corps-à-corps se déclenche seul quand vous approchez d'un ennemi.
+Chaque arme de mêlée a une chance de bloquer ou d'infliger un coup critique.</name>
+</text>
+
+<text>
+	<id>230</id>
+	<name>Avec les armes à distance, la visée est automatique,
+mais le tir est manuel. En courant, la précision chute fortement.</name>
+</text>
+
+<text>
+	<id>231</id>
+	<name>Un feu de camp donne de la chaleur, de la lumière et permet de cuisiner.
+Une fois installé, il peut être allumé jusqu'à trois fois.
+</name>
+</text>
+
+<text>
+	<id>232</id>
+	<name>Vous pouvez cultiver des légumes pour vous nourrir,
+mais ils peuvent faner à cause de la météo.</name>
+</text>
+
+<text>
+	<id>233</id>
+	<name>Vous pouvez fabriquer avec des objets.
+Vous pouvez les trouver et les récolter.</name>
+</text>
+
+<text>
+	<id>234</id>
+	<name>Quand vous êtes blessé, vous pouvez commencer à saigner.
+En saignant, votre sang ne se régénère pas et vous continuez d'en perdre.
+Arrêtez le saignement avec un pansement, des chiffons ou un sparadrap,
+ou attendez qu'il s'arrête tout seul.</name>
+</text>
+
+<text>
+	<id>235</id>
+	<name>Entrer dans certains lieux sans équipement de protection, ou être attaqué par quelques infectés rares,
+peut vous empoisonner ; si votre chaleur est trop basse, vous tombez malade.
+Malade ou empoisonné, votre sang ne se régénère pas et votre santé continue de baisser.
+Pour guérir, prenez de la tétracycline
+ou gardez une bonne santé et l'eau, la nourriture et la chaleur au-dessus de 80 %.</name>
+</text>
+
+<text>
+	<id>236</id>
+	<name>SURVIE</name>
+</text>
+
+<text>
+	<id>237</id>
+	<name>Le froid fait baisser votre température corporelle.
+La nuit, sous la pluie ou la neige, il fait encore plus froid.
+Après minuit, la nuit devient complètement noire.</name>
+</text>
+
+<text>
+	<id>238</id>
+	<name>Gardez l'eau, la nourriture, la santé et la chaleur au-dessus de 50 %,
+sinon votre sang ne se régénérera pas.</name>
+</text>
+
+<text>
+	<id>239</id>
+	<name>STATS JOUEUR : FAIM/SOIF</name>
+</text>
+
+<text>
+	<id>240</id>
+	<name>CARTE LOCALE</name>
+</text>
+
+<text>
+	<id>241</id>
+	<name>CARTE GLOBALE</name>
+</text>
+
+<text>
+	<id>250</id>
+	<name>Guides</name>
+</text>
+
+<text>
+	<id>251</id>
+	<name>Artisanat</name>
+</text>
+
+<text>
+	<id>252</id>
+	<name>Carte</name>
+</text>
+
+<text>
+	<id>253</id>
+	<name>STATS JOUEUR : SANG</name>
+</text>
+
+<text>
+	<id>254</id>
+	<name>Si votre sang tombe à 0, vous mourez.
+Quand vous êtes blessé, vous pouvez commencer à saigner.
+Si votre eau, nourriture, santé ou température corporelle tombe à 0,
+vous commencez aussi à perdre du sang.</name>
+</text>
+
+<text>
+	<id>255</id>
+	<name>Vous pouvez arrêter une hémorragie avec des pansements ou de la charpie (certains vêtements peuvent être transformés en charpie).</name>
+</text>
+
+<text>
+	<id>256</id>
+	<name>Utilisez des poches de sang et du sérum physiologique pour regagner du sang.</name>
+</text>
+
+<text>
+	<id>257</id>
+	<name>Si l'eau, la nourriture, la santé et la chaleur
+sont toutes au-dessus de 50 %, votre sang se régénère.</name>
+</text>
+
+<text>
+	<id>258</id>
+	<name>STATS JOUEUR : FAIM/SOIF</name>
+</text>
+
+<text>
+	<id>259</id>
+	<name>STATS JOUEUR : CHALEUR</name>
+</text>
+
+<text>
+	<id>260</id>
+	<name>Réfugiez-vous dans les bâtiments pour vous réchauffer.</name>
+</text>
+
+<text>
+	<id>261</id>
+	<name>Trouvez des habits chauds en bon état pour vous réchauffer.</name>
+</text>
+
+<text>
+	<id>262</id>
+	<name>Boire du whisky ou de la bière redonne de la chaleur.</name>
+</text>
+
+<text>
+	<id>263</id>
+	<name>Faites un feu de camp pour vous réchauffer.</name>
+</text>
+
+<text>
+	<id>264</id>
+	<name>Trouvez et montez une tente ; vous pouvez aussi vous y réchauffer.</name>
+</text>
+
+
+<text>
+	<id>265</id>
+	<name>LE PILLAGE</name>
+</text>
+
+<text>
+	<id>266</id>
+	<name>La plupart des objets intéressants sont dans les bâtiments.</name>
+</text>
+
+<text>
+	<id>267</id>
+	<name>Vous trouverez aussi des objets dans les coffres des voitures.</name>
+</text>
+
+<text>
+	<id>268</id>
+	<name>Vous trouverez des baies sur certains buissons.</name>
+</text>
+
+
+<text>
+	<id>269</id>
+	<name>LES RESSOURCES</name>
+</text>
+
+<text>
+	<id>270</id>
+	<name>Vous pouvez abattre des arbres avec une hachette ou une hache de pompier.
+Chaque arbre donne une quantité de bois différente.
+Les autres ressources utiles se trouvent un peu partout.</name>
+</text>
+
+
+<text>
+	<id>271</id>
+	<name>LA NUIT</name>
+</text>
+
+<text>
+	<id>272</id>
+	<name>Trouvez une frontale ou des lunettes de vision nocturne pour voir dans le noir.
+Elles ont besoin de piles.</name>
+</text>
+
+<text>
+	<id>273</id>
+	<name>Après leur lancement, les fusées éclairantes  illuminent brièvement une petite zone.</name>
+</text>
+
+<text>
+	<id>274</id>
+	<name>Le feu illumine aussi une zone un peu plus large pendant la nuit.</name>
+</text>
+
+
+<text>
+	<id>275</id>
+	<name>LES POMPES</name>
+</text>
+
+<text>
+	<id>276</id>
+	<name>Les pompes à eau contiennent de l'eau potable.
+Vous pouvez y boire directement,
+mais chaque pompe a une quantité d'eau limitée par jour.</name>
+</text>
+
+<text>
+	<id>277</id>
+	<name>À une pompe à eau, vous pouvez remplir une bouteille ou une gourde.
+Sous la pluie, une bouteille posée au sol se remplit aussi.</name>
+</text>
+
+
+<text>
+	<id>278</id>
+	<name>LES RÉPARATIONS</name>
+</text>
+
+<text>
+	<id>279</id>
+	<name>Le ruban adhésif rend 15 % d'état à un objet.</name>
+</text>
+
+<text>
+	<id>280</id>
+	<name>Le kit de couture rend 50 % d'état aux vêtements.</name>
+</text>
+
+<text>
+	<id>281</id>
+	<name>Le kit de nettoyage rend 25 % d'état à une arme à feu.</name>
+</text>
+
+
+<text>
+	<id>282</id>
+	<name>LA CHASSE</name>
+</text>
+
+<text>
+	<id>283</id>
+	<name>On trouve des cerfs et des lapins dans la nature. Ils sont méfiants,
+il faut donc une arme à distance pour les chasser.</name>
+</text>
+
+<text>
+	<id>284</id>
+	<name>Écorchez un cerf ou un lapin mort avec un couteau
+pour obtenir des steaks.</name>
+</text>
+
+<text>
+	<id>285</id>
+	<name>Vous pouvez faire cuire la viande sur un feu de camp.</name>
+</text>
+
+
+<text>
+	<id>286</id>
+	<name>ARC IMPROVISÉ</name>
+</text>
+
+<text>
+	<id>287</id>
+	<name>Branche de frêne + corde = arc</name>
+</text>
+
+<text>
+	<id>288</id>
+	<name>Bâtons + couteau = flèches</name>
+</text>
+
+
+<text>
+	<id>289</id>
+	<name>SACS À DOS IMPROVISÉS</name>
+</text>
+
+<text>
+	<id>290</id>
+	<name>Corde + sac de jute = sac improvisé, pour 3 objets</name>
+</text>
+
+<text>
+	<id>291</id>
+	<name>Sac improvisé + 3 bouts de bois = sac à dos improvisé, pour 5 objets</name>
+</text>
+
+
+<text>
+	<id>292</id>
+	<name>FEU DE CAMP</name>
+</text>
+
+<text>
+	<id>293</id>
+	<name>Tas de bois + charpie/bouts de bois/papier = kit de feu de camp</name>
+</text>
+
+<text>
+	<id>294</id>
+	<name>Posez un kit de feu de camp par terre, puis allumez-le avec des allumettes.</name>
+</text>
+
+<text>
+	<id>295</id>
+	<name>La carte sera disponible après le didacticiel.</name>
+</text>
+
+<text>
+	<id>296</id>
+	<name>LES BATEAUX</name>
+</text>
+
+<text>
+	<id>297</id>
+	<name>On trouve des bateaux sur la côte est ; une fois réparés, ils vous emmènent sur l'île suivante.
+Attention ! Une fois sur l'île suivante,
+vous ne pourrez plus revenir à la précédente.</name>
+</text>
+
+<text>
+	<id>298</id>
+	<name>CONSTRUIRE UNE BASE</name>
+</text>
+
+<text>
+	<id>299</id>
+	<name>Les tentes civiles peuvent être montées pour stocker des objets et donner de la chaleur.
+Les objets dans une tente ne réapparaissent jamais.
+</name>
+</text>
+
+<text>
+	<id>300</id>
+	<name>La barricade en bois (bûches + bâtons ×5) bloque les ennemis.
+Le fil barbelé blesse et ralentit les ennemis.</name>
+</text>
+
+
+
+
+<!-- INVENTORY-->
+
+<text>
+	<id>301</id>
+	<name>Démoli</name>
+</text>
+
+<!-- Ammo ejecting from ranged weapon-->
+<text>
+	<id>302</id>
+	<name>Éjecter</name>
+</text>
+
+<text>
+	<id>303</id>
+	<name>Faire de la charpie</name>
+</text>
+
+<!-- for NVG and headlamp-->
+<text>
+	<id>304</id>
+	<name>Échanger</name>
+</text>
+
+<!-- for fireplace kit, barberwire, landmine and beartrap -->
+<text>
+	<id>305</id>
+	<name>Installer</name>
+</text>
+
+<text>
+	<id>306</id>
+	<name>Empiler</name>
+</text>
+
+<text>
+	<id>307</id>
+	<name>Charger 1ère arme</name>
+</text>
+
+<text>
+	<id>308</id>
+	<name>Fabriquer sac</name>
+</text>
+
+<text>
+	<id>309</id>
+	<name>Fabriquer arc</name>
+</text>
+
+<text>
+	<id>310</id>
+	<name>Fabriquer flèches</name>
+</text>
+
+<text>
+	<id>311</id>
+	<name>Fabriquer kit feu</name>
+</text>
+
+<text>
+	<id>312</id>
+	<name>Nettoyer</name>
+</text>
+
+<text>
+	<id>313</id>
+	<name>Prendre pour mêlée</name>
+</text>
+
+<text>
+	<id>314</id>
+	<name>Ranger couteau</name>
+</text>
+
+<text>
+	<id>315</id>
+	<name>Réparer</name>
+</text>
+
+<text>
+	<id>316</id>
+	<name>Ajouter pile</name>
+</text>
+
+<text>
+	<id>317</id>
+	<name>Fabriquer sac  à dos</name>
+</text>
+
+<text>
+	<id>318</id>
+	<name>Manger</name>
+</text>
+
+<text>
+	<id>319</id>
+	<name>Boire</name>
+</text>
+
+<text>
+	<id>320</id>
+	<name>Semer</name>
+</text>
+
+<text>
+	<id>321</id>
+	<name>Écorcher</name>
+</text>
+
+<!-- for waterbottle and canteen-->
+<text>
+	<id>322</id>
+	<name>Remplir d’eau</name>
+</text>
+
+<text>
+	<id>323</id>
+	<name>Cuire steak</name>
+</text>
+
+<text>
+	<id>324</id>
+	<name>Utiliser</name>
+</text>
+
+<text>
+	<id>325</id>
+	<name>Appliquer pansement</name>
+</text>
+
+<text>
+	<id>326</id>
+	<name>Transfuser sang</name>
+</text>
+
+<!-- for flare-->
+<text>
+	<id>327</id>
+	<name>Allumer et lancer</name>
+</text>
+
+<text>
+	<id>328</id>
+	<name>Lancer grenade</name>
+</text>
+
+<text>
+	<id>329</id>
+	<name>Allumer feu de camp</name>
+</text>
+
+<text>
+	<id>330</id>
+	<name>Transfuser sérum</name>
+</text>
+
+<text>
+	<id>331</id>
+	<name>Partager</name>
+</text>
+
+<text>
+	<id>332</id>
+	<name>Prendre de la tétracycline</name>
+</text>
+
+<text>
+	<id>333</id>
+	<name>Avaler vitamines</name>
+</text>
+
+<text>
+	<id>334</id>
+	<name>Construire barrière</name>
+</text>
+
+<text>
+	<id>335</id>
+	<name>Allumé</name>
+</text>
+
+<text>
+	<id>336</id>
+	<name>Crit</name>
+</text>
+
+<text>
+	<id>337</id>
+	<name>EXP</name>
+</text>
+
+<text>
+	<id>338</id>
+	<name>Fouiller zone</name>
+</text>
+
+<text>
+	<id>339</id>
+	<name>Charger 2e arme</name>
+</text>
+
+<!-- Perks Title and Description-->
+
+<text>
+	<id>400</id>
+	<name>Tireur d'élite
+Niv. 1 : +10 % de chances de coup critique avec les armes à feu
+Niv. 2 : +30 % de dégâts critiques avec les armes à feu
+</name>
+</text>
+
+<text>
+	<id>401</id>
+	<name>Éclaireur
+Niv. 1 : vous repérez les autres survivants de plus loin
+Niv. 2 : vous identifiez de loin les survivants éloignés
+</name>
+</text>
+
+<text>
+	<id>402</id>
+	<name>Sprinteur
+Niv. 1 : vitesse de déplacement +5 %
+Niv. 2 : vitesse de déplacement +10 %
+</name>
+</text>
+
+<text>
+	<id>403</id>
+	<name>Chameau
+Niv. 1 : vitesse de déshydratation -10 %
+Niv. 2 : toutes les boissons en canette donnent 10 d'eau en plus
+</name>
+</text>
+
+<text>
+	<id>404</id>
+	<name>Hamster
+Niv. 1 : vitesse d'apparition de la faim -10 %
+Niv. 2 : toutes les conserves donnent 10 de nourriture en plus
+</name>
+</text>
+
+<text>
+	<id>405</id>
+	<name>Eskimo
+Niv. 1 : perte de chaleur sous la pluie ou la neige -50 %
+Niv. 2 : chaleur +2
+</name>
+</text>
+
+<text>
+	<id>406</id>
+	<name>Armurier
+Niv. 1 : chaque arme à feu trouvée contient au moins 1 balle
+Niv. 2 : les munitions trouvées contiennent 10 balles de plus
+</name>
+</text>
+
+<text>
+	<id>407</id>
+	<name>Adrénaline
+Niv. 1 : sous 50 % de sang, vous régénérez plus vite
+Niv. 2 : sous 20 % de sang, vitesse de déplacement +10 %
+</name>
+</text>
+
+<text>
+	<id>408</id>
+	<name>Bloqueur
+Niv. 1 : chance de blocage avec les armes de mêlée +5 %
+Niv. 2 : chance de blocage avec les armes de mêlée +10 %
+</name>
+</text>
+
+<text>
+	<id>409</id>
+	<name>Boxeur
+Niv. 1 : chance de coup critique avec les armes de mêlée +10 %
+Niv. 2 : dégâts critiques avec les armes de mêlée +30 %
+</name>
+</text>
+
+<text>
+	<id>410</id>
+	<name>Fouilleur de coffres
+Niv. 1 : +20 % de chances de trouver du butin dans les coffres
+Niv. 2 : +10 % de chances de trouver 2 objets dans les coffres
+</name>
+</text>
+
+<text>
+	<id>411</id>
+	<name>Chasseur
+Niv. 1 : les animaux vous repèrent moins facilement
+Niv. 2 : 50 % de chances d'obtenir de la nourriture en plus en écorchant
+</name>
+</text>
+
+<text>
+	<id>412</id>
+	<name>Bien chez soi
+Niv. 1 : +50 % de chaleur à l'intérieur
+Niv. 2 : pendant le sommeil, faim et soif augmentent 30 % moins vite
+</name>
+</text>
+
+<text>
+	<id>413</id>
+	<name>Plaquettes
+Niv. 1 : vitesse de saignement -50 %
+Niv. 2 : les saignements s'arrêtent seuls deux fois plus vite
+</name>
+</text>
+
+<text>
+	<id>414</id>
+	<name>Vigilance
+Niv. 1 : vous repérez plus nettement les ennemis cachés
+Niv. 2 : vous voyez un peu mieux la nuit
+</name>
+</text>
+
+<text>
+	<id>415</id>
+	<name>Agronome
+Niv. 1 : 50 % de chances d'obtenir des baies en plus en cueillant
+Niv. 2 : 50 % de chances d'obtenir des légumes en plus en récoltant
+</name>
+</text>
+
+
+<!--1.2.0 Content-->
+
+
+<text>
+	<id>340</id>
+	<name>Ajouter</name>
+</text>
+
+<text>
+	<id>341</id>
+	<name>Retirer</name>
+</text>
+
+<text>
+	<id>342</id>
+	<name>Lunette</name>
+</text>
+
+<text>
+	<id>343</id>
+	<name>Silencieux</name>
+</text>
+
+<text>
+	<id>344</id>
+	<name>Cartouchière</name>
+</text>
+
+<text>
+	<id>345</id>
+	<name>Scier canon</name>
+</text>
+
+<text>
+	<id>346</id>
+	<name>Scier canon</name>
+</text>
+
+<text>
+	<id>347</id>
+	<name>Chal. </name>
+</text>
+
+<text>
+	<id>348</id>
+	<name>Blind. </name>
+</text>
+
+<text>
+	<id>349</id>
+	<name>Vous pouvez faire le plein du bateau avec votre jerrican.</name>
+</text>
+
+<text>
+	<id>350</id>
+	<name>Carburant</name>
+</text>
+
+<text>
+	<id>351</id>
+	<name>Il vous faut un jerrican pour mettre du carburant dans ce bateau.</name>
+</text>
+
+<text>
+	<id>352</id>
+	<name>Voulez-vous entrer dans le bunker ?</name>
+</text>
+
+<text>
+	<id>353</id>
+	<name>Voulez-vous quitter le bunker ?
+Emportez vos provisions.</name>
+</text>
+
+<text>
+	<id>354</id>
+	<name>Largages indisponibles sous terre.</name>
+</text>
+
+<text>
+	<id>355</id>
+	<name>Vous êtes évanoui.</name>
+</text>
+
+<text>
+	<id>356</id>
+	<name>Regardez la pub pour reprendre connaissance.</name>
+</text>
+
+<text>
+	<id>357</id>
+	<name>Bunker indisponible, revenez plus tard. </name>
+</text>
+
+<text>
+	<id>358</id>
+	<name>Plus de jeux</name>
+</text>
+
+<text>
+	<id>359</id>
+	<name>Vous allez mourir. Le seul moyen de continuer à jouer est d'utiliser cette injection d'adrénaline après avoir vu une publicité.</name>
+</text>
+
+<text>
+	<id>360</id>
+	<name>Connexion internet nécessaire pour continuer.</name>
+</text>
+
+<text>
+	<id>361</id>
+	<name>Utiliser</name>
+</text>
+
+<text>
+	<id>362</id>
+	<name>Refuser</name>
+</text>
+
+<!--PAD-->
+
+<text>
+	<id>242</id>
+	<name>Accessoires</name>
+</text>
+
+<text>
+	<id>243</id>
+	<name>Cartouchière. Accroît la vitesse de rechargement de 30 %.</name>
+</text>
+
+<text>
+	<id>244</id>
+	<name>Lunette RDS. Réduit légèrement la dispersion.</name>
+</text>
+
+<text>
+	<id>245</id>
+	<name>Lunettes de visée. Réduisent la dispersion, +10 % de probabilités de tir à la tête.</name>
+</text>
+
+<text>
+	<id>246</id>
+	<name>Silencieux : supprime la flamme et le bruit du tir</name>
+</text>
+
+<!--1.3.0 Content-->
+
+<text>
+	<id>363</id>
+	<name>Réparer voiture</name>
+</text>
+
+<text>
+	<id>92</id>
+	<name>Kate "La touriste"
+Équipement de départ : jean, imperméable, tente civile, frontale.
+Compétences débloquées : Chasseur, Vigilance.</name>
+</text>
+
+<text>
+	<id>93</id>
+	<name>Jasmine "La bûcheronne"
+Équipement de départ : pantalon de chasse, t-shirt, béret, hachette, ruban adhésif.
+Compétences débloquées : Hamster, Chameau, Eskimo.</name>
+</text>
+
+<text>
+	<id>94</id>
+	<name>Aika "La pigiste"
+Équipement de départ : jean, t-shirt, casquette, gilet de journaliste, gourde, radio.
+Compétences débloquées : Sprinteur, Éclaireur.</name>
+</text>
+
+<text>
+	<id>140</id>
+	<name>Kate "La touriste"
+Pour débloquer : trouver deux véhicules en état de marche à partir de la 4e île.
+Difficulté "Vétéran" ou supérieure.
+</name>
+</text>
+
+<text>
+	<id>141</id>
+	<name>Jasmine "La bûcheronne"
+Pour débloquer : faire descendre votre karma à -100 puis le remonter à +100 en une session.
+Difficulté "Vétéran" ou supérieure.
+</name>
+</text>
+
+<text>
+	<id>142</id>
+	<name>Aika "La correspondante"
+Pour débloquer : accomplir 3 missions de survivants en une session.
+Difficulté "Vétéran" ou supérieure.
+</name>
+</text>
+
+
+<text>
+	<id>138</id>
+	<name>Terminée</name>
+</text>
+
+<text>
+	<id>139</id>
+	<name>Tâches</name>
+</text>
+
+<text>
+	<id>364</id>
+	<name>Salut ! Notre groupe cherche </name>
+</text>
+
+<text>
+	<id>365</id>
+	<name>En récompense, nous vous offrirons </name>
+</text>
+
+<text>
+	<id>366</id>
+	<name>Merci beaucoup. Voici les coordonnées de votre récompense.</name>
+</text>
+
+<text>
+	<id>367</id>
+	<name>Aucune tâche active.</name>
+</text>
+
+<text>
+	<id>368</id>
+	<name>Coordonnées d'un véhicule en état de marche.</name>
+</text>
+
+<text>
+	<id>369</id>
+	<name>Coordonnées de l'entrée d'un bunker souterrain.</name>
+</text>
+
+<text>
+	<id>370</id>
+	<name>Coordonnées d'un lieu intéressant.</name>
+</text>
+
+<text>
+	<id>371</id>
+	<name>Un groupe de survivants cherche cet objet:</name>
+</text>
+
+<text>
+	<id>372</id>
+	<name>Hé, on a besoin d'aide ! Des brigands ont installé un camp pas loin d'ici. Éliminez-les et nous vous récompenserons.</name>
+</text>
+
+<text>
+	<id>373</id>
+	<name>Vous avez trouvé ce que vous cherchiez ?</name>
+</text>
+
+<text>
+	<id>374</id>
+	<name>Karma</name>
+</text>
+
+<text>
+	<id>375</id>
+	<name>Ouvrir</name>
+</text>
+
+<text>
+	<id>376</id>
+	<name>Coordonnées d'un bateau que nous avons vu sur la côte est.</name>
+</text>
+
+<text>
+	<id>377</id>
+	<name>Hé ! On a été pris en embuscade et on a perdu notre mallette de butin. Ramenez-la-nous et nous vous récompenserons.</name>
+</text>
+
+<text>
+	<id>378</id>
+	<name>Occupez-vous des bandits avant de revenir nous voir.</name>
+</text>
+
+<text>
+	<id>379</id>
+	<name>Vous avez trouvé notre caisse à butin ?</name>
+</text>
+
+<text>
+	<id>380</id>
+	<name>Merci beaucoup ! Voici les coordonnées de votre récompense.</name>
+</text>
+
+<text>
+	<id>381</id>
+	<name>Récompense pour cette tâche :</name>
+</text>
+
+<text>
+	<id>382</id>
+	<name>Un groupe de survivants a perdu sa mallette de butin. Je peux la retrouver et la leur ramener ou l'ouvrir et voler son contenu.</name>
+</text>
+
+<text>
+	<id>383</id>
+	<name>Un groupe de survivants m'a demandé d'éliminer des bandits.</name>
+</text>
+
+<text>
+	<id>384</id>
+	<name>Temps restant :</name>
+</text>
+
+<text>
+	<id>385</id>
+	<name>Jours survécus</name>
+</text>
+
+<text>
+	<id>386</id>
+	<name>Bandits éliminés. Je dois aller demander ma récompense aux survivants.</name>
+</text>
+
+<text>
+	<id>387</id>
+	<name>Échec de la tâche en cours.</name>
+</text>
+
+<text>
+	<id>388</id>
+	<name>Pêcher</name>
+</text>
+
+<text>
+	<id>389</id>
+	<name>Fabriquer canne à pêche</name>
+</text>
+
+<text>
+	<id>390</id>
+	<name>À débloquer</name>
+</text>
+
+<text>
+	<id>391</id>
+	<name>Armes</name>
+</text>
+
+<text>
+	<id>392</id>
+	<name>MAC-10
+Pour débloquer : tuer 200 infectés au total avec des pistolets.
+Difficulté "Normal" ou supérieure.
+Progression :</name>
+</text>
+
+<text>
+	<id>393</id>
+	<name>Saiga-12k
+Pour débloquer : tuer 150 infectés avec n'importe quel fusil.
+Difficulté "Moyen" ou "Vétéran".
+Progression:</name>
+</text>
+
+<text>
+	<id>394</id>
+	<name>AUG
+Pour débloquer : tuer 200 infectés au total avec n'importe quelle arme entièrement automatique.
+Difficulté "Normal" ou supérieure.
+Progression :</name>
+</text>
+
+<text>
+	<id>395</id>
+	<name>MAC-10
+Débloqué.
+Disponibilité : armureries, véhicules de l'OTAN, bunkers souterrains.
+</name>
+</text>
+
+<text>
+	<id>396</id>
+	<name>Saiga-12k
+Débloqué. 
+Disponibilité : armureries, bunkers souterrains, bases militaires.
+</name>
+</text>
+
+<text>
+	<id>397</id>
+	<name>AUG
+Débloqué
+Emplacements : épaves de véhicules armés de l'OTAN, bunkers, bases militaires de l'OTAN
+</name>
+</text>
+
+<text>
+	<id>398</id>
+	<name>Nouvelle arme débloquée!</name>
+</text>
+
+<!--1.4.0 Content-->
+
+<text>
+	<id>416</id>
+	<name>VSS
+Pour débloquer : trouver 6 sites de crash d'hélicoptère en une partie.
+Difficulté "Vétéran".
+Progression:</name>
+</text>
+
+<text>
+	<id>417</id>
+	<name>VSS
+Débloqué.
+Disponibilité : bunkers souterrains, bases militaires de l'EST.</name>
+</text>
+
+<text>
+	<id>418</id>
+	<name>SV-98
+Pour débloquer : tuer 200 infectés avec des fusils de précision.
+Difficulté "Vétéran" ou supérieure.
+Progression :</name>
+</text>
+
+<text>
+	<id>419</id>
+	<name>SV-98
+Débloqué.
+Disponibilité : bunkers souterrains.</name>
+</text>
+
+<text>
+	<id>420</id>
+	<name>Milkor MGL
+Pour débloquer : tuer le "Tank" 3 fois avec des explosifs.
+Difficulté "Légendaire"
+Progression :</name>
+</text>
+
+<text>
+	<id>421</id>
+	<name>Milkor MGL
+Débloqué
+Emplacements : bunkers des zones irradiées</name>
+</text>
+
+<text>
+	<id>422</id>
+	<name>Touchez ce bouton pour lancer la prochaine vague.</name>
+</text>
+
+<text>
+	<id>423</id>
+	<name>Les infectés arrivent !</name>
+</text>
+
+<text>
+	<id>424</id>
+	<name>Zone nettoyée, les ravitaillements arrivent bientôt.</name>
+</text>
+
+<text>
+	<id>425</id>
+	<name>Noël</name>
+</text>
+
+<text>
+	<id>426</id>
+	<name>Halloween</name>
+</text>
+
+<text>
+	<id>427</id>
+	<name>Extension</name>
+</text>
+
+<text>
+	<id>428</id>
+	<name>• De nouveaux infectés festifs apparaissent quand il neige
+• Nouvel objet cosmétique : bonnet de Noël
+• Nouveaux objets : boîte surprise de Noël, guirlande lumineuse</name>
+</text>
+
+<text>
+	<id>429</id>
+	<name>• Les marchands qui apparaissent la nuit ont une apparence spéciale
+• Un nouveau lieu spécial
+• Nouveaux objets cosmétiques : tête de citrouille, chapeau de sorcière</name>
+</text>
+
+<text>
+	<id>430</id>
+	<name>• Contient une série de fonctions d'extension</name>
+</text>
+
+<text>
+	<id>431</id>
+	<name>Fonction : Échange équivalent
+Permet de convertir certains objets du même type dans un sens ou dans l'autre</name>
+</text>
+
+<text>
+	<id>432</id>
+	<name>Fonction : Conservation d'objets
+Capacité supplémentaire +6
+Les objets à l'intérieur sont conservés pour la partie suivante
+Sauvegardé : </name>
+</text>
+
+<text>
+	<id>433</id>
+	<name>Fonction : Mode construction
+Permet de stocker sans condition toutes les constructions déployables</name>
+</text>
+
+<text>
+	<id>434</id>
+	<name>Fonction : Boutique d'expérience
+Permet d'échanger de l'expérience contre des provisions</name>
+</text>
+
+<!--以下娱乐模式-->
+
+<text>
+	<id>435</id>
+	<name>• Les armes, l'équipement et les véhicules ne s'abîment pas
+• (L'activer peut réduire l'expérience de survie)</name>
+</text>
+
+<text>
+	<id>436</id>
+	<name>• Empilement d'objets illimité</name>
+</text>
+
+<text>
+	<id>437</id>
+	<name>• Sang max. +50 %
+• Nourriture et eau max. ×2</name>
+</text>
+
+<text>
+	<id>438</id>
+	<name>• Réapparition sur la côte ouest après la mort</name>
+</text>
+
+<text>
+	<id>439</id>
+	<name>• Barres de vie des créatures masquées
+• Beaucoup plus d'infectés</name>
+</text>
+
+<text>
+	<id>440</id>
+	<name>• Les infectés spéciaux apparaissent plus souvent
+• Dès l'île 3 : vie et dégâts des infectés +50 %
+• Dès l'île 5 : vie et dégâts des infectés ×2</name>
+</text>
+
+<text>
+	<id>441</id>
+	<name>• Ne pas dormir la nuit vous fatigue
+• Une lune de sang tous les 7 jours
+• Pendant la lune de sang, tous les infectés vous repèrent</name>
+</text>
+
+<text>
+	<id>442</id>
+	<name>• Les PNJ armés d'armes automatiques tirent sans arrêt</name>
+</text>
+
+<text>
+	<id>443</id>
+	<name>Les succès ne peuvent pas être débloqués dans les modes spéciaux</name>
+</text>
+
+<!--以上娱乐模式-->
+
+<text>
+	<id>444</id>
+	<name>Survie</name>
+</text>
+
+<text>
+	<id>445</id>
+	<name>Spécial</name>
+</text>
+
+<text>
+	<id>446</id>
+	<name>Commencer</name>
+</text>
+
+<text>
+	<id>447</id>
+	<name>Vague </name>
+</text>
+
+<!--1.7-->
+
+<text>
+	<id>448</id>
+	<name>Sortir</name>
+</text>
+
+<text>
+	<id>449</id>
+	<name>Déloger</name>
+</text>
+
+<text>
+	<id>450</id>
+	<name>Diviser</name>
+</text>
+
+<text>
+	<id>451</id>
+	<name>Réparez ce bateau avec un tas de bois pour aller plus loin. Abattez un arbre avec une hache pour obtenir un tas de bois.</name>
+</text>
+
+<text>
+	<id>452</id>
+	<name>Tiens ! Voilà des objets ! Approchez pour les récupérer.</name>
+</text>
+
+<text>
+	<id>453</id>
+	<name>Ici, vous pouvez consulter tous les objets que vous avez ramassés.</name>
+</text>
+
+<text>
+	<id>454</id>
+	<name>Cet emplacement correspond à vos mains. Il est disponible même si vous n’avez pas d'autre équipement. Touchez pour utiliser les objets.</name>
+</text>
+
+<text>
+	<id>455</id>
+	<name>Bienvenue, survivant. Vous êtes coincé sur une petite île et votre seule chance d’en atteindre une autre est de trouver un bateau.</name>
+</text>
+
+<text>
+	<id>456</id>
+	<name>Déplacement en touchant/tirant</name>
+</text>
+
+<text>
+	<id>457</id>
+	<name>Déplacement avec le stick</name>
+</text>
+
+<text>
+	<id>458</id>
+	<name>Choisissez le mode de déplacement. Vous pouvez en changer à tout moment.</name>
+</text>
+
+<text>
+	<id>459</id>
+	<name>Tant que vous survivez et tuez des ennemis, vous obtenez des points d’expérience (EXP) pour débloquer des compétences.</name>
+</text>
+
+<text>
+	<id>460</id>
+	<name>Île A</name>
+</text>
+
+<text>
+	<id>461</id>
+	<name>Utilisez le bouton interagir pour récupérer des objets et interagir.</name>
+</text>
+
+<text>
+	<id>462</id>
+	<name>Mettre dans le sac</name>
+</text>
+
+<text>
+	<id>463</id>
+	<name>Retirer</name>
+</text>
+
+<text>
+	<id>464</id>
+	<name>Naviguez entre les modes mêlée et à distance.</name>
+</text>
+
+<text>
+	<id>465</id>
+	<name>Aïe, vous perdez du sang.
+Trouvez un pansement ou faites de la charpie avec votre t-shirt.</name>
+</text>
+
+<text>
+	<id>466</id>
+	<name>Votre niveau de sang est tombé à zéro. Heureusement pour vous, il ne s'agit que d'un didacticiel et vous allez être soigné. Poursuivez.</name>
+</text>
+
+<text>
+	<id>467</id>
+	<name>Pour gérer les objets de votre inventaire, utilisez la fonction tirer-déposer.</name>
+</text>
+
+<text>
+	<id>468</id>
+	<name>Regardez, une arme à feu ! On en trouve d’ordinaire sur les terrains militaires.</name>
+</text>
+
+<text>
+	<id>469</id>
+	<name>Voici un infecté ! Approchez-vous de lui pour l'attaquer. Le combat se déclenche automatiquement.</name>
+</text>
+
+<text>
+	<id>470</id>
+	<name>Des loups ! Ne faites pas de bruit, ils sont très dangereux, surtout en meute.</name>
+</text>
+
+<text>
+	<id>471</id>
+	<name>Une pompe à eau. Utilisez-la pour vous désaltérer et pour remplir votre gourde ou votre bouteille.</name>
+</text>
+
+<text>
+	<id>472</id>
+	<name>Une voiture abandonnée. Regardez si vous trouvez du butin dans le coffre en vous approchant de l'arrière de la voiture.</name>
+</text>
+
+<text>
+	<id>473</id>
+	<name>Vous pouvez chasser les cerfs puis les écorcher avec un couteau pour obtenir de la viande.</name>
+</text>
+
+<text>
+	<id>474</id>
+	<name>Vous pouvez chasser les lapins puis les écorcher avec un couteau pour obtenir de la viande.</name>
+</text>
+
+<text>
+	<id>475</id>
+	<name>Vous pouvez récolter des baies dans certains buissons. Regardez autour de vous.</name>
+</text>
+
+<text>
+	<id>476</id>
+	<name>Revenir à la peinture du véhicule</name>
+</text>
+
+<text>
+	<id>477</id>
+	<name>Détacher le chargeur du tambour</name>
+</text>
+
+<text>
+	<id>478</id>
+	<name>Couleur du colorant</name>
+</text>
+
+<text>
+	<id>479</id>
+	<name>Retirer le colorant</name>
+</text>
+
+<text>
+	<id>480</id>
+	<name>Changer</name>
+</text>
+
+<text>
+	<id>481</id>
+	<name>Supprimer une parcelle agricole</name>
+</text>
+
+<text>
+	<id>482</id>
+	<name>Teinture noire</name>
+</text>
+
+<text>
+	<id>483</id>
+	<name>Changer le style de la carte</name>
+</text>
+
+<text>
+	<id>484</id>
+	<name>Aboiements de chien : désactivé</name>
+</text>
+
+<text>
+	<id>485</id>
+	<name>Aboiements de chien : activé</name>
+</text>
+
+<text>
+	<id>486</id>
+	<name>Régler la minuterie et lancer</name>
+</text>
+
+<text>
+	<id>487</id>
+	<name>Filtrer l'eau du lac</name>
+</text>
+
+<text>
+	<id>488</id>
+	<name>Supprimer les NVG</name>
+</text>
+
+<text>
+	<id>489</id>
+	<name>Installer une lampe de poche</name>
+</text>
+
+<text>
+	<id>490</id>
+	<name>Installer le NVG</name>
+</text>
+
+<text>
+	<id>491</id>
+	<name>Retirer la lampe de poche</name>
+</text>
+
+<text>
+	<id>492</id>
+	<name>Libération</name>
+</text>
+
+<text>
+	<id>493</id>
+	<name>Creuse une tombe</name>
+</text>
+
+<text>
+	<id>494</id>
+	<name>Jusqu'à une parcelle agricole</name>
+</text>
+
+<text>
+	<id>495</id>
+	<name>Renforcer le véhicule</name>
+</text>
+
+<text>
+	<id>496</id>
+	<name>Déployer le générateur</name>
+</text>
+
+<text>
+	<id>497</id>
+	<name>Installer un projecteur</name>
+</text>
+
+<text>
+	<id>498</id>
+	<name>Voir l'île normale</name>
+</text>
+
+<text>
+	<id>499</id>
+	<name>Voir l'île aux neiges</name>
+</text>
+
+<text>
+	<id>500</id>
+	<name>English</name>
+</text>
+
+<text>
+	<id>501</id>
+	<name>Fermer hermétiquement (bloque l'air contaminé)</name>
+</text>
+
+<text>
+	<id>502</id>
+	<name>Fabriquer une grenade artisanale</name>
+</text>
+
+<text>
+	<id>503</id>
+	<name>Deutsch</name>
+</text>
+
+<text>
+	<id>504</id>
+	<name>Español</name>
+</text>
+
+<text>
+	<id>505</id>
+	<name>Русский</name>
+</text>
+
+<text>
+	<id>506</id>
+	<name>Čeština</name>
+</text>
+
+<text>
+	<id>507</id>
+	<name>Cauchemar</name>
+</text>
+
+<text>
+	<id>508</id>
+	<name>Donner du sang à un coéquipier</name>
+</text>
+
+<text>
+	<id>509</id>
+	<name>Construire une clôture en tôle</name>
+</text>
+
+<text>
+	<id>510</id>
+	<name>Mode entièrement automatique</name>
+</text>
+
+<text>
+	<id>511</id>
+	<name>Mode semi-automatique</name>
+</text>
+
+<text>
+	<id>512</id>
+	<name>...</name>
+</text>
+
+<text>
+	<id>513</id>
+	<name>Remballer</name>
+</text>
+
+<text>
+	<id>514</id>
+	<name>Charger la batterie</name>
+</text>
+
+<text>
+	<id>515</id>
+	<name>Démanteler</name>
+</text>
+
+<text>
+	<id>516</id>
+	<name>Détacher les pièces jointes</name>
+</text>
+
+<text>
+	<id>517</id>
+	<name>Cuire des œufs au plat</name>
+</text>
+
+<text>
+	<id>518</id>
+	<name>Cuire le steak au poivre</name>
+</text>
+
+<text>
+	<id>519</id>
+	<name>Cuisiner la shakchouka</name>
+</text>
+
+
+
+
+
+	<text>
+		<id>520</id>
+		<name>简体中文</name>
+	</text>
+	<text>
+		<id>521</id>
+		<name>Français</name>
+	</text>
+	<text>
+		<id>522</id>
+		<name>Italiano</name>
+	</text>
+	<text>
+		<id>523</id>
+		<name>Deutsch</name>
+	</text>
+	<text>
+		<id>524</id>
+		<name>Español</name>
+	</text>
+	<text>
+		<id>525</id>
+		<name>English</name>
+	</text>
+
+	<text>
+		<id>526</id>
+		<name>Русский язык</name>
+	</text>
+	<text>
+		<id>527</id>
+		<name>Português</name>
+	</text>
+<text>
+	<id>528</id>
+	<name>001</name>
+</text>
+<text>
+	<id>529</id>
+	<name>002</name>
+</text>
+
+<text>
+	<id>530</id>
+	<name>Pour débloquer un succès, il faut remplir les conditions en une seule vie.
+Les succès ont trois niveaux : bronze, argent et or.
+Les difficultés plus élevées débloquent des niveaux plus élevés.
+</name>
+</text>
+
+<text>
+	<id>531</id>
+	<name>Statistiques</name>
+</text>
+
+<text>
+	<id>532</id>
+	<name>Compétences</name>
+</text>
+
+<text>
+	<id>533</id>
+	<name>Score</name>
+</text>
+
+<text>
+	<id>534</id>
+	<name>Options</name>
+</text>
+
+<text>
+	<id>535</id>
+	<name>Classement</name>
+</text>
+
+<text>
+	<id>536</id>
+	<name>Score pour débloquer:</name>
+</text>
+
+<text>
+	<id>537</id>
+	<name>Quitter</name>
+</text>
+
+<text>
+	<id>538</id>
+	<name>Connexion trop lente !</name>
+</text>
+
+<text>
+	<id>539</id>
+	<name>Annuler</name>
+</text>
+
+<text>
+	<id>540</id>
+	<name>Voulez-vous vraiment quitter le jeu ? Il faudra reprendre le didacticiel.</name>
+</text>
+
+<text>
+	<id>541</id>
+	<name>Voulez-vous vraiment quitter le jeu ? Votre partie sera sauvegardée.</name>
+</text>
+
+<text>
+	<id>542</id>
+	<name>Vous ętes mort</name>
+</text>
+
+<text>
+	<id>543</id>
+	<name>Enregistrer des éléments</name>
+</text>
+
+<text>
+	<id>544</id>
+	<name>Déployer une tente civile</name>
+</text>
+
+<text>
+	<id>545</id>
+	<name>Déployer du fil de fer barbelé</name>
+</text>
+
+<text>
+	<id>546</id>
+	<name>Déployer une mine terrestre</name>
+</text>
+
+<text>
+	<id>547</id>
+	<name>Déployer Claymore</name>
+</text>
+
+<text>
+	<id>548</id>
+	<name>Déployer la réserve de butin</name>
+</text>
+
+<text>
+	<id>549</id>
+	<name>Installer une barricade en bois</name>
+</text>
+
+<text>
+	<id>550</id>
+	<name>Déployer une clôture métallique</name>
+</text>
+
+<text>
+	<id>551</id>
+	<name>Déployer le générateur</name>
+</text>
+
+<text>
+	<id>552</id>
+	<name>Déployer un projecteur</name>
+</text>
+
+<text>
+	<id>553</id>
+	<name>Lit de déploiement</name>
+</text>
+
+<text>
+	<id>554</id>
+	<name>Déployer une mangeoire</name>
+</text>
+
+<text>
+	<id>555</id>
+	<name>Magasiner les couvre-chefs</name>
+</text>
+
+<text>
+	<id>556</id>
+	<name>Magasiner des vêtements haut de gamme</name>
+</text>
+
+<text>
+	<id>557</id>
+	<name>Pantalons de magasin</name>
+</text>
+
+<text>
+	<id>558</id>
+	<name>Défense d'un coéquipier : </name>
+</text>
+
+<text>
+	<id>559</id>
+	<name>Donner le couvre-chef actuel au coéquipier</name>
+</text>
+
+<text>
+	<id>560</id>
+	<name>Donner le gilet actuel au coéquipier</name>
+</text>
+
+<text>
+	<id>561</id>
+	<name>Donner le haut actuel au coéquipier</name>
+</text>
+
+<text>
+	<id>562</id>
+	<name>Donner le pantalon actuel au coéquipier</name>
+</text>
+
+<text>
+	<id>563</id>
+	<name>Installer sur la tente</name>
+</text>
+
+<text>
+	<id>564</id>
+	<name>Torche artisanale</name>
+</text>
+
+
+
+
+
+
+<text>
+	<id>601</id>
+	<name>Lapin
+Un lièvre sauvage commun qui s'enfuit à toute vitesse dès qu'on l'approche.
+Santé : 5</name>
+</text>
+
+<text>
+	<id>602</id>
+	<name>Cerf
+Un cerf sauvage commun, méfiant envers toutes les créatures alentour.
+Santé : 80</name>
+</text>
+
+<text>
+	<id>603</id>
+	<name>Cerf albinos
+Un cerf albinos extrêmement rare ; sa fourrure blanche semble se fondre dans la neige.
+Santé : 80</name>
+</text>
+
+<text>
+	<id>604</id>
+	<name>Loup
+Une créature sauvage dangereuse qui se déplace généralement en meute.
+Santé : 50</name>
+</text>
+
+<text>
+	<id>605</id>
+	<name>Ours
+La créature sauvage la plus dangereuse, au physique puissant et aux attaques terribles.
+Santé : 500</name>
+</text>
+
+<text>
+	<id>606</id>
+	<name>Poule
+Ancien animal d'élevage, on en voit encore dans les fermes.
+Santé : 5
+Nourriture préférée : canneberges, plaquebières, framboises, baies de sureau, vers de terre</name>
+</text>
+
+<text>
+	<id>607</id>
+	<name>Cochon
+Ancien animal d'élevage, on en voit encore dans les fermes.
+Santé : 20
+Nourriture préférée : tomates, pommes, bananes, courgettes, poivrons,
+oranges, canneberges, plaquebières, framboises, baies de sureau</name>
+</text>
+
+<text>
+	<id>608</id>
+	<name>Chien
+Le compagnon le plus fiable, capable de vous aider de bien des façons.
+Santé : aucune</name>
+</text>
+
+<text>
+	<id>609</id>
+	<name>Infecté
+Une personne ordinaire qui n'a pas survécu à l'épidémie et cherche à déchiqueter tout être vivant qu'elle voit.
+Santé : 60 / 120 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>610</id>
+	<name>Rampant
+Se déplace plus vite qu'un infecté ordinaire et il est plus dangereux.
+Santé : 80 / 160 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>611</id>
+	<name>Embusqué
+Contrairement aux autres infectés, il ne cherche pas de cible : il se cache et frappe mortellement les passants imprudents.
+Santé : 60 / 120 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>612</id>
+	<name>Soldat infecté
+Un militaire infecté, plus robuste qu'un infecté ordinaire.
+Santé : 100 / 200 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>613</id>
+	<name>Infecté en combinaison jaune
+Un infecté boursouflé ; sa combinaison est remplie d'un liquide corrosif mortel qui jaillit à sa mort.
+Santé : 80 / 160 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>614</id>
+	<name>Infecté en combinaison rouge
+Un long contact avec des produits chimiques l'a fait muter : il est plus rapide et laisse encore plus de poison derrière lui.
+Santé : 120 / 240 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>615</id>
+	<name>Hurleur
+Cet infecté chétif ne peut pas vous blesser, mais son cri attire les infectés proches qui vous attaquent tous ensemble.
+Santé : 50 / 100 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>616</id>
+	<name>Policier infecté
+Le virus lui a laissé l'instinct de tirer, ce qui le rend plus dangereux qu'un infecté ordinaire.
+Santé : 100 / 200 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>617</id>
+	<name>Officier infecté
+Officier avant l'infection : plus robuste qu'un infecté ordinaire, il a gardé l'instinct de tirer.
+Santé : 120 / 240 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>618</id>
+	<name>Infecté antiémeute
+Armé jusqu'aux dents de son vivant, il fait désormais partie des infectés.
+Santé : 250 / 500 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>619</id>
+	<name>Sauteur
+Le virus a fortement amélioré ses bonds, ce qui lui permet de se jeter sur sa cible.
+Santé : 150 / 300 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>620</id>
+	<name>Cracheur
+Sa bouche, transformée par le virus, contient beaucoup de liquide mortel qu'il crache sur tout être vivant qu'il voit.
+Santé : 100 / 200 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>621</id>
+	<name>Coureur
+Ancien athlète accompli ; son agilité passée lui permet d'esquiver vos attaques à distance.
+Santé : 100 / 200 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>622</id>
+	<name>Instructeur infecté
+Le virus a conservé sa force et son agilité, et il tente d'esquiver vos attaques à distance.
+Santé : 120 / 240 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>623</id>
+	<name>Smoker
+Cet infecté répugnant a une langue extrêmement longue et tente d'attirer à lui toute créature qu'il voit.
+Santé : 100 / 200 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>624</id>
+	<name>Grenadier infecté
+Cet infecté porte encore plusieurs grenades inutilisées ; attaquez-le de la bonne manière et gardez vos distances.
+Santé : 100 / 200 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>625</id>
+	<name>Gorka armé
+Un infecté bien équipé qui a gardé l'instinct de tirer ; il arrose de rafales tout être vivant qu'il voit.
+Santé : 175 / 350 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>626</id>
+	<name>Infecté en armure lourde
+Un infecté bien équipé ; l'armure lourde qu'il portait de son vivant le protège désormais très bien.
+Santé : aucune / 1000 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>627</id>
+	<name>Sorcière
+Une infectée apparemment inoffensive, assise par terre à pleurer sans arrêt. Mieux vaut ne pas la déranger...
+Santé : 500 / 1000 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>628</id>
+	<name>Infecté irradié
+Une longue exposition aux radiations l'a horriblement fait muter : plus mortel et plus rapide.
+Santé : aucune / 500 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>629</id>
+	<name>Chercheur infecté
+Un scientifique qui cherchait un remède ; infecté, il s'est injecté un remède raté et a horriblement muté.
+Santé : aucune / 1000 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>630</id>
+	<name>Destructeur
+L'un des membres de cet infecté terrifiant s'est atrophié, remplacé par une énorme griffe puissante.
+Santé : aucune / 1500 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>631</id>
+	<name>Tank
+Un infecté terrifiant ; le virus a énormément renforcé son corps et sa force. L'affronter au corps-à-corps est sans doute une erreur.
+Santé : 2000 / 4000 (zone irradiée)</name>
+</text>
+
+<text>
+	<id>632</id>
+	<name>Survivants
+Survivants neutres : n'attaquent pas d'eux-mêmes et peuvent commercer avec vous
+Survivants hostiles : loups solitaires de l'apocalypse qui attaquent tous les survivants
+Survivants amicaux : ne vous attaqueront jamais et veulent survivre avec vous
+Santé : 100</name>
+</text>
+
+<text>
+	<id>633</id>
+	<name>Bandit noir
+Des individus dangereux qui agissent en groupe dans l'apocalypse ; bien armés, ils attaquent les autres survivants.
+Santé : 110</name>
+</text>
+
+<text>
+	<id>634</id>
+	<name>Bandit noir en Gorka
+Un membre gradé des bandits noirs, mieux équipé et plus menaçant.
+Santé : 250</name>
+</text>
+
+<text>
+	<id>635</id>
+	<name>Bandit noir en combinaison
+L'équipe d'exploration des bandits noirs dans les zones irradiées ; très bien armés et extrêmement dangereux.
+Santé : 150</name>
+</text>
+
+<text>
+	<id>636</id>
+	<name>Bandit noir en Altyn
+Les bandits noirs les mieux protégés, avec une très forte envie d'attaquer.
+Santé : 400</name>
+</text>
+
+<text>
+	<id>637</id>
+	<name>Armée
+La meilleure unité de la faction neutre ; elle peut vous offrir de meilleurs échanges et un abri.
+Santé : 300</name>
+</text>
+
+<text>
+	<id>638</id>
+	<name>Rebelle en armure lourde
+L'une des unités les plus fortes de la faction hostile, avec d'excellentes armes et l'armure la plus solide.
+Santé : 600</name>
+</text>
+
+<text>
+	<id>639</id>
+	<name>Rebelle en tenue ghillie
+L'une des unités les plus fortes de la faction hostile, très discrète et agressive.
+Santé : 300</name>
+</text>
+
+
+
+
+<text>
+	<id>645</id>
+	<name>Modes occasionnels :</name>
+</text>
+
+<text>
+	<id>646</id>
+	<name>Violation</name>
+</text>
+
+<text>
+	<id>647</id>
+	<name>Voulez-vous vraiment quitter le jeu ?
+La progression de ce mode n'est pas sauvegardée</name>
+</text>
+
+<text>
+	<id>648</id>
+	<name>Aucune carte dans ce mode</name>
+</text>
+
+<text>
+	<id>649</id>
+	<name>Violation</name>
+</text>
+
+<text>
+	<id>650</id>
+	<name>Tutoriel</name>
+</text>
+
+<text>
+	<id>651</id>
+	<name>Vous pouvez réparer ce bateau avec des bûches pour vous rendre sur l'île suivante. Utilisez une hache pour abattre un arbre et obtenir des bûches.</name>
+</text>
+
+<text>
+	<id>652</id>
+	<name>Il semble y avoir des fournitures ici. Rapprochez-vous pour les récupérer.</name>
+</text>
+
+<text>
+	<id>653</id>
+	<name>Vous pouvez vérifier vos articles dans l'inventaire.</name>
+</text>
+
+<text>
+	<id>654</id>
+	<name>Ceci est votre barre de raccourcis. Il est utilisable même sans emplacements d'équipement. Appuyez pour sélectionner un élément.</name>
+</text>
+
+<text>
+	<id>655</id>
+	<name>Bienvenue, survivant. Vous êtes bloqué sur une petite île. Votre seul moyen d’accéder à d’autres îles est de trouver un bateau ou un pont sur la côte est.</name>
+</text>
+
+<text>
+	<id>656</id>
+	<name>Appuyez ou faites glisser pour déplacer votre personnage.</name>
+</text>
+
+<text>
+	<id>657</id>
+	<name>Utilisez le stick virtuel pour vous déplacer.</name>
+</text>
+
+<text>
+	<id>658</id>
+	<name>Choisissez votre méthode de mouvement préférée. Vous pouvez le modifier à tout moment dans les paramètres.</name>
+</text>
+
+<text>
+	<id>659</id>
+	<name>Au fur et à mesure que vous tuez des ennemis et jouez plus longtemps, vous gagnez des points d'expérience. Vous pouvez utiliser XP pour débloquer de nouvelles compétences.</name>
+</text>
+
+<text>
+	<id>660</id>
+	<name>Sélectionnez une compétence pour investir des points et apprenez-la. Chaque compétence a deux niveaux.</name>
+</text>
+
+<text>
+	<id>661</id>
+	<name>Appuyez sur le bouton d'interaction pour récupérer des objets ou interagir.</name>
+</text>
+
+<text>
+	<id>662</id>
+	<name>Vous disposez désormais d'une arme à distance. L'équiper vise automatiquement. Appuyez sur le bouton de tir pour tirer.</name>
+</text>
+
+<text>
+	<id>663</id>
+	<name>Lorsque vous disposez des munitions appropriées, appuyez sur le bouton de rechargement pour recharger.</name>
+</text>
+
+<text>
+	<id>664</id>
+	<name>Basculez entre les armes de mêlée et les armes à distance. Ordre : Mêlée -&gt; Primaire -&gt; Secondaire.</name>
+</text>
+
+<text>
+	<id>665</id>
+	<name>Vous saignez.
+Trouvez un pansement ou déchirez votre T-shirt en lambeaux pour le panser.</name>
+</text>
+
+<text>
+	<id>666</id>
+	<name>Votre santé est vide. Dans le didacticiel, vous serez complètement guéri pour continuer.</name>
+</text>
+
+<text>
+	<id>667</id>
+	<name>Vous pouvez faire glisser des éléments pour organiser votre inventaire.</name>
+</text>
+
+<text>
+	<id>668</id>
+	<name>C'est une arme à feu. Les armes à feu peuvent généralement être trouvées dans les bases militaires et les magasins d’armes.</name>
+</text>
+
+<text>
+	<id>669</id>
+	<name>Il y a un infecté devant. Votre personnage attaquera automatiquement à proximité.</name>
+</text>
+
+<text>
+	<id>670</id>
+	<name>C'est un loup. Apparaît souvent en meute, assez dangereux.</name>
+</text>
+
+<text>
+	<id>671</id>
+	<name>C'est une pompe à eau. Vous pouvez y boire directement ou remplir des récipients.</name>
+</text>
+
+<text>
+	<id>672</id>
+	<name>C'est une voiture accidentée. Vous pouvez rechercher des fournitures dans le coffre.</name>
+</text>
+
+<text>
+	<id>673</id>
+	<name>Vous pouvez chasser le cerf et utiliser un couteau pour obtenir du gibier.</name>
+</text>
+
+<text>
+	<id>674</id>
+	<name>Vous pouvez chasser les lapins et utiliser un couteau pour obtenir de la viande de lapin.</name>
+</text>
+
+<text>
+	<id>675</id>
+	<name>Vous pouvez regarder autour de vous et cueillir des baies dans certains buissons.</name>
+</text>
+
+<text>
+	<id>676</id>
+	<name>Voulez-vous entrer dans le sous-marin irradié ?</name>
+</text>
+
+<text>
+	<id>677</id>
+	<name>Voulez-vous quitter le sous-marin irradié ?</name>
+</text>
+
+<text>
+	<id>678</id>
+	<name>Île B</name>
+</text>
+
+<text>
+	<id>679</id>
+	<name>Île C</name>
+</text>
+
+
+
+<text>
+	<id>701</id>
+	<name>Tout-terrain léger UAZ
+Peut être renforcé (renforcé, les collisions ne coûtent pas de durabilité)
+Durabilité : 800
+Réservoir : 150
+Vitesse : 225</name>
+</text>
+
+<text>
+	<id>702</id>
+	<name>Berline Volga
+Peut être renforcée (renforcée, les collisions ne coûtent pas de durabilité)
+Durabilité : 550
+Réservoir : 100
+Vitesse : 275</name>
+</text>
+
+<text>
+	<id>703</id>
+	<name>Humvee militaire
+Peut être renforcé (renforcé, les collisions ne coûtent pas de durabilité)
+Durabilité : 800
+Réservoir : 150
+Vitesse : 275</name>
+</text>
+
+<text>
+	<id>704</id>
+	<name>Camion V3S
+Peut être renforcé (renforcé, les collisions ne coûtent pas de durabilité), dégâts d'impact +50 %
+Durabilité : 800
+Réservoir : 300
+Vitesse : 175</name>
+</text>
+
+<text>
+	<id>705</id>
+	<name>Blindé amphibie BRDM-2
+Ne peut pas être renforcé ; les collisions ne coûtent pas de durabilité ; dégâts des balles réduits
+Durabilité : 800
+Réservoir : 200
+Vitesse : 250</name>
+</text>
+
+<text>
+	<id>706</id>
+	<name>Moto lourde Ural M62
+Durabilité : aucune
+Réservoir : 100
+Vitesse : 300</name>
+</text>
+
+
+</list>

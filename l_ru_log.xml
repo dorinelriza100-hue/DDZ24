@@ -1,0 +1,1153 @@
+<?xml version="1.0" ?>
+
+<list>
+
+<!--Player phrases-->
+
+<text>
+	<id>0</id>
+	<name></name>
+</text>
+
+<text>
+	<id>1</id>
+	<name>Кровотечение остановилось.</name>
+</text>
+
+<text>
+	<id>2</id>
+	<name>Я чувствую себя хорошо.</name>
+</text>
+
+<text>
+	<id>3</id>
+	<name>Я чувствую, как теряю кровь.</name>
+</text>
+
+<text>
+	<id>4</id>
+	<name>Я замерзаю.</name>
+</text>
+
+<text>
+	<id>5</id>
+	<name>Я умираю от голода.</name>
+</text>
+
+<text>
+	<id>6</id>
+	<name>Я умираю от жажды.</name>
+</text>
+
+<text>
+	<id>7</id>
+	<name>Я нашел кое-что в этом багажнике.</name>
+</text>
+
+<text>
+	<id>8</id>
+	<name>В этом багажнике ничего нет.</name>
+</text>
+
+<!--Player phrase: when no ammo for reloading-->
+<text>
+	<id>9</id>
+	<name>Боеприпасы закончились.</name>
+</text>
+<!--Player phrase: when ranged weapon is empited-->
+<text>
+	<id>10</id>
+	<name>Магазин пуст.</name>
+</text>
+
+<text>
+	<id>11</id>
+	<name>Оружие поломалось!</name>
+</text>
+
+<text>
+	<id>12</id>
+	<name>В этом насосе нет воды.</name>
+</text>
+
+<text>
+	<id>13</id>
+	<name>Я не хочу пить.</name>
+</text>
+
+<text>
+	<id>14</id>
+	<name>Я съел сырой стейк.</name>
+</text>
+
+<text>
+	<id>15</id>
+	<name>Для этого мне нужен водяной насос.</name>
+</text>
+
+<text>
+	<id>16</id>
+	<name>Я наполнил ее водой из водяного насоса.</name>
+</text>
+
+<text>
+	<id>17</id>
+	<name>Я съел </name>
+</text>
+
+<text>
+	<id>18</id>
+	<name>Я выпил </name>
+</text>
+
+<text>
+	<id>19</id>
+	<name>Я использовал </name>
+</text>
+
+<text>
+	<id>32</id>
+	<name>Оружие полностью заряжено.</name>
+</text>
+
+<text>
+	<id>33</id>
+	<name>Патроны заряжены.</name>
+</text>
+
+<!--Player phrase: when trying to load wrong ammo-->
+<text>
+	<id>34</id>
+	<name>Не помещается.</name>
+</text>
+
+<text>
+	<id>35</id>
+	<name>Я остановил кровотечение.</name>
+</text>
+
+<text>
+	<id>36</id>
+	<name>Я не истекаю кровью.</name>
+</text>
+
+<text>
+	<id>37</id>
+	<name>Переливание крови завершено.</name>
+</text>
+
+<!--Player phrase: when trying to load battery to nvg/headlamp-->
+<text>
+	<id>38</id>
+	<name>Батарея установлена.</name>
+</text>
+
+<text>
+	<id>39</id>
+	<name>Мне нужен налобный фонарь или очки ночного видения.</name>
+</text>
+
+<text>
+	<id>40</id>
+	<name>Мне нужно положить комплект для костра на землю, чтобы разжечь костер.</name>
+</text>
+
+<text>
+	<id>41</id>
+	<name>Я выпил виски.</name>
+</text>
+
+<text>
+	<id>42</id>
+	<name>Переливание физраствора завершено.</name>
+</text>
+
+<text>
+	<id>43</id>
+	<name>Я принял витамины.</name>
+</text>
+
+<text>
+	<id>44</id>
+	<name>Оружие поломалось.</name>
+</text>
+
+<text>
+	<id>45</id>
+	<name>Оружие почищено.</name>
+</text>
+
+<text>
+	<id>46</id>
+	<name>Я принял тетрациклин.</name>
+</text>
+
+<text>
+	<id>47</id>
+	<name>Автомобиль заправлен.</name>
+</text>
+
+<text>
+	<id>48</id>
+	<name>Для этого мне нужен автомобиль.</name>
+</text>
+
+<text>
+	<id>49</id>
+	<name>Бутылка пустая.</name>
+</text>
+
+<text>
+	<id>50</id>
+	<name>Я отпил из бутылки с водой.</name>
+</text>
+
+<text>
+	<id>51</id>
+	<name>Фляга пустая.</name>
+</text>
+
+<text>
+	<id>52</id>
+	<name>Я отпил из фляги.</name>
+</text>
+
+<text>
+	<id>53</id>
+	<name>Мина установлена.</name>
+</text>
+
+<text>
+	<id>54</id>
+	<name>Капкан установлен.</name>
+</text>
+
+<text>
+	<id>55</id>
+	<name>Автомобиль отремонтирован.</name>
+</text>
+
+<text>
+	<id>56</id>
+	<name>Я приготовил стейк.</name>
+</text>
+
+<text>
+	<id>57</id>
+	<name>Для этого мне нужен костер.</name>
+</text>
+
+<text>
+	<id>58</id>
+	<name>Я съел жареное мясо.</name>
+</text>
+
+<text>
+	<id>59</id>
+	<name>Я выпил Nuko Cola. Чувствую себя прекрасно!</name>
+</text>
+
+<text>
+	<id>60</id>
+	<name>Добыча освежевана.</name>
+</text>
+
+<text>
+	<id>61</id>
+	<name>Нечего свежевать.</name>
+</text>
+
+<text>
+	<id>62</id>
+	<name>Нет свободных слотов.</name>
+</text>
+
+<text>
+	<id>63</id>
+	<name>Нож поломался.</name>
+</text>
+
+<text>
+	<id>64</id>
+	<name>Для этого мне нужно больше деревянных палок.</name>
+</text>
+
+<text>
+	<id>65</id>
+	<name>Налобный фонарь сломался.</name>
+</text>
+
+<text>
+	<id>66</id>
+	<name>Очки ночного видения сломались.</name>
+</text>
+
+<text>
+	<id>67</id>
+	<name>Я выпил квас.</name>
+</text>
+
+<text>
+	<id>68</id>
+	<name>Мне потребуется кирка, вилы или лопата.</name>
+</text>
+
+<text>
+	<id>69</id>
+	<name>Невозможно посадить здесь.</name>
+</text>
+
+<text>
+	<id>70</id>
+	<name>Посадил.</name>
+</text>
+
+<text>
+	<id>71</id>
+	<name>Установлено.</name>
+</text>
+
+<text>
+	<id>72</id>
+	<name>Мне нужен нож, чтобы освежевать добычу.</name>
+</text>
+
+<!-- When trying to switch to firearm and you dont have any  -->
+<text>
+	<id>73</id>
+	<name>У меня нет оружия дальнего боя.</name>
+</text>
+
+<text>
+	<id>74</id>
+	<name>Коснитесь здесь, чтобы бросить сигнальную шашку.</name>
+</text>
+
+<text>
+	<id>75</id>
+	<name>Коснитесь здесь, чтобы бросить гранату.</name>
+</text>
+
+<text>
+	<id>76</id>
+	<name>Она уже полная.</name>
+</text>
+
+<text>
+	<id>77</id>
+	<name>Я отпил из водяного насоса.</name>
+</text>
+
+<text>
+	<id>78</id>
+	<name>Я хочу съесть что-нибудь.</name>
+</text>
+
+<text>
+	<id>79</id>
+	<name>Я хочу выпить что-нибудь.</name>
+</text>
+
+<text>
+	<id>80</id>
+	<name>Довольно холодно.</name>
+</text>
+
+<text>
+	<id>81</id>
+	<name>Я начинаю замерзать.</name>
+</text>
+
+<text>
+	<id>82</id>
+	<name>Я начинаю согреваться.</name>
+</text>
+
+<text>
+	<id>83</id>
+	<name>Мне нужно больше заряда аккумулятора.</name>
+</text>
+
+<text>
+	<id>84</id>
+	<name>Похоже, поблизости нет обломков военной техники.</name>
+</text>
+
+<text>
+	<id>85</id>
+	<name>Похоже, что поблизости есть обломки военной техники.</name>
+</text>
+
+<!-- Friend bots phrase: on health lower than 50%  -->
+<text>
+	<id>100</id>
+	<name>Черт, я серьезно ранен.</name>
+</text>
+
+<!-- Friend bots phrases: when player get into house, bot starts patroling entrance  -->
+<text>
+	<id>101</id>
+	<name>Хорошо, я постою на страже.</name>
+</text>
+
+<text>
+	<id>102</id>
+	<name>Я тебя прикрою, пока ты ищешь добычу.</name>
+</text>
+
+<!-- Friend bots phrase: when player gets on firing line -->
+<text>
+	<id>103</id>
+	<name>Ты блокируешь цель!</name>
+</text>
+
+<!-- Friend bots phrase: on health lower than 50%  -->
+<text>
+	<id>104</id>
+	<name>Эй! Давай объединимся!</name>
+</text>
+
+<!-- Enemy Melee bot phrases on getting hit from firearm-->
+<text>
+	<id>105</id>
+	<name>Так не честно!</name>
+</text>
+
+<text>
+	<id>106</id>
+	<name>Черт, у него пистолет!</name>
+</text>
+
+<text>
+	<id>107</id>
+	<name>Твою мать!</name>
+</text>
+
+<!-- Enemy Bot with firearm when spots player -->
+<text>
+	<id>108</id>
+	<name>Быстрей, сюда!</name>
+</text>
+
+<text>
+	<id>109</id>
+	<name>Получи!</name>
+</text>
+
+<text>
+	<id>110</id>
+	<name>Я тебя вижу!</name>
+</text>
+
+<text>
+	<id>111</id>
+	<name>Иди сюда!</name>
+</text>
+
+<text>
+	<id>112</id>
+	<name>Он здесь!</name>
+</text>
+
+<!-- Additional player phrases -->
+
+<text>
+	<id>125</id>
+	<name>Я мирный.</name>
+</text>
+
+<text>
+	<id>126</id>
+	<name>Хорошо.</name>
+</text>
+
+<text>
+	<id>127</id>
+	<name>Спасибо, что отремонтировал лодку для нас.</name>
+</text>
+
+<!-- Update 1.2.0 addings -->
+
+<text>
+	<id>86</id>
+	<name>Из этой винтовки нельзя сделать обрез.</name>
+</text>
+
+<text>
+	<id>87</id>
+	<name>Эта дверь полностью сломана.</name>
+</text>
+
+<text>
+	<id>88</id>
+	<name>Здесь газ! Мне нужен противогаз!</name>
+</text>
+
+<!-- Update 1.3.0 addings -->
+
+<text>
+	<id>89</id>
+	<name>Для этого мне нужен автомобиль.</name>
+</text>
+
+<text>
+	<id>90</id>
+	<name>Я не могу сделать это, находясь в автомобиле.</name>
+</text>
+
+<text>
+	<id>91</id>
+	<name>Этот автомобиль уже в хорошем состоянии.</name>
+</text>
+
+<text>
+	<id>92</id>
+	<name>Этот автомобиль уже полностью заправлен топливом.</name>
+</text>
+
+<!-- 任务 -->
+
+<text>
+	<id>131</id>
+	<name>Пока у меня нет для тебя заданий.</name>
+</text>
+
+<text>
+	<id>132</id>
+	<name>Для этого мне нужно озеро или море.</name>
+</text>
+
+<text>
+	<id>133</id>
+	<name>Я не вижу поблизости никакой рыбы.</name>
+</text>
+
+<text>
+	<id>135</id>
+	<name>Я не болен.</name>
+</text>
+
+<text>
+	<id>136</id>
+	<name>Еще раз спасибо за помощь. Мы скоро выдвигаемся.</name>
+</text>
+
+<text>
+	<id>137</id>
+	<name>Вы нашли записку с заметками о различных местах на карте.</name>
+</text>
+
+<text>
+	<id>138</id>
+	<name>Спасибо! Ваше вознаграждение отмечено на карте.</name>
+</text>
+
+<text>
+	<id>140</id>
+	<name>Попался!</name>
+</text>
+
+<text>
+	<id>141</id>
+	<name>Черт, ускользнул.</name>
+</text>
+
+<!-- 1.7 -->
+
+<text>
+	<id>142</id>
+	<name>Этот предмет нельзя прикрепить.</name>
+</text>
+
+<text>
+	<id>143</id>
+	<name>Мне не на что переключиться.</name>
+</text>
+
+<text>
+	<id>144</id>
+	<name>Я больше не могу поместить.</name>
+</text>
+
+<text>
+	<id>145</id>
+	<name>У меня нет этого снаряжения.</name>
+</text>
+
+<text>
+	<id>146</id>
+	<name>Закончилось топливо.</name>
+</text>
+
+<text>
+	<id>147</id>
+	<name>Конфликтует с текущим шлемом.</name>
+</text>
+
+<text>
+	<id>148</id>
+	<name>Канистра пуста.</name>
+</text>
+
+<text>
+	<id>149</id>
+	<name>Рядом нечего заправлять.</name>
+</text>
+
+<text>
+	<id>150</id>
+	<name>Мне нужна заправка, где ещё есть топливо.</name>
+</text>
+
+<text>
+	<id>151</id>
+	<name>На заправочной станции закончилось топливо.</name>
+</text>
+
+<text>
+	<id>152</id>
+	<name>В генераторе закончилось топливо.</name>
+</text>
+
+<text>
+	<id>153</id>
+	<name>Оружие, снаряжение и транспорт не ломаются.</name>
+</text>
+
+<text>
+	<id>154</id>
+	<name>Чтобы очистить воду, мне нужно быть у озера.</name>
+</text>
+
+<text>
+	<id>155</id>
+	<name>Я отфильтровал немного озёрной воды.</name>
+</text>
+
+<text>
+	<id>156</id>
+	<name>Нажмите, куда бросить C4.</name>
+</text>
+
+<text>
+	<id>157</id>
+	<name>Я ранен, и рана продолжает кровоточить.</name>
+</text>
+
+<text>
+	<id>158</id>
+	<name>У меня ещё нет собаки.</name>
+</text>
+
+<text>
+	<id>159</id>
+	<name>После смерти возрождение на западном побережье.</name>
+</text>
+
+<text>
+	<id>160</id>
+	<name>Защита от дождя </name>
+</text>
+
+<text>
+	<id>161</id>
+	<name>Защита от химического контакта</name>
+</text>
+
+<text>
+	<id>162</id>
+	<name>Без штрафа за обыск </name>
+</text>
+
+<text>
+	<id>163</id>
+	<name>Кислота на земле не действует</name>
+</text>
+
+<text>
+	<id>164</id>
+	<name>Рядом нечего обменять.</name>
+</text>
+
+<text>
+	<id>165</id>
+	<name>У него это уже есть.</name>
+</text>
+
+<text>
+	<id>166</id>
+	<name>Я промок: скорость и тепло снижаются.</name>
+</text>
+
+<text>
+	<id>167</id>
+	<name>Я промок насквозь...</name>
+</text>
+
+<text>
+	<id>168</id>
+	<name>Я заболел: мне плохо, сильнее хочется пить и есть.</name>
+</text>
+
+<text>
+	<id>169</id>
+	<name>Я узнал о следующем острове.</name>
+</text>
+
+<text>
+	<id>170</id>
+	<name>Защита от радиации </name>
+</text>
+
+<text>
+	<id>171</id>
+	<name>Воздух здесь очень ядовит; лучше бы мне иметь противогаз.</name>
+</text>
+
+<text>
+	<id>172</id>
+	<name>В машине больше нет места.</name>
+</text>
+
+<text>
+	<id>173</id>
+	<name>Здесь сильная радиация; мне нужен хотя бы защитный костюм класса B.</name>
+</text>
+
+<text>
+	<id>174</id>
+	<name>Больше не повесить.</name>
+</text>
+
+<text>
+	<id>175</id>
+	<name>Моей кармы недостаточно.</name>
+</text>
+
+<text>
+	<id>176</id>
+	<name>Бесконечная стопка предметов</name>
+</text>
+
+<text>
+	<id>177</id>
+	<name>На этой лодке можно переправиться, но сначала её нужно заправить.</name>
+</text>
+
+<text>
+	<id>178</id>
+	<name>Противогаз не экипирован.</name>
+</text>
+
+<text>
+	<id>179</id>
+	<name>Я не могу этого сделать.</name>
+</text>
+
+<text>
+	<id>180</id>
+	<name>Чтобы открыть, нужно не менее 200 ОП.</name>
+</text>
+
+<text>
+	<id>181</id>
+	<name>Прочность на максимуме.</name>
+</text>
+
+<text>
+	<id>182</id>
+	<name>Полоски здоровья существ скрыты, заражённых гораздо больше</name>
+</text>
+
+<text>
+	<id>183</id>
+	<name>Мёртвых нужно уважать.</name>
+</text>
+
+<text>
+	<id>184</id>
+	<name>Мне нехорошо.</name>
+</text>
+
+<text>
+	<id>185</id>
+	<name>Я долго не протяну...</name>
+</text>
+
+<text>
+	<id>186</id>
+	<name>Нет огнестрельного оружия, которое можно убрать.</name>
+</text>
+
+<text>
+	<id>187</id>
+	<name>Макс. кровь +50%, макс. еда и вода ×2</name>
+</text>
+
+<text>
+	<id>188</id>
+	<name>Больше не надеть.</name>
+</text>
+
+<text>
+	<id>189</id>
+	<name>Я отравился: мне плохо, и становится всё хуже.</name>
+</text>
+
+<text>
+	<id>190</id>
+	<name>Головной убор надет поверх</name>
+</text>
+
+<text>
+	<id>191</id>
+	<name>Головной убор надет под низ</name>
+</text>
+
+<text>
+	<id>192</id>
+	<name>Текущий множитель здоровья и урона заражённых: </name>
+</text>
+
+<text>
+	<id>193</id>
+	<name>Моё тело парализовано.</name>
+</text>
+
+<text>
+	<id>194</id>
+	<name>Для этого нужен труп.</name>
+</text>
+
+<text>
+	<id>195</id>
+	<name>Эта канистра с бензином полна.</name>
+</text>
+
+<text>
+	<id>196</id>
+	<name>Рядом со мной нет собаки.</name>
+</text>
+
+<text>
+	<id>197</id>
+	<name>Здесь нельзя положить стопку.</name>
+</text>
+
+<text>
+	<id>198</id>
+	<name>Бак этого генератора уже полон.</name>
+</text>
+
+<text>
+	<id>199</id>
+	<name>Беги!</name>
+</text>
+
+<text>
+	<id>200</id>
+	<name>Сейчас нельзя использовать.</name>
+</text>
+
+<text>
+	<id>201</id>
+	<name>До следующей кровавой луны: </name>
+</text>
+
+<text>
+	<id>202</id>
+	<name>NPC с автоматическим оружием стреляют без остановки</name>
+</text>
+
+<text>
+	<id>203</id>
+	<name>Это транспортное средство нельзя больше усилить.</name>
+</text>
+
+<text>
+	<id>204</id>
+	<name>Новый остров!</name>
+</text>
+
+<text>
+	<id>205</id>
+	<name>Я плохо вижу!</name>
+</text>
+
+<text>
+	<id>206</id>
+	<name>Мне нужен металлический лист.</name>
+</text>
+
+<text>
+	<id>207</id>
+	<name>Мне нужно, чтобы напарник был рядом.</name>
+</text>
+
+<text>
+	<id>208</id>
+	<name>Что было, то было, а сейчас — это сейчас!</name>
+</text>
+
+<text>
+	<id>209</id>
+	<name>Ты кто такой? Так, бродяга.</name>
+</text>
+
+<text>
+	<id>210</id>
+	<name>Автоматический режим включён.</name>
+</text>
+
+<text>
+	<id>211</id>
+	<name>Одиночный режим включён.</name>
+</text>
+
+<text>
+	<id>212</id>
+	<name>Рядом нечего собрать.</name>
+</text>
+
+<text>
+	<id>213</id>
+	<name>Полностью заряжено.</name>
+</text>
+
+<text>
+	<id>214</id>
+	<name>Топливо залито до полного.</name>
+</text>
+
+<text>
+	<id>215</id>
+	<name>Поблизости нечего демонтировать.</name>
+</text>
+
+<text>
+	<id>216</id>
+	<name>Огнеупорность </name>
+</text>
+
+<text>
+	<id>217</id>
+	<name>В лодке закончилось топливо.</name>
+</text>
+
+<text>
+	<id>218</id>
+	<name>Топливный бак лодки полон.</name>
+</text>
+
+<text>
+	<id>219</id>
+	<name>Слишком низкая прочность.</name>
+</text>
+
+<text>
+	<id>220</id>
+	<name>Мне нужно 3 тряпки.</name>
+</text>
+
+<text>
+	<id>221</id>
+	<name> дн.</name>
+</text>
+
+<text>
+	<id>222</id>
+	<name>Сейчас кровавая луна.</name>
+</text>
+
+<text>
+	<id>223</id>
+	<name>Сошки разложены.</name>
+</text>
+
+<text>
+	<id>224</id>
+	<name>У меня заняты руки, я не могу это сделать.</name>
+</text>
+
+<text>
+	<id>225</id>
+	<name>У меня нет этого снаряжения.</name>
+</text>
+
+<text>
+	<id>226</id>
+	<name>Сюда можно положить только ножи, спички, зажигалки, фальшфейеры и фляги.</name>
+</text>
+
+<text>
+	<id>227</id>
+	<name>Сюда можно положить только медикаменты и лекарства.</name>
+</text>
+
+<text>
+	<id>228</id>
+	<name>Сюда можно положить только скотч, эпоксидный клей и швейные наборы.</name>
+</text>
+
+<text>
+	<id>229</id>
+	<name>Нет батареи с достаточным зарядом.</name>
+</text>
+
+<text>
+	<id>230</id>
+	<name>Я нашёл, где находится бункер.</name>
+</text>
+
+<text>
+	<id>231</id>
+	<name>Похоже, на эти ворота не подаётся питание; нужно запустить электрооборудование поблизости.</name>
+</text>
+
+<text>
+	<id>232</id>
+	<name>Мне нужен работающий генератор.</name>
+</text>
+
+<text>
+	<id>233</id>
+	<name>Эта батарея полностью заряжена.</name>
+</text>
+
+<text>
+	<id>234</id>
+	<name>Я вошёл в заражённую зону.</name>
+</text>
+
+<text>
+	<id>235</id>
+	<name>Я вошёл в зону радиации.</name>
+</text>
+
+<text>
+	<id>236</id>
+	<name>Мне нужен костёр и сковорода в руках.</name>
+</text>
+
+<text>
+	<id>237</id>
+	<name>Я пожарил яичницу.</name>
+</text>
+
+<text>
+	<id>238</id>
+	<name>Я приготовил мясо с перцем.</name>
+</text>
+
+<text>
+	<id>239</id>
+	<name>Я приготовил шакшуку.</name>
+</text>
+
+<text>
+	<id>240</id>
+	<name>Нажмите, чтобы переключить. С открытым рюкзаком удерживайте, чтобы снять; с закрытым — чтобы бросить.</name>
+</text>
+
+<text>
+	<id>241</id>
+	<name>Сегодня ночью опасно, я не могу уснуть.</name>
+</text>
+
+<text>
+	<id>242</id>
+	<name>Осталось: </name>
+</text>
+
+<text>
+	<id>243</id>
+	<name>Я хочу спать: скорость и навыки ближнего боя снижаются.</name>
+</text>
+
+<text>
+	<id>244</id>
+	<name>В этом слоте нет защитных перчаток.</name>
+</text>
+
+<text>
+	<id>245</id>
+	<name>В этом слоте нет защитных ботинок.</name>
+</text>
+
+<text>
+	<id>246</id>
+	<name>Поблизости нет такого предмета.</name>
+</text>
+
+<text>
+	<id>247</id>
+	<name>Мне нужно </name>
+</text>
+
+<text>
+	<id>248</id>
+	<name> ОП</name>
+</text>
+
+<text>
+	<id>249</id>
+	<name>Поблизости нет такого существа.</name>
+</text>
+
+<text>
+	<id>250</id>
+	<name>Сохранено в режиме строительства.</name>
+</text>
+
+<text>
+	<id>251</id>
+	<name>Нет топливного ранца.</name>
+</text>
+
+<text>
+	<id>252</id>
+	<name>Топливный ранец полон.</name>
+</text>
+
+<text>
+	<id>253</id>
+	<name>Мне нужно быть рядом с палаткой.</name>
+</text>
+
+<text>
+	<id>254</id>
+	<name>Может, стоит вернуться сюда ночью.</name>
+</text>
+
+<text>
+	<id>255</id>
+	<name>У этого оружия сел заряд.</name>
+</text>
+
+<text>
+	<id>256</id>
+	<name>Я не могу выйти из машины в воде.</name>
+</text>
+
+<text>
+	<id>257</id>
+	<name>Идёт кислотный дождь; лучше бы мне иметь защиту от дождя.</name>
+</text>
+
+<text>
+	<id>258</id>
+	<name>Мне нужен ключ от каюты капитана.</name>
+</text>
+
+<text>
+	<id>259</id>
+	<name>Мотоцикл, похоже, сломан; может, я смогу его починить.</name>
+</text>
+
+<text>
+	<id>260</id>
+	<name>Я вошёл в зону сильной радиации.</name>
+</text>
+
+
+</list>

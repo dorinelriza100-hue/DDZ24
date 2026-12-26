@@ -1,0 +1,4943 @@
+<?xml version="1.0" ?>
+
+<list>
+<!-- Inventory items-->
+<text>
+	<id>0</id>
+	<name>
+</name>
+</text>
+
+<text>
+	<id>1</id>
+	<name>Food +30
+Water +5
+</name>
+</text>
+
+<text>
+	<id>2</id>
+	<name>Food +20
+</name>
+</text>
+
+<text>
+	<id>3</id>
+	<name>Food +35
+</name>
+</text>
+
+<text>
+	<id>4</id>
+	<name>Food +65
+</name>
+</text>
+
+<text>
+	<id>5</id>
+	<name>Food +15
+Water +5
+Max stack: 3
+
+Can be planted
+
+Can craft: Shakshuka (needs egg + campfire + frying pan)
+</name>
+</text>
+
+<text>
+	<id>6</id>
+	<name>Food +15
+Water +5
+Max stack: 3
+</name>
+</text>
+
+<text>
+	<id>7</id>
+	<name>Food +15
+Water +5
+Max stack: 3
+</name>
+</text>
+
+<text>
+	<id>8</id>
+	<name>Water +30
+</name>
+</text>
+
+<text>
+	<id>9</id>
+	<name>Water +30
+</name>
+</text>
+
+<text>
+	<id>10</id>
+	<name>Water +50
+</name>
+</text>
+
+<text>
+	<id>11</id>
+	<name>Loads into: M4, M16A2, L85, AUG
+FAMAS, Mini-14, M249
+Max stack: 50
+</name>
+</text>
+
+<text>
+	<id>12</id>
+	<name>Loads into: FNX, Colt 1911, UMP-45
+Vector, Mini-UZI
+Max stack: 60
+</name>
+</text>
+
+<text>
+	<id>13</id>
+	<name>Loads into: Mosin Nagant, sawed-off Mosin
+SVD, SV-98, PKM
+Max stack: 40
+</name>
+</text>
+
+<text>
+	<id>14</id>
+	<name>Loads into: SKS, AKM, RPK
+Max stack: 50
+</name>
+</text>
+
+<text>
+	<id>15</id>
+	<name>Loads into: AKs-74u, AK-74, AN-94
+Max stack: 50
+</name>
+</text>
+
+<text>
+	<id>16</id>
+	<name>Loads into: Magnum, Desert Eagle
+sawed-off Rossi M92, Rossi M92
+Max stack: 50
+</name>
+</text>
+
+<text>
+	<id>17</id>
+	<name>Loads into: IZh-43, sawed-off IZh-43
+Remington, Saiga-12K
+Max stack: 30
+</name>
+</text>
+
+<text>
+	<id>18</id>
+	<name>Stops bleeding
+Use time: 2 s
+Max stack: 3
+</name>
+</text>
+
+<text>
+	<id>19</id>
+	<name>Blood +50
+Health +50
+Use time: 6 s
+</name>
+</text>
+
+<text>
+	<id>20</id>
+	<name>Gives light, attracts nearby infected
+Light time: 90 s
+
+Can craft: Molotov (needs whiskey)
+</name>
+</text>
+
+<text>
+	<id>21</id>
+	<name>Explodes after being thrown
+</name>
+</text>
+
+<text>
+	<id>22</id>
+	<name>For items that need power
+</name>
+</text>
+
+<text>
+	<id>23</id>
+	<name>Once placed, it can be lit with matches three times, 3 minutes each
+</name>
+</text>
+
+<text>
+	<id>24</id>
+	<name>Can light a campfire kit or a cigarette
+</name>
+</text>
+
+<text>
+	<id>25</id>
+	<name>Remember, alcohol harms your body - drink in moderation
+
+Water +20
+Temperature +40
+
+Can craft: Molotov (needs a flare)
+</name>
+</text>
+
+<text>
+	<id>26</id>
+	<name>Stops bleeding
+Use time: 5 s
+Max stack: 3
+
+Can craft: campfire kit (needs woodpiles), torch (needs wooden sticks)
+</name>
+</text>
+
+<text>
+	<id>27</id>
+	<name>Food +15
+Water +15
+Max stack: 5
+</name>
+</text>
+
+<text>
+	<id>28</id>
+	<name>Blood +25
+Health +25
+Use time: 6 s
+</name>
+</text>
+
+<text>
+	<id>29</id>
+	<name>Health +10
+Effect: blood regeneration doubled
+Duration: 60 s
+Max stack: 3
+</name>
+</text>
+
+<text>
+	<id>30</id>
+	<name>Water +30
+</name>
+</text>
+
+<text>
+	<id>31</id>
+	<name>Food +20
+Water +20
+
+Can be planted
+</name>
+</text>
+
+<text>
+	<id>32</id>
+	<name>Food +20
+Water +5
+Max stack: 3
+
+Can be planted
+
+Can craft: Pepper Steak (needs raw steak/raw rabbit/raw chicken + campfire + frying pan)
+</name>
+</text>
+
+<text>
+	<id>33</id>
+	<name>Food +15
+Water +15
+Max stack: 3
+</name>
+</text>
+
+<text>
+	<id>34</id>
+	<name>Temperature +25
+</name>
+</text>
+
+<text>
+	<id>35</id>
+	<name>Repairs 50% condition on clothing and some hats
+</name>
+</text>
+
+<text>
+	<id>36</id>
+	<name>Restores 25% condition on a firearm
+</name>
+</text>
+
+<text>
+	<id>37</id>
+	<name>Can craft: fishing rod (needs rope), bow (needs rope)
+</name>
+</text>
+
+<text>
+	<id>38</id>
+	<name>Max stack: 5
+	
+Can craft: campfire kit (needs woodpiles), crafted arrows (needs a knife)
+improvised backpack (needs an improvised bag), wooden barricade (needs woodpiles)
+torch (needs rags)
+</name>
+</text>
+
+<text>
+	<id>39</id>
+	<name>Repairs 15% condition on clothing
+	
+Can craft: makeshift suppressor (needs a water bottle)
+</name>
+</text>
+
+<text>
+	<id>40</id>
+	<name>Can bag a chicken or a pig to carry it away
+	
+Can craft: improvised bag (needs rope), canvas (needs burlap sacks)
+</name>
+</text>
+
+<text>
+	<id>41</id>
+	<name>Worn on the waist, lets you carry one extra melee weapon
+	
+Can craft: improvised bag (needs a burlap sack), bow (needs an ashwood stick)
+fishing rod (needs an ashwood stick)
+</name>
+</text>
+
+<text>
+	<id>42</id>
+	<name>Damage: 15-25
+Crit chance: 15%
+Block chance: 5%
+Attack interval: 0.8s
+
+Can be skinned
+</name>
+</text>
+
+<text>
+	<id>43</id>
+	<name>Damage: 16-26
+Crit chance: 20%
+Block chance: 5%
+Attack interval: 0.8s
+
+Can be skinned
+</name>
+</text>
+
+<text>
+	<id>44</id>
+	<name>Damage: 14-24
+Crit chance: 10%
+Block chance: 5%
+Attack interval: 0.8s
+
+Can be skinned
+</name>
+</text>
+
+<text>
+	<id>45</id>
+	<name>Health -10
+Effect: rapid blood regeneration for a while, movement speed +20%
+Duration: 20 s (blood drops to 10 when it ends)
+Max stack: 3
+</name>
+</text>
+
+<text>
+	<id>46</id>
+	<name>Health +10
+Effect: cures sickness and poisoning and protects from them for a while
+Duration: 60 s
+Max stack: 3
+</name>
+</text>
+
+<text>
+	<id>47</id>
+	<name>Can be used 5 times
+Can be planted
+</name>
+</text>
+
+<text>
+	<id>48</id>
+	<name>Can be used 5 times
+Can be planted
+</name>
+</text>
+
+<text>
+	<id>49</id>
+	<name>XP +50
+
+Can craft: campfire kit (needs woodpiles)
+</name>
+</text>
+
+<text>
+	<id>50</id>
+	<name>Can craft: campfire kit (needs wooden sticks x3/rags x3/newspapers), wooden barricade (needs wooden sticks x5)
+loot stash (needs canvas), metal fence (needs a metal sheet), bed (needs deerskin/bear hide)
+feeding trough (needs a hacksaw)
+</name>
+</text>
+
+<text>
+	<id>51</id>
+	<name>75% chance to break after use
+Can be loaded into: bow, crossbow
+Damage: 37-63
+Max stack: 10
+</name>
+</text>
+
+<text>
+	<id>52</id>
+	<name>Never breaks
+Can be loaded into: bow, crossbow
+Damage: 56-94
+Max stack: 10
+</name>
+</text>
+
+<text>
+	<id>53</id>
+	<name>Fuels vehicles, chainsaws and generators
+</name>
+</text>
+
+<text>
+	<id>54</id>
+	<name>Water +12
+Each use takes 25% of its capacity
+
+Can be filled at a water pump
+Drop it on the ground in the rain to collect rainwater
+
+Can craft: makeshift suppressor (needs duct tape)
+</name>
+</text>
+
+<text>
+	<id>55</id>
+	<name>Water +25
+Each use takes 25% of its capacity
+
+Can be filled at a water pump
+</name>
+</text>
+
+<text>
+	<id>56</id>
+	<name>Explodes when triggered by anything except you and your teammates
+</name>
+</text>
+
+<text>
+	<id>57</id>
+	<name>Deals 200 damage when triggered by anything except you and your teammates
+
+Reusable
+</name>
+</text>
+
+<text>
+	<id>58</id>
+	<name>Loads into: Sporter 22, MK II
+Max stack: 80
+</name>
+</text>
+
+<text>
+	<id>59</id>
+	<name>Repairs 25% condition on a vehicle
+</name>
+</text>
+
+<text>
+	<id>60</id>
+	<name>Food +25
+Water +10
+50% chance to get sick after eating
+
+Can be cooked over a fire
+
+Can craft: Pepper Steak (needs bell pepper + campfire + frying pan)
+</name>
+</text>
+
+<text>
+	<id>61</id>
+	<name>Food +50
+Water +10
+Blood +15
+</name>
+</text>
+
+<text>
+	<id>62</id>
+	<name>Water +100
+XP +200
+Blood regeneration doubled for 60 s
+</name>
+</text>
+
+<text>
+	<id>63</id>
+	<name>Water +20
+Movement speed +15% for 20 s
+</name>
+</text>
+
+<text>
+	<id>68</id>
+	<name>Can be used 5 times
+Can be planted
+</name>
+</text>
+
+<text>
+	<id>69</id>
+	<name>Loads into: Glock, MP5, MAC-10
+Max stack: 60
+</name>
+</text>
+
+<text>
+	<id>70</id>
+	<name>Once placed, it lightly damages creatures that come near and slows them for 2 s
+
+Can craft: barbed bat (needs a baseball bat)
+</name>
+</text>
+
+<text>
+	<id>71</id>
+	<name>Food +25
+Water +10
+50% chance to get sick after eating
+
+Can be cooked over a fire
+
+Can craft: Pepper Steak (needs bell pepper + campfire + frying pan)
+</name>
+</text>
+
+<text>
+	<id>72</id>
+	<name>Food +35
+Water +10
+Blood +30
+</name>
+</text>
+
+<text>
+	<id>73</id>
+	<name>Food +10
+Water +10
+Faster blood regeneration for 30 s
+Max stack: 5
+</name>
+</text>
+
+<text>
+	<id>74</id>
+	<name>Food +10
+Water +20
+Max stack: 5
+</name>
+</text>
+
+<text>
+	<id>75</id>
+	<name>Reveals nearby military wreck sites
+Each use takes 10% charge
+</name>
+</text>
+
+<text>
+	<id>76</id>
+	<name>Spread -1
+Headshot chance +5%
+
+Fits: MP5, UMP-45, Vector, AKs-74u
+AK-74, AN-94, AKM, M4, M16A2, L85
+FN-FAL, RPK, Saiga-12K, Bizon, Groza
+VSS, SV-98, Mini-14, AS-VAL, M249, crossbow
+M14
+</name>
+</text>
+
+<text>
+	<id>77</id>
+	<name>Spread -2
+Headshot chance +15%
+Aim range +20%
+
+Fits: SKS, Mosin Nagant, M70, Blaze
+</name>
+</text>
+
+<text>
+	<id>78</id>
+	<name>Spread -2
+Headshot chance +15%
+Aim range +20%
+
+Fits: AKs-74u, AK-74, AN-94, AKM
+RPK, Bizon, Groza, SVD, VSS, Saiga-12K
+OSV-96, PKM
+</name>
+</text>
+
+<text>
+	<id>79</id>
+	<name>Spread -2
+Headshot chance +15%
+Aim range +20%
+
+Fits: MP5, UMP-45, Vector, M4
+M16A2, L85, FN-FAL, SV-98, Mini-14
+AS-VAL, M249, M14, crossbow
+</name>
+</text>
+
+<text>
+	<id>80</id>
+	<name>Suppresses a firearm
+
+Fits: AKs-74u, AN-94, AK-74
+</name>
+</text>
+
+<text>
+	<id>81</id>
+	<name>Suppresses a firearm
+		
+Fits: M4, M16A2, L85, AUG, M249
+</name>
+</text>
+
+<text>
+	<id>82</id>
+	<name>Can saw off the barrel of some firearms
+	
+Can craft: VOG-25 improvised grenade (needs a VOG-25 grenade)
+feeding trough (needs woodpiles)
+</name>
+</text>
+
+<text>
+	<id>83</id>
+	<name>Reload speed +30%
+
+Fits: IZh-43, Remington, SKS, Mosin Nagant
+Rossi M92, M70, Blaze
+</name>
+</text>
+
+<text>
+	<id>85</id>
+	<name>Food +40
+Water +40
+Each use takes 50% of its capacity
+</name>
+</text>
+
+<text>
+	<id>86</id>
+	<name>Can be used for fishing
+Each use costs 10% condition
+</name>
+</text>
+
+<text>
+	<id>87</id>
+	<name>Can be used for fishing
+Each use costs 25% condition
+</name>
+</text>
+
+<text>
+	<id>88</id>
+	<name>Items lost by survivors
+You can give them back or keep them
+</name>
+</text>
+
+<text>
+	<id>89</id>
+	<name>Reload speed +30%
+
+Fits: AKs-74u, AK-74, AN-94, AKM
+M4, M16A2, L85, FN-FAL, AUG, RPK
+Saiga-12K, Groza, VSS, FAMAS, Mini-14
+</name>
+</text>
+
+<text>
+	<id>90</id>
+	<name>Shotgun pellet spread -8
+
+Fits: IZh-43, Remington, Saiga-12K
+</name>
+</text>
+
+<text>
+	<id>91</id>
+	<name>Food +10
+Water +10
+50% chance to get sick after eating it
+
+Can be cooked over a fire
+</name>
+</text>
+
+<text>
+	<id>92</id>
+	<name>Food +35
+Water +15
+50% chance to get sick after eating it
+
+Can be cooked over a fire
+</name>
+</text>
+
+<text>
+	<id>93</id>
+	<name>Food +10
+Water +10
+50% chance to get sick after eating it
+
+Can be cooked over a fire
+</name>
+</text>
+
+<text>
+	<id>94</id>
+	<name>Food +35
+Water +15
+50% chance to get sick after eating it
+
+Can be cooked over a fire
+</name>
+</text>
+
+<text>
+	<id>95</id>
+	<name>Food +25
+Water +10
+Blood +10
+</name>
+</text>
+
+<text>
+	<id>96</id>
+	<name>Food +50
+Water +10
+Blood +10
+</name>
+</text>
+
+<text>
+	<id>97</id>
+	<name>A rough road ahead
+</name>
+</text>
+
+<text>
+	<id>98</id>
+	<name>Spread -3
+Headshot chance +25%
+Aim range +50%
+
+Fits: M4, M16A2, L85, FN-FAL, SV-98
+Mini-14, AS-VAL, M14, crossbow
+</name>
+</text>
+
+<text>
+	<id>99</id>
+	<name>When triggered by anything except you and your teammates, it explodes in the set direction
+</name>
+</text>
+
+<text>
+	<id>100</id>
+	<name>Loads into: PM, PB, Bizon
+Max stack: 60
+</name>
+</text>
+
+<text>
+	<id>101</id>
+	<name>Loads into: VSS, Groza, AS-VAL
+Max stack: 50
+</name>
+</text>
+
+<text>
+	<id>102</id>
+	<name>Keeps burning after being thrown, damaging creatures
+</name>
+</text>
+
+<text>
+	<id>103</id>
+	<name>Fires a flare into the sky; a supply airdrop lands 20 s later
+</name>
+</text>
+
+<text>
+	<id>104</id>
+	<name>Feeds a vehicle-mounted machine gun
+</name>
+</text>
+
+<text>
+	<id>105</id>
+	<name>Fired from an M203 grenade launcher; explodes for huge damage
+Max stack: 10
+</name>
+</text>
+
+<text>
+	<id>106</id>
+	<name>Fired from a GP-25 grenade launcher; explodes for huge damage
+Max stack: 10
+
+Can craft: VOG-25 improvised grenade (needs a hacksaw)
+</name>
+</text>
+
+<text>
+	<id>107</id>
+	<name>Grenade launcher for NATO firearms
+Loads and fires 40mm rifle grenades
+
+Fits: M4, M16A2, L85, FN-FAL, FAMAS
+</name>
+</text>
+
+<text>
+	<id>108</id>
+	<name>Grenade launcher for Warsaw Pact firearms
+Loads and fires VOG-25 fragmentation grenades
+
+Fits: AK-74, AKM, AN-94
+</name>
+</text>
+
+<text>
+	<id>109</id>
+	<name>Usable when blood is above 50%
+Draws your blood into a blood bag
+</name>
+</text>
+
+<text>
+	<id>110</id>
+	<name>For sharpening weapons
+Restores 25% condition on some melee weapons
+</name>
+</text>
+
+<text>
+	<id>111</id>
+	<name>Universal foregrip for AK-series guns
+Recoil when firing -30%
+
+Fits: AK-74, AKM, RPK
+
+Can craft: Laser AK Grip (needs a laser sight)
+</name>
+</text>
+
+<text>
+	<id>112</id>
+	<name>Foregrip for guns with a Picatinny rail
+Recoil when firing -30%
+
+Fits: UMP-45, M4, L85, Vector
+
+Can craft: Laser Rail Grip (needs a laser sight)
+</name>
+</text>
+
+<text>
+	<id>113</id>
+	<name>A map with some notes, showing this island's hidden places
+Only for the current island
+</name>
+</text>
+
+<text>
+	<id>114</id>
+	<name>Food +10
+Water +10
+Blood +2
+Max stack: 5
+</name>
+</text>
+
+<text>
+	<id>115</id>
+	<name>
+</name>
+</text>
+
+<text>
+	<id>116</id>
+	<name>XP +200
+</name>
+</text>
+
+<text>
+	<id>117</id>
+	<name>Can craft: loot stash (needs woodpiles)
+</name>
+</text>
+
+<text>
+	<id>118</id>
+	<name>Stops bleeding
+Use time: 1 s
+Max stack: 5
+</name>
+</text>
+
+<text>
+	<id>119</id>
+	<name>Makes a smoke screen for 15 s that blocks enemies' sight
+</name>
+</text>
+
+<text>
+	<id>120</id>
+	<name>Smoking harms your health
+	
+Temperature +5
+Karma +5 when given to a survivor
+Effect: slows hunger and thirst
+Duration: 30 s
+Max stack: 10
+</name>
+</text>
+
+<text>
+	<id>121</id>
+	<name>Remember, alcohol harms your body - drink in moderation
+	
+Water +20
+Temperature +10
+</name>
+</text>
+
+<text>
+	<id>122</id>
+	<name>Repairs 25% condition on most gear
+</name>
+</text>
+
+<text>
+	<id>123</id>
+	<name>Makes plants grow faster
+</name>
+</text>
+
+<text>
+	<id>124</id>
+	<name>Aim recovery speed +30%
+
+Fits: UMP-45, Vector, AKs-74u, AK-74
+AN-94, AKM, M4, L85, RPK, Mosin Nagant
+SKS, SVD, SV-98, VSS, M70, Saiga-12K
+Blaze, Mini-14, AS-VAL, M14
+
+Can craft: Laser AK Grip (needs an AK Grip), Laser Rail Grip (needs a Rail Grip)
+</name>
+</text>
+
+<text>
+	<id>125</id>
+	<name>Can light a campfire kit or a cigarette
+</name>
+</text>
+
+<text>
+	<id>126</id>
+	<name>A keycard of unknown owner; opens a bunker's special gate
+Only for the bunker on the current island (not island C)
+</name>
+</text>
+
+<text>
+	<id>127</id>
+	<name>A homemade suppressor that slightly lowers a gun's noise
+	
+Fits: M4, M16A2, L85, AUG, FN-FAL
+AKs-74u, AN-94, AK-74, AKM, FAMAS
+Mini-14, M249
+</name>
+</text>
+
+<text>
+	<id>128</id>
+	<name>A standard rail-mounted night vision scope
+Spread -2
+Headshot chance +12%
+Aim range +10%
+Night visibility +10%
+
+Fits: MP5, UMP-45, Vector, M4
+M16A2, L85, FN-FAL, SV-98, Mini-14
+AS-VAL, M249, M14
+</name>
+</text>
+
+<text>
+	<id>129</id>
+	<name>A side-mounted night vision scope
+Spread -2
+Headshot chance +12%
+Aim range +10%
+Night visibility +10%
+
+Fits: AKs-74u, AK-74, AN-94, AKM
+RPK, Bizon, Groza, SVD, VSS, Saiga-12K
+OSV-96, PKM
+</name>
+</text>
+
+<text>
+	<id>130</id>
+	<name>Twin drum holding 100 rounds of 5.56x45
+
+Fits: M4, M16A2, AUG
+</name>
+</text>
+
+<text>
+	<id>131</id>
+	<name>Drum holding 75 rounds of 7.62x39
+
+Fits: AKM, RPK
+</name>
+</text>
+
+<text>
+	<id>132</id>
+	<name>Can bullets even get through this?
+Damage: 25-41
+Crit chance: 40%
+Block chance: 35%
+Attack interval: 0.9s
+
+Can craft: Fried Eggs (needs egg + campfire), Shakshuka (needs egg + tomato + campfire)
+Pepper Steak (needs raw steak/raw rabbit/raw chicken + bell pepper + campfire)
+</name>
+</text>
+
+<text>
+	<id>133</id>
+	<name>Filters contaminated air, using up condition
+</name>
+</text>
+
+<text>
+	<id>134</id>
+	<name>Heat +2
+</name>
+</text>
+
+<text>
+	<id>135</id>
+	<name>Heat +1
+Filters contaminated air, using up condition
+</name>
+</text>
+
+<text>
+	<id>136</id>
+	<name>While worn, killing neutral survivors doesn't lower your karma
+</name>
+</text>
+
+<text>
+	<id>137</id>
+	<name>Ignores the penalty for looting corpses
+</name>
+</text>
+
+<text>
+	<id>138</id>
+	<name>Loads into: M70, FN-FAL, Blaze
+Obrez Blaze, Longhorn, M134
+Max stack: 40
+</name>
+</text>
+
+<text>
+	<id>139</id>
+	<name>Movement speed +5%
+</name>
+</text>
+
+<text>
+	<id>140</id>
+	<name>Heat +1
+Movement speed +5%
+</name>
+</text>
+
+<text>
+	<id>141</id>
+	<name>Heat +2
+Melee block chance +5%
+</name>
+</text>
+
+<text>
+	<id>142</id>
+	<name>Worn on the shoulder, lets you carry one extra primary firearm
+</name>
+</text>
+
+<text>
+	<id>143</id>
+	<name>Restores 50% condition on a gas mask
+Max stack: 3
+</name>
+</text>
+
+<text>
+	<id>144</id>
+	<name>Repairs 25% condition on vehicles or metal gear
+Uses a metal sheet to reinforce a vehicle; a reinforced vehicle takes no collision damage
+</name>
+</text>
+
+<text>
+	<id>145</id>
+	<name>While condition is at least 50%: hides you after standing still for a while
+While hidden, nearby targets can't see you; moving or attacking breaks it
+</name>
+</text>
+
+<text>
+	<id>146</id>
+	<name>Mounted on a gun or an assault helmet, it lights a small area at night
+	
+Fits: UMP-45, Vector, AKs-74u, AK-74
+AN-94, AKM, M4, L85, RPK, Mosin Nagant
+SKS, SVD, SV-98, VSS, M70, Saiga-12K
+Blaze, Mini-14, AS-VAL, M14
+</name>
+</text>
+
+<text>
+	<id>147</id>
+	<name>Universal foregrip with a side laser sight for AK-series guns
+Recoil when firing -30%
+Aim recovery speed +30%
+
+Fits: AK-74, AKM, RPK
+</name>
+</text>
+
+<text>
+	<id>148</id>
+	<name>Foregrip with a laser sight for guns with a Picatinny rail
+Recoil when firing -30%
+Aim recovery speed +30%
+
+Fits: UMP-45, Vector, M4, L85
+</name>
+</text>
+
+<!-- Pistols-->
+<!-- fnx -->
+<text>
+	<id>211</id>
+	<name>A nimble pistol, popular with most people
+Damage: 21-35
+Spread: 6
+Aim speed: 4
+Recoil: 9
+Moving spread: 2
+Ammo: .45 ACP
+Mag size: 15
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- colt -->
+
+<text>
+	<id>212</id>
+	<name>A pistol the US military often used in battle
+Damage: 18-30
+Spread: 6
+Aim speed: 4
+Recoil: 10
+Moving spread: 2
+Ammo: .45 ACP
+Mag size: 7
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- magnum -->
+
+<text>
+	<id>213</id>
+	<name>One of the most powerful pistols in the world
+Damage: 34-56
+Spread: 6
+Aim speed: 2
+Recoil: 15
+Moving spread: 3
+Ammo: .357
+Mag size: 6
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- glock -->
+
+<text>
+	<id>214</id>
+	<name>A pistol made in Austria
+Damage: 15-25
+Spread: 5
+Aim speed: 4
+Recoil: 10
+Moving spread: 2
+Ammo: 9mm
+Mag size: 18
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- amphibia-->
+
+<text>
+	<id>215</id>
+	<name>A pistol for navy divers fighting underwater
+Built-in suppressor
+Damage: 11-19
+Spread: 4
+Aim speed: 4
+Recoil: 9
+Moving spread: 3
+Ammo: 22 LR
+Mag size: 10
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- IZH S-->
+
+<text>
+	<id>216</id>
+	<name>A sawed-off IZh-43 shotgun
+Damage: 22-188
+Spread: 13
+Aim speed: 3
+Recoil: 20
+Moving spread: 2
+Ammo: 12 cal
+Mag size: 2
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- Mosin S-->
+
+<text>
+	<id>217</id>
+	<name>A sawed-off Mosin Nagant rifle
+Damage: 79-131
+Spread: 12
+Aim speed: 3
+Recoil: 25
+Moving spread: 1
+Ammo: 7.62x54
+Mag size: 5
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- Rare colt-->
+
+<text>
+	<id>218</id>
+	<name>A carefully engraved Colt pistol
+Damage: 18-30
+Spread: 5
+Aim speed: 4
+Recoil: 10
+Moving spread: 2
+Ammo: .45 ACP
+Mag size: 12
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- Mac-->
+
+<text>
+	<id>219</id>
+	<name>One of the world's famous guns, made in the USA
+Damage: 15-25
+Spread: 10
+Aim speed: 3
+Recoil: 2
+Moving spread: 0
+Fire rate: 650 rounds/min
+Ammo: 9mm
+Mag size: 30
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- Rossi-->
+
+<text>
+	<id>220</id>
+	<name>A sawed-off Rossi M92 lever-action rifle
+Damage: 34-56
+Spread: 11
+Aim speed: 3
+Recoil: 17
+Moving spread: 2
+Ammo: .357
+Mag size: 7
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- PM-->
+
+<text>
+	<id>221</id>
+	<name>Small and light, a favourite of Soviet officers
+Damage: 18-30
+Spread: 8
+Aim speed: 4
+Recoil: 10
+Moving spread: 2
+Ammo: 9x18
+Mag size: 8
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- PB-->
+
+<text>
+	<id>222</id>
+	<name>A Soviet military assassination weapon - someone might be aiming at your head right now
+Built-in suppressor
+Damage: 18-30
+Spread: 9
+Aim speed: 4
+Recoil: 8
+Moving spread: 2
+Ammo: 9x18
+Mag size: 8
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- Deagle-->
+
+<text>
+	<id>223</id>
+	<name>A gun collector's favourite
+Damage: 30-50
+Spread: 6
+Aim speed: 3
+Recoil: 13
+Moving spread: 2
+Ammo: .357
+Mag size: 9
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- M79-->
+
+<text>
+	<id>224</id>
+	<name>It may look outdated, but it still works
+Damage: 45-540
+Spread: 8
+Aim speed: 3
+Recoil: 6
+Moving spread: 2
+Ammo: 40mm grenades
+Mag size: 1
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- Blaze S-->
+
+<text>
+	<id>225</id>
+	<name>A sawed-off Blaze double rifle
+Damage: 71-119
+Spread: 12
+Aim speed: 3
+Recoil: 10
+Moving spread: 2
+Ammo: .308
+Mag size: 2
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- Thompson-->
+
+<text>
+	<id>226</id>
+	<name>Holds only one round, but its built-in scope makes it extremely accurate
+Built-in scope: headshot chance +25%, range +50%
+Damage: 79-131
+Spread: 1
+Aim speed: 2
+Recoil: 25
+Moving spread: 2
+Ammo: .308
+Mag size: 1
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- uzi-->
+
+<text>
+	<id>227</id>
+	<name>A light submachine gun made in Israel
+Damage: 18-30
+Spread: 10
+Aim speed: 3
+Recoil: 2
+Moving spread: 0
+Fire rate: 600 rounds/min
+Ammo: .45 ACP
+Mag size: 22
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- 3g-->
+
+<text>
+	<id>228</id>
+	<name>Damage: 71-119/22-188
+Spread: 12     Aim speed: 3
+Recoil: 10     Moving spread: 2
+Ammo: .308/12 cal     Mag size: 2/1
+
+Damage: 38-63     Crit chance: 25%
+Block chance: 25%     Attack interval: 1.5s
+
+Can chop trees
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- cr61-->
+
+<text>
+	<id>229</id>
+	<name>A compact submachine gun fed from a detachable magazine
+Damage: 18-30
+Spread: 10
+Aim speed: 3
+Recoil: 2
+Moving spread: 0
+Fire rate: 900 rounds/min
+Ammo: 9x18
+Mag size: 20
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- Main Weapons-->
+
+<!-- null-->
+
+<!-- Mosin-->
+<text>
+	<id>232</id>
+	<name>A rifle made in Russia at the end of the 19th century
+Damage: 79-131
+Spread: 3
+Aim speed: 1
+Recoil: 20
+Moving spread: 5
+Fire rate: 46 rounds/min
+Ammo: 7.62x54
+Mag size: 5
+</name>
+</text>
+
+<!-- M4-->
+<text>
+	<id>233</id>
+	<name>A well-performing rifle used by the US military
+Damage: 22-38
+Spread: 4
+Aim speed: 1.5
+Recoil: 3
+Moving spread: 2
+Fire rate: 600 rounds/min
+Ammo: 5.56x45
+Mag size: 30
+</name>
+</text>
+
+<!-- IZH -->
+<text>
+	<id>234</id>
+	<name>A hunter's good friend
+Damage: 22-188
+Spread: 13
+Aim speed: 1
+Recoil: 20
+Moving spread: 2
+Ammo: 12 cal
+Mag size: 2
+</name>
+</text>
+
+<!-- AK-74 -->
+<text>
+	<id>235</id>
+	<name>A Soviet-made rifle suited to every harsh environment
+Damage: 26-44
+Spread: 5
+Aim speed: 1.5
+Recoil: 4
+Moving spread: 2
+Fire rate: 600 rounds/min
+Ammo: 5.45x39
+Mag size: 30
+</name>
+</text>
+
+<!-- AKM -->
+<text>
+	<id>236</id>
+	<name>A gun derived from a famous weapon
+Damage: 30-50
+Spread: 5
+Aim speed: 1.5
+Recoil: 5
+Moving spread: 2
+Fire rate: 460 rounds/min
+Ammo: 7.62x39
+Mag size: 30
+</name>
+</text>
+
+<!-- AK-74u -->
+<text>
+	<id>237</id>
+	<name>One of the Russian army's main standard small arms
+Damage: 26-44
+Spread: 8
+Aim speed: 2
+Recoil: 4
+Moving spread: 1
+Fire rate: 750 rounds/min
+Ammo: 5.45x39
+Mag size: 30
+</name>
+</text>
+
+<!-- SKS -->
+<text>
+	<id>238</id>
+	<name>A well-performing Soviet-made weapon
+Damage: 34-56
+Spread: 4
+Aim speed: 1.5
+Recoil: 10
+Moving spread: 4
+Fire rate: 200 rounds/min
+Ammo: 7.62x39
+Mag size: 10
+</name>
+</text>
+
+<!-- L85 -->
+<text>
+	<id>240</id>
+	<name>One of the British army's main weapons
+Damage: 22-38
+Spread: 3
+Aim speed: 1.5
+Recoil: 3
+Moving spread: 3
+Fire rate: 500 rounds/min
+Ammo: 5.56x45
+Mag size: 30
+</name>
+</text>
+
+<!-- Remington -->
+<text>
+	<id>241</id>
+	<name>A popular weapon loved by American civilians
+Damage: 22-188
+Spread: 15
+Aim speed: 1
+Recoil: 20
+Moving spread: 2
+Fire rate: 66 rounds/min
+Ammo: 12 cal
+Mag size: 6
+</name>
+</text>
+
+<!-- Bow -->
+<text>
+	<id>243</id>
+	<name>A weapon thousands of years old that is still in use today
+Damage: 37-94
+Spread: 6
+Aim speed: 2
+Moving spread: 3
+Ammo: crafted arrows/composite arrows
+Mag size: 1
+</name>
+</text>
+
+<!-- CrossBow -->
+<text>
+	<id>244</id>
+	<name>A crossbow - and a terrifying one
+Damage: 37-94
+Spread: 3
+Aim speed: 2
+Moving spread: 3
+Ammo: crafted arrows/composite arrows
+Mag size: 1
+</name>
+</text>
+
+<!-- Sporter -->
+<text>
+	<id>246</id>
+	<name>A small-caliber rifle
+Built-in suppressor
+Damage: 15-25
+Spread: 4
+Aim speed: 2
+Recoil: 8
+Moving spread: 3
+Fire rate: 300 rounds/min
+Ammo: 22 LR
+Mag size: 30
+</name>
+</text>
+
+<!-- Repeater -->
+<text>
+	<id>247</id>
+	<name>A military weapon used by Britain at the end of the 19th century
+Damage: 30-50
+Spread: 5
+Aim speed: 2
+Recoil: 10
+Moving spread: 3
+Fire rate: 85 rounds/min
+Ammo: .357
+Mag size: 7
+</name>
+</text>
+
+<!-- SVD -->
+<text>
+	<id>248</id>
+	<name>The sniper rifle the Soviet army used to replace the Mosin Nagant
+Damage: 71-119
+Spread: 3
+Aim speed: 1.5
+Recoil: 13
+Moving spread: 5
+Fire rate: 150 rounds/min
+Ammo: 7.62x54
+Mag size: 10
+</name>
+</text>
+
+<!-- MP5k -->
+<text>
+	<id>249</id>
+	<name>An ultra-compact German-made submachine gun
+Built-in grip
+Damage: 21-35
+Spread: 10
+Aim speed: 2
+Recoil: 1
+Moving spread: 0
+Fire rate: 850 rounds/min
+Ammo: 9mm
+Mag size: 30
+</name>
+</text>
+
+<!-- UMP -->
+<text>
+	<id>251</id>
+	<name>A gun US special forces use for self-defense
+Damage: 21-35
+Spread: 9
+Aim speed: 2
+Recoil: 2
+Moving spread: 0
+Fire rate: 650 rounds/min
+Ammo: .45 ACP
+Mag size: 30
+</name>
+</text>
+
+<!-- RPK -->
+<text>
+	<id>252</id>
+	<name>A light machine gun derived from the AKM
+Built-in bipod: recoil greatly reduced after standing still for a while
+Damage: 30-50
+Spread: 5
+Aim speed: 1.5
+Recoil: 6
+Moving spread: 2
+Fire rate: 600 rounds/min
+Ammo: 7.62x39
+Mag size: 40
+</name>
+</text>
+
+<!-- FN-FAL -->
+<text>
+	<id>253</id>
+	<name>A battle rifle developed in Belgium
+Damage: 64-106
+Spread: 4
+Aim speed: 1.5
+Recoil: 6
+Moving spread: 2
+Fire rate: 600 rounds/min
+Ammo: .308
+Mag size: 20
+</name>
+</text>
+
+<!-- Saiga12 -->
+<text>
+	<id>254</id>
+	<name>A Russian-made semi-automatic combat shotgun
+Damage: 22-188
+Spread: 17
+Aim speed: 1
+Recoil: 19
+Moving spread: 2
+Fire rate: 200 rounds/min
+Ammo: 12 cal
+Mag size: 8
+</name>
+</text>
+
+<!-- AUG -->
+<text>
+	<id>255</id>
+	<name>The first assault rifle ever with a modular bullpup design
+Built-in grip, built-in scope: headshot chance +15%, range +20%
+Damage: 25-41
+Spread: 3
+Aim speed: 1.5
+Recoil: 1.5
+Moving spread: 2.5
+Fire rate: 650 rounds/min
+Ammo: 5.56x45
+Mag size: 30
+</name>
+</text>
+
+<!-- Bizon -->
+<text>
+	<id>256</id>
+	<name>A Russian-made submachine gun with an unusual design
+Damage: 18-30
+Spread: 8
+Aim speed: 2
+Recoil: 3
+Moving spread: 0
+Fire rate: 550 rounds/min
+Auto: 9x18
+Mag size: 64
+</name>
+</text>
+
+<!-- Groza -->
+<text>
+	<id>257</id>
+	<name>An assault rifle + grenade launcher weapon system used by the Russian army
+Built-in GP-25 grenade launcher
+Damage: 34-56
+Spread: 5
+Aim speed: 1.5
+Recoil: 3
+Moving spread: 3
+Fire rate: 600 rounds/min
+Ammo: 9x39
+Mag size: 30
+</name>
+</text>
+
+<!-- VSS -->
+<text>
+	<id>258</id>
+	<name>A Soviet-made suppressed sniper rifle
+Built-in suppressor
+Damage: 37-62
+Spread: 2
+Aim speed: 1.5
+Recoil: 4
+Moving spread: 2
+Fire rate: 600 rounds/min
+Ammo: 9x39
+Mag size: 20
+</name>
+</text>
+
+<!-- SV98 -->
+<text>
+	<id>259</id>
+	<name>A sniper rifle refined from the SVD
+Damage: 86-144
+Spread: 3
+Aim speed: 1.5
+Recoil: 9
+Moving spread: 5
+Fire rate: 66 rounds/min
+Ammo: 7.62x54
+Mag size: 10
+</name>
+</text>
+
+<!-- MAdsen -->
+<text>
+	<id>260</id>
+	<name>The world's first light machine gun, long since covered in rust
+Built-in bipod: recoil greatly reduced after standing still for a while
+Damage: 56-94
+Spread: 6
+Aim speed: 1.5
+Recoil: 6
+Moving spread: 2
+Fire rate: 500 rounds/min
+Ammo: 7.62x54
+Mag size: 30
+</name>
+</text>
+
+<!-- AN94 -->
+<text>
+	<id>261</id>
+	<name>A modern small-caliber rifle in current Russian service
+Damage: 28-46
+Spread: 4
+Aim speed: 1.5
+Recoil: 3
+Moving spread: 2
+Fire rate: 1800 rounds/min
+Ammo: 5.45x39
+Mag size: 30
+</name>
+</text>
+
+
+<!-- Slilenced Remington-->
+<text>
+	<id>262</id>
+	<name>"When you try to take back what you lost, you may lose even more..."
+Built-in suppressor
+Damage: 22-188
+Spread: 15
+Aim speed: 1.5
+Recoil: 20
+Moving spread: 2
+Fire rate: 66 rounds/min
+Ammo: 12 cal
+Mag size: 6
+</name>
+</text>
+
+<!-- M16A2-->
+<text>
+	<id>263</id>
+	<name>One of the US M16 standard rifle series
+Damage: 22-38
+Spread: 4
+Aim speed: 1.5
+Recoil: 3
+Moving spread: 3
+Fire rate: 1800 rounds/min
+Ammo: 5.56x45
+Mag size: 30
+</name>
+</text>
+
+<!-- Vector-->
+<text>
+	<id>264</id>
+	<name>Extreme stability and a ripping fire rate make this weapon terrifying
+Damage: 21-35
+Spread: 10
+Aim speed: 2
+Recoil: 2
+Moving spread: 0
+Fire rate: 1200 rounds/min
+Ammo: .45 ACP
+Mag size: 30
+</name>
+</text>
+
+<!-- M4+-->
+<text>
+	<id>265</id>
+	<name>A well-performing rifle used by the US military
+Damage: 22-38
+Spread: 4
+Aim speed: 1.5
+Recoil: 3
+Moving spread: 2
+Fire rate: 600 rounds/min
+Ammo: 5.56x45
+Mag size: 100
+</name>
+</text>
+
+<!-- AKM -->
+<text>
+	<id>266</id>
+	<name>A gun derived from a famous weapon
+Damage: 30-50
+Spread: 5
+Aim speed: 1.5
+Recoil: 5
+Moving spread: 2
+Fire rate: 460 rounds/min
+Ammo: 7.62x39
+Mag size: 75
+</name>
+</text>
+
+<!-- M70 -->
+<text>
+	<id>267</id>
+	<name>A five-round bolt-action hunting rifle fed from an internal magazine
+Damage: 79-131
+Spread: 3
+Aim speed: 1
+Recoil: 20
+Moving spread: 5
+Fire rate: 46 rounds/min
+Ammo: .308
+Mag size: 5
+</name>
+</text>
+
+<!-- Saiga12 -->
+<text>
+	<id>268</id>
+	<name>A Russian-made semi-automatic combat shotgun
+Damage: 22-188
+Spread: 17
+Aim speed: 1
+Recoil: 19
+Moving spread: 2
+Fire rate: 200 rounds/min
+Ammo: 12 cal
+Mag size: 20
+</name>
+</text>
+
+<!-- RPK -->
+<text>
+	<id>269</id>
+	<name>A light machine gun derived from the AKM
+Built-in bipod: recoil greatly reduced after standing still for a while
+Damage: 30-50
+Spread: 5
+Aim speed: 1.5
+Recoil: 6
+Moving spread: 2
+Fire rate: 600 rounds/min
+Ammo: 7.62x39
+Mag size: 75
+</name>
+</text>
+
+<!-- M16A2-->
+<text>
+	<id>270</id>
+	<name>One of the US M16 standard rifle series
+Damage: 22-38
+Spread: 4
+Aim speed: 1.5
+Recoil: 3
+Moving spread: 3
+Fire rate: 1800 rounds/min
+Ammo: 5.56x45
+Mag size: 100
+</name>
+</text>
+
+<!-- AUG -->
+<text>
+	<id>271</id>
+	<name>The first assault rifle ever with a modular bullpup design
+Built-in grip, built-in scope: headshot chance +15%, range +20%
+Damage: 25-41
+Spread: 3
+Aim speed: 1.5
+Recoil: 1.5
+Moving spread: 2.5
+Fire rate: 650 rounds/min
+Ammo: 5.56x45
+Mag size: 100
+</name>
+</text>
+
+<!-- MGL -->
+<text>
+	<id>272</id>
+	<name>A revolver grenade launcher holding 6 grenades
+Damage: 45-540
+Spread: 5
+Aim speed: 1.5
+Recoil: 4
+Moving spread: 2.5
+Ammo: 40mm grenades
+Mag size: 6
+</name>
+</text>
+
+<!-- Blaze -->
+<text>
+	<id>273</id>
+	<name>Its unique twin-barrel design lets it fire shot no. 2 right away
+Damage: 71-119
+Spread: 5
+Aim speed: 1.5
+Recoil: 6
+Moving spread: 3
+Ammo: .308
+Mag size: 2
+</name>
+</text>
+
+<!-- FAMAS -->
+<text>
+	<id>274</id>
+	<name>A bullpup assault rifle, compact to keep a high fire rate
+Built-in bipod: recoil greatly reduced after standing still for a while
+Damage: 25-41
+Spread: 4
+Aim speed: 1.5
+Recoil: 3
+Moving spread: 2
+Fire rate: 900 rounds/min
+Ammo: 5.56x45
+Mag size: 25
+</name>
+</text>
+
+<!-- mini14 -->
+<text>
+	<id>275</id>
+	<name>Improved from the M14, changed to fire the smaller 5.56x45
+Damage: 27-45
+Spread: 4
+Aim speed: 1.5
+Recoil: 3
+Moving spread: 2
+Fire rate: 300 rounds/min
+Ammo: 5.56x45
+Mag size: 20
+</name>
+</text>
+
+<!-- AK-74 -->
+<text>
+	<id>276</id>
+	<name>A Soviet-made rifle suited to every harsh environment
+Damage: 26-44
+Spread: 5
+Aim speed: 1.5
+Recoil: 4
+Moving spread: 2
+Fire rate: 600 rounds/min
+Ammo: 5.45x39
+Mag size: 95
+</name>
+</text>
+
+<!-- AK-74u -->
+<text>
+	<id>277</id>
+	<name>One of the Russian army's main standard small arms
+Damage: 26-44
+Spread: 8
+Aim speed: 2
+Recoil: 4
+Moving spread: 1
+Fire rate: 750 rounds/min
+Ammo: 5.45x39
+Mag size: 95
+</name>
+</text>
+
+<!-- VAL -->
+<text>
+	<id>278</id>
+	<name>A VSS variant with a Picatinny rail on the receiver
+Built-in suppressor
+Damage: 37-62
+Spread: 3
+Aim speed: 1.5
+Recoil: 4
+Moving spread: 2
+Fire rate: 800 rounds/min
+Ammo: 9x39
+Mag size: 30
+</name>
+</text>
+
+<!-- M249-->
+<text>
+	<id>279</id>
+	<name>Fed from a 200-round belt box; very reliable, with strong firepower
+Built-in bipod: recoil greatly reduced after standing still for a while
+Damage: 25-41
+Spread: 5
+Aim speed: 1.5
+Recoil: 4
+Moving spread: 3
+Fire rate: 1000 rounds/min
+Ammo: 5.56x45
+Mag size: 200
+</name>
+</text>
+
+<!-- OSV-96 -->
+<text>
+	<id>280</id>
+	<name>A large-caliber semi-automatic anti-materiel sniper rifle developed in the 1990s
+Built-in bipod: recoil greatly reduced after standing still for a while
+Damage: 255-425
+Spread: 3
+Aim speed: 1.5
+Recoil: 20
+Moving spread: 5
+Fire rate: 50 rounds/min
+Ammo: 12.7x108
+Mag size: 5
+</name>
+</text>
+
+<!-- fire weapon -->
+<text>
+	<id>281</id>
+	<name>An old flamethrower fed from a ring-shaped fuel pack
+Piercing area damage that sets targets on fire
+Damage per second: 60-300
+Spread: 5-6
+Ammo: gasoline
+Requires: fuel pack
+</name>
+</text>
+
+<!-- m134 -->
+<text>
+	<id>282</id>
+	<name>A 6-barrel machine gun developed in 1960 as a scaled-down M61 Vulcan
+An electric motor spins the barrels, chambers, fires and ejects the rounds
+Movement speed reduced by 10% while held
+Damage: 60-100
+Max spread: 10
+Fire rate: 1000 rounds/min
+Ammo: .308
+Mag size: 300
+</name>
+</text>
+
+<!-- PKM -->
+<text>
+	<id>283</id>
+	<name>One of the world's most classic general-purpose machine guns
+Built-in bipod: recoil greatly reduced after standing still for a while
+Damage: 60-100
+Spread: 5
+Aim speed: 1.5
+Recoil: 6
+Moving spread: 2
+Fire rate: 650 rounds/min
+Ammo: 7.62x54
+Mag size: 100
+</name>
+</text>
+
+<!-- M14 -->
+<text>
+	<id>284</id>
+	<name>An extremely powerful marksman rifle for precise long-range shots
+Damage: 79-131
+Spread: 3
+Aim speed: 1.5
+Recoil: 13
+Moving spread: 5
+Fire rate: 150 rounds/min
+Ammo: .308
+Mag size: 20
+</name>
+</text>
+
+
+<!-- Backpacks -->
+<!-- Taloon -->
+<text>
+	<id>301</id>
+	<name>Carry slots +5
+Can store tops and pants
+</name>
+</text>
+
+<text>
+	<id>302</id>
+	<name>Carry slots +11
+Can store a helmet
+Can store tops and pants
+</name>
+</text>
+
+<text>
+	<id>303</id>
+	<name>Carry slots +7
+Can store tops and pants
+</name>
+</text>
+
+<text>
+	<id>304</id>
+	<name>Carry slots +3
+</name>
+</text>
+
+<text>
+	<id>305</id>
+	<name>Carry slots +4
+Can store tops and pants
+</name>
+</text>
+
+<text>
+	<id>306</id>
+	<name>Carry slots +6
+Can store tops and pants
+</name>
+</text>
+
+<text>
+	<id>307</id>
+	<name>Can be placed on the ground
+Once placed, items stored inside never disappear
+</name>
+</text>
+
+<text>
+	<id>308</id>
+	<name>Carry slots +9
+Can store a helmet
+Can store tops and pants
+</name>
+</text>
+
+<text>
+	<id>309</id>
+	<name>Carry slots +2
+</name>
+</text>
+
+<text>
+	<id>310</id>
+	<name>Carry slots +1
+Tool slots +3
+Can hold knives, matches, lighters, flares and canteens
+</name>
+</text>
+
+<text>
+	<id>311</id>
+	<name>Carry slots +1
+Medical slots +3
+Can hold any medical supplies and any medicine
+</name>
+</text>
+
+<text>
+	<id>312</id>
+	<name>Carry slots +6
+This feature keeps the items stored inside for your next game
+</name>
+</text>
+
+<text>
+	<id>313</id>
+	<name>Holds up to 200% of gasoline
+Fuels vehicles, chainsaws, generators and flamethrowers
+</name>
+</text>
+
+
+
+<!-- Pants -->
+<!-- Jeans -->
+<text>
+	<id>351</id>
+	<name>Carry slots +2
+Heat +5
+</name>
+</text>
+
+<!-- Worker -->
+<text>
+	<id>352</id>
+	<name>Carry slots +3
+Heat +5
+</name>
+</text>
+
+<!-- Sport -->
+<text>
+	<id>353</id>
+	<name>Carry slots +1
+Heat +3
+</name>
+</text>
+
+<!-- Gorka -->
+<text>
+	<id>354</id>
+	<name>Carry slots +3
+Heat +8
+Armor +2
+Melee block chance +10%
+</name>
+</text>
+
+<!-- Medic -->
+<text>
+	<id>355</id>
+	<name>Carry slots +2
+Heat +4
+</name>
+</text>
+
+<!-- Orel -->
+<text>
+	<id>356</id>
+	<name>Carry slots +2
+Heat +5
+Armor +1
+</name>
+</text>
+
+<!-- Hunter -->
+<text>
+	<id>357</id>
+	<name>Carry slots +3
+Heat +6
+Armor +1
+Melee block chance +5%
+</name>
+</text>
+
+<!-- fire -->
+<text>
+	<id>358</id>
+	<name>Carry slots +2
+Heat +5
+Armor +1
+Melee block chance +5%
+
+Fireproof (with the firefighter jacket worn too)
+</name>
+</text>
+
+<!-- Vest -->
+<!-- Bulletproof -->
+<text>
+	<id>401</id>
+	<name>Armor +8
+Melee block chance +10%
+</name>
+</text>
+
+<!-- assault -->
+<text>
+	<id>402</id>
+	<name>Carry slots +2
+Armor +3
+Melee block chance +5%
+
+Holds up to 3 grenades and smoke grenades
+</name>
+</text>
+
+<!-- press -->
+<text>
+	<id>403</id>
+	<name>Carry slots +1
+Armor +6
+Melee block chance +5%
+</name>
+</text>
+
+<!-- High Capacity -->
+<text>
+	<id>404</id>
+	<name>Carry slots +3
+Armor +3
+Melee block chance +5%
+
+Holds up to 3 grenades and smoke grenades
+</name>
+</text>
+
+<!-- Kevlar -->
+<text>
+	<id>405</id>
+	<name>Carry slots +3
+Armor +10
+Melee block chance +10%
+
+Holds up to 3 grenades and smoke grenades
+</name>
+</text>
+
+<!-- Soviet -->
+<text>
+	<id>406</id>
+	<name>Carry slots +2
+Armor +8
+Melee block chance +10%
+</name>
+</text>
+
+<!-- FARTUK -->
+<text>
+	<id>407</id>
+	<name>Carry slots +1
+</name>
+</text>
+
+<!-- jilifu -->
+<text>
+	<id>408</id>
+	<name>While condition is at least 50%: hides you after standing still for a while
+While hidden, nearby targets can't see you; moving or attacking breaks it
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- M vest -->
+<text>
+	<id>409</id>
+	<name>Armor +20
+Melee block chance +15%
+</name>
+</text>
+
+<!-- fanghuafu -->
+<text>
+	<id>410</id>
+	<name>An airtight Level A protective suit
+	
+While condition is at least 50%: protects against rain, radiation and chemical contact
+Can be sealed to block contaminated air for 2 minutes
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- re fanghuafu -->
+<text>
+	<id>411</id>
+	<name>Carry slots +3
+Armor +10
+Melee block chance +10%
+
+Holds up to 3 grenades and smoke grenades
+
+While condition is at least 50%: protects against rain, radiation and chemical contact
+Can be sealed to block contaminated air for 2 minutes
+</name>
+</text>
+
+<!-- m fanghuafu -->
+<text>
+	<id>412</id>
+	<name>Armor +20
+Melee block chance +15%
+
+While condition is at least 50%: protects against rain, radiation and chemical contact
+Can be sealed to block contaminated air for 2 minutes
+</name>
+</text>
+
+<!-- ji fanghuafu -->
+<text>
+	<id>413</id>
+	<name>While condition is at least 50%: hides you after standing still for a while
+While hidden, nearby targets can't see you; moving or attacking breaks it
+
+While condition is at least 50%: protects against rain, radiation and chemical contact
+Can be sealed to block contaminated air for 2 minutes
+</name>
+</text>
+
+<!-- c fanghuafu -->
+<text>
+	<id>414</id>
+	<name>A Level C protective suit with only basic protection
+	
+While condition is at least 50%: protects against rain and chemical contact
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- b fanghuafu -->
+<text>
+	<id>415</id>
+	<name>A Level B protective suit that protects against radiation
+	
+While condition is at least 50%: protects against rain, radiation and chemical contact
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- a fanghuafu -->
+<text>
+	<id>416</id>
+	<name>A military-grade protective suit; a ghillie suit, Kevlar vest or M heavy armor can be worn over it
+
+While condition is at least 50%: protects against rain, radiation and chemical contact
+Can be sealed to block contaminated air for 2 minutes
+Can be put in a slot as an item
+</name>
+</text>
+
+
+
+
+<!-- Helmets -->
+<text>
+	<id>450</id>
+	<name>Tap to take off the inner layer
+</name>
+</text>
+
+<!-- Moto -->
+<text>
+	<id>451</id>
+	<name>Heat +2
+Armor +3
+Melee block chance +10%
+</name>
+</text>
+
+<!-- Military -->
+<text>
+	<id>452</id>
+	<name>Heat +2
+Armor +4
+Melee block chance +5%
+
+Reduces headshot damage taken
+</name>
+</text>
+
+<!-- Hard -->
+<text>
+	<id>453</id>
+	<name>Heat +2
+Armor +2
+Melee block chance +5%
+</name>
+</text>
+
+<!-- Gasmask -->
+<text>
+	<id>454</id>
+	<name>Heat +2
+Filters contaminated air while it has condition; condition keeps dropping inside a contaminated zone
+</name>
+</text>
+
+<!-- Moto2 -->
+<text>
+	<id>455</id>
+	<name>Heat +2
+Armor +3
+Melee block chance +10%
+</name>
+</text>
+
+<!-- Moto3 -->
+<text>
+	<id>456</id>
+	<name>Heat +2
+Armor +3
+Melee block chance +10%
+</name>
+</text>
+
+<!-- Cap -->
+<text>
+	<id>457</id>
+	<name>Heat +2
+</name>
+</text>
+
+<!-- WarmHat -->
+<text>
+	<id>458</id>
+	<name>Heat +4
+</name>
+</text>
+
+<!-- Ushanka -->
+<text>
+	<id>459</id>
+	<name>Heat +6
+</name>
+</text>
+
+<!-- Beret -->
+<text>
+	<id>460</id>
+	<name>Heat +2
+</name>
+</text>
+
+<!-- Balaklava -->
+<text>
+	<id>461</id>
+	<name>Heat +3
+</name>
+</text>
+
+<!-- Lamp -->
+<text>
+	<id>462</id>
+	<name>Heat +1
+Needs a battery to work
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- Cowboy -->
+<text>
+	<id>463</id>
+	<name>Heat +2
+</name>
+</text>
+
+<!-- Welding -->
+<text>
+	<id>464</id>
+	<name>Heat +1
+Armor +1
+</name>
+</text>
+
+<!-- Gorka -->
+<text>
+	<id>465</id>
+	<name>Heat +3
+Armor +5
+Melee block chance +10%
+
+Reduces headshot damage taken
+</name>
+</text>
+
+<!-- Police Hat -->
+<text>
+	<id>466</id>
+	<name>Heat +2
+</name>
+</text>
+
+<!-- NVG -->
+<text>
+	<id>467</id>
+	<name>Heat +1
+Needs a battery to work
+
+Can be put in a slot as an item
+</name>
+</text>
+
+<!-- Bandana -->
+<text>
+	<id>468</id>
+	<name>Heat +2
+Can be torn into rags
+</name>
+</text>
+
+<!-- Knight helmet -->
+<text>
+	<id>469</id>
+	<name>Heat +4
+Armor +5
+Melee block chance +15%
+
+Reduces headshot damage taken
+</name>
+</text>
+
+<!-- Pilot helmet -->
+<text>
+	<id>470</id>
+	<name>Heat +3
+Armor +2
+Melee block chance +5%
+</name>
+</text>
+
+<!-- m2 helmet -->
+<text>
+	<id>471</id>
+	<name>Heat +3
+Armor +10
+Melee block chance +10%
+
+Reduces headshot damage taken
+</name>
+</text>
+
+<!-- m3 helmet -->
+<text>
+	<id>472</id>
+	<name>Heat +3
+Armor +10
+Melee block chance +10%
+
+Reduces headshot damage taken
+</name>
+</text>
+
+<!-- gp5 -->
+<text>
+	<id>473</id>
+	<name>Heat +2
+Filters contaminated air while it has condition; condition keeps dropping inside a contaminated zone
+</name>
+</text>
+
+<!-- joker -->
+<text>
+	<id>474</id>
+	<name>Heat +1
+</name>
+</text>
+
+<!-- tuji -->
+<text>
+	<id>475</id>
+	<name>Heat +3
+Armor +3
+Melee block chance +5%
+
+Reduces headshot damage taken
+Can mount NVG and an underbarrel flashlight
+</name>
+</text>
+
+<!-- tuji -->
+<text>
+	<id>476</id>
+	<name>Heat +3
+Armor +3
+Melee block chance +5%
+
+Reduces headshot damage taken
+Can mount NVG and an underbarrel flashlight
+</name>
+</text>
+
+<!-- tuji -->
+<text>
+	<id>477</id>
+	<name>Heat +3
+Armor +3
+Melee block chance +5%
+
+Reduces headshot damage taken
+Can mount NVG and an underbarrel flashlight
+</name>
+</text>
+
+<!-- tuji -->
+<text>
+	<id>478</id>
+	<name>Heat +3
+Armor +3
+Melee block chance +5%
+
+Reduces headshot damage taken
+Can mount NVG and an underbarrel flashlight
+</name>
+</text>
+
+<!-- m2 helmet -->
+<text>
+	<id>479</id>
+	<name>Heat +3
+Armor +10
+Melee block chance +10%
+
+Built-in night vision: needs a battery
+Reduces headshot damage taken
+</name>
+</text>
+
+<!-- Outfits -->
+
+<!-- Hoodie -->
+<text>
+	<id>501</id>
+	<name>Carry slots +2
+Heat +5
+</name>
+</text>
+
+<!-- Shirt -->
+<text>
+	<id>502</id>
+	<name>Carry slots +1
+Heat +3
+Can be torn into rags
+</name>
+</text>
+
+<!-- Hoodie -->
+<text>
+	<id>504</id>
+	<name>Carry slots +2
+Heat +5
+</name>
+</text>
+
+<!-- rain -->
+<text>
+	<id>505</id>
+	<name>Carry slots +2
+Heat +6
+
+Rainproof, unaffected by rain
+</name>
+</text>
+
+<!-- rain2 -->
+<text>
+	<id>506</id>
+	<name>Carry slots +2
+Heat +6
+
+Rainproof, unaffected by rain
+</name>
+</text>
+
+<!-- raider jacket -->
+<text>
+	<id>507</id>
+	<name>Carry slots +2
+Heat +4
+Armor +2
+Melee block chance +5%
+</name>
+</text>
+
+<!-- fur coat -->
+<text>
+	<id>509</id>
+	<name>Carry slots +1
+Heat +9
+</name>
+</text>
+
+<!-- Gorka -->
+<text>
+	<id>510</id>
+	<name>Carry slots +3
+Heat +8
+Armor +2
+Melee block chance +10%
+</name>
+</text>
+
+<!-- tshirt -->
+<text>
+	<id>511</id>
+	<name>
+Can be torn into rags
+</name>
+</text>
+
+<!-- paramedic -->
+<text>
+	<id>512</id>
+	<name>Carry slots +2
+Heat +5
+</name>
+</text>
+
+<!-- orel -->
+<text>
+	<id>513</id>
+	<name>Carry slots +2
+Heat +5
+Armor +1
+</name>
+</text>
+
+<!-- tracksuit -->
+<text>
+	<id>514</id>
+	<name>Carry slots +1
+Heat +4
+</name>
+</text>
+
+<!-- Dress -->
+<text>
+	<id>515</id>
+	<name>Carry slots +1
+Heat +4
+</name>
+</text>
+
+<!-- Down -->
+<text>
+	<id>516</id>
+	<name>Carry slots +2
+Heat +8
+</name>
+</text>
+
+<!-- Hunter -->
+<text>
+	<id>517</id>
+	<name>Carry slots +3
+Heat +6
+Armor +1
+Melee block chance +5%
+</name>
+</text>
+
+<!-- Sweater -->
+<text>
+	<id>518</id>
+	<name>Carry slots +1
+Heat +6
+</name>
+</text>
+
+<!-- Hoodie Red-->
+<text>
+	<id>519</id>
+	<name>Carry slots +3
+Heat +8
+</name>
+</text>
+
+<!-- fire -->
+<text>
+	<id>520</id>
+	<name>Carry slots +2
+Heat +5
+Armor +1
+Melee block chance +5%
+
+Fireproof (with the firefighter pants worn too)
+</name>
+</text>
+
+<!-- suolian -->
+<text>
+	<id>521</id>
+	<name>Heat +3
+Armor +10
+Melee block chance +15%
+</name>
+</text>
+
+
+<!-- Melee -->
+
+<!-- Axe -->
+<text>
+	<id>551</id>
+	<name>Damage: 38-63
+Crit chance: 25%
+Block chance: 25%
+Attack interval: 1.5s
+
+Can chop trees
+</name>
+</text>
+
+<!-- Shovel -->
+<text>
+	<id>552</id>
+	<name>Damage: 19-31
+Crit chance: 15%
+Block chance: 35%
+Attack interval: 1.6s
+
+Can be used as a farming tool
+Can bury survivor corpses
+</name>
+</text>
+
+<!-- Wrench -->
+<text>
+	<id>553</id>
+	<name>Damage: 23-38
+Crit chance: 25%
+Block chance: 15%
+Attack interval: 1.3s
+
+Can dismantle your own structures and the metal sheets on wrecked cars
+</name>
+</text>
+
+<!-- Baseball bat -->
+<text>
+	<id>554</id>
+	<name>Damage: 26-44
+Crit chance: 25%
+Block chance: 15%
+Attack interval: 1s
+
+Can craft: barbed bat (needs barbed wire)
+</name>
+</text>
+
+<!-- Fire axe -->
+<text>
+	<id>555</id>
+	<name>Damage: 45-75
+Crit chance: 25%
+Block chance: 25%
+Attack interval: 1.6s
+
+Can chop trees
+Can dismantle your own structures and the metal sheets on wrecked cars
+</name>
+</text>
+
+<!-- Crowbar -->
+<text>
+	<id>556</id>
+	<name>Damage: 19-31
+Crit chance: 25%
+Block chance: 15%
+Attack interval: 1.2s
+</name>
+</text>
+
+<!-- Kitchen knife -->
+<text>
+	<id>557</id>
+	<name>Damage: 14-24
+Crit chance: 10%
+Block chance: 5%
+Attack interval: 0.8s
+
+Can be skinned
+</name>
+</text>
+
+<!-- Hunter knife -->
+<text>
+	<id>558</id>
+	<name>Damage: 15-25
+Crit chance: 15%
+Block chance: 5%
+Attack interval: 0.8s
+
+Can be skinned
+</name>
+</text>
+
+<!-- Army knife -->
+<text>
+	<id>559</id>
+	<name>Damage: 16-26
+Crit chance: 20%
+Block chance: 5%
+Attack interval: 0.8s
+
+Can be skinned
+</name>
+</text>
+
+<!-- Pickaxe-->
+<text>
+	<id>560</id>
+	<name>Damage: 33-55
+Crit chance: 15%
+Block chance: 35%
+Attack interval: 1.3s
+
+Can be used as a farming tool
+</name>
+</text>
+
+<!-- Pitchfork -->
+<text>
+	<id>561</id>
+	<name>Damage: 30-50
+Crit chance: 15%
+Block chance: 35%
+Attack interval: 1.2s
+
+Can be used as a farming tool
+</name>
+</text>
+
+<!-- Sledgehammer -->
+<text>
+	<id>562</id>
+	<name>Damage: 41-69
+Crit chance: 40%
+Block chance: 15%
+Attack interval: 1.8s
+
+Can dismantle your own structures and the metal sheets on wrecked cars
+</name>
+</text>
+
+<!-- Sword -->
+<text>
+	<id>563</id>
+	<name>A more elegant weapon, still sharp and deadly today
+Damage: 56-94
+Crit chance: 35%
+Block chance: 25%
+Attack interval: 1.5s
+
+Can chop trees
+</name>
+</text>
+
+<!-- Pan -->
+<text>
+	<id>564</id>
+	<name>Can bullets even get through this?
+Damage: 25-41
+Crit chance: 40%
+Block chance: 35%
+Attack interval: 0.9s
+
+Can craft: Fried Eggs (needs egg + campfire), Shakshuka (needs egg + tomato + campfire)
+Pepper Steak (needs raw steak/raw rabbit/raw chicken + bell pepper + campfire)
+</name>
+</text>
+
+<!-- Katana -->
+<text>
+	<id>565</id>
+	<name>Damage: 48-81
+Crit chance: 35%
+Block chance: 25%
+Attack interval: 1.2s
+
+Can chop trees
+</name>
+</text>
+
+<!-- Baseball bat+ -->
+<text>
+	<id>566</id>
+	<name>A baseball bat wrapped in barbed wire that causes its victims great pain
+Damage: 38-63
+Crit chance: 35%
+Block chance: 20%
+Attack interval: 1s
+</name>
+</text>
+
+<!-- Dianju -->
+<text>
+	<id>567</id>
+	<name>Damage: 0 (off)/10 (running)
+Crit chance: 0% (off)/20% (running)
+Block chance: 0% (off)/40% (running)
+Attack interval: 0.1s
+
+Refuel with gasoline; it keeps using fuel while running
+Can chop trees (while running)
+</name>
+</text>
+
+<!-- Fadianji -->
+<text>
+	<id>568</id>
+	<name>A heavy generator; moving it takes both hands
+</name>
+</text>
+
+<!-- Tiepi -->
+<text>
+	<id>569</id>
+	<name>A huge metal sheet; moving it takes both hands
+	
+Can craft: metal fence (needs woodpiles), reinforce a vehicle (needs a blowtorch + vehicle)
+</name>
+</text>
+
+<!-- Fire -->
+<text>
+	<id>570</id>
+	<name>Gives light while held, steadily using up condition
+Sets targets on fire
+Damage: 8-13
+Crit chance: 0%
+Block chance: 0%
+Attack interval: 1.5s
+
+Can light a campfire kit
+</name>
+</text>
+
+
+<!-- Secret location reveal-->
+<text>
+	<id>150</id>
+	<name>This is a secret place!</name>
+</text>
+
+<text>
+	<id>151</id>
+	<name>Call an airdrop!</name>
+</text>
+
+<text>
+	<id>152</id>
+	<name>Load</name>
+</text>
+
+<text>
+	<id>153</id>
+	<name>This vehicle has no machine gun</name>
+</text>
+
+<text>
+	<id>154</id>
+	<name>I can't do that here</name>
+</text>
+
+<text>
+	<id>155</id>
+	<name>Choose the difficulty
+Some unlocks can only be earned on higher difficulties
+</name>
+</text>
+
+<text>
+	<id>156</id>
+	<name>I need a gun with a grenade launcher</name>
+</text>
+
+<text>
+	<id>157</id>
+	<name>Ammo: </name>
+</text>
+
+<text>
+	<id>158</id>
+	<name>I can't do that while sick</name>
+</text>
+
+<text>
+	<id>159</id>
+	<name>I'm too weak... I can't do that yet</name>
+</text>
+
+<text>
+	<id>160</id>
+	<name>I'm bleeding!</name>
+</text>
+
+<text>
+	<id>161</id>
+	<name>Refuse</name>
+</text>
+
+<text>
+	<id>162</id>
+	<name>We have nothing more to say to each other</name>
+</text>
+
+<!-- Фразы бота при командах-->
+
+
+<text>
+	<id>163</id>
+	<name>Okay! Let's go!</name>
+</text>
+
+<text>
+	<id>164</id>
+	<name>I'll guard this area!</name>
+</text>
+
+<!-- Фразы для сна-->
+
+<text>
+	<id>165</id>
+	<name>Enemies are near me, I can't sleep now</name>
+</text>
+
+<text>
+	<id>166</id>
+	<name>I'd better sleep at night</name>
+</text>
+
+<text>
+	<id>167</id>
+	<name>You can sleep at night. If you're in good shape you'll wake up at 6:00 in the morning; if you're hungry or thirsty you'll wake up earlier
+</name>
+</text>
+
+<text>
+	<id>168</id>
+	<name>Sleep</name>
+</text>
+
+<text>
+	<id>169</id>
+	<name>You can sleep now</name>
+</text>
+
+<text>
+	<id>170</id>
+	<name>It's too cold here, I can't sleep</name>
+</text>
+
+<text>
+	<id>171</id>
+	<name>I'm so hungry</name>
+</text>
+
+<text>
+	<id>172</id>
+	<name>I'm so thirsty</name>
+</text>
+
+<text>
+	<id>173</id>
+	<name>I'm bleeding, I can't do that</name>
+</text>
+
+<text>
+	<id>174</id>
+	<name>I need to sleep inside a house</name>
+</text>
+
+<text>
+	<id>175</id>
+	<name>I'm not in good shape, I can't sleep</name>
+</text>
+
+<text>
+	<id>176</id>
+	<name>I can't sleep during the day</name>
+</text>
+
+<text>
+	<id>177</id>
+	<name>I can't sleep</name>
+</text>
+
+<text>
+	<id>178</id>
+	<name>Legendary</name>
+</text>
+
+<text>
+	<id>179</id>
+	<name>Too close! It'll hit me too!</name>
+</text>
+
+<!-- Персонажи -->
+
+<text>
+	<id>180</id>
+	<name>Xavier "Pilot"
+Starting gear: gorka pants, sweater, pilot helmet, UMP-45, flare
+Unlocked perks: Survivalist (level 2), Scout</name>
+</text>
+
+<text>
+	<id>181</id>
+	<name>Xavier "Pilot"
+Unlock requirement: find 13 military crash sites in one run
+On "Legendary" difficulty</name>
+</text>
+
+<text>
+	<id>182</id>
+	<name>Rudolf "Hunter"
+Starting gear: IZh-43, ushanka, 12 cal ammo x10, 6x4 bayonet, fishing rod with reel
+hunting jacket, hunting pants
+Unlocked perks: Hunter (level 2), Vigilance</name>
+</text>
+
+<text>
+	<id>183</id>
+	<name>Rudolf "Hunter"
+Unlock requirement: find and kill 3 albino deer
+On "Legendary" difficulty</name>
+</text>
+
+<text>
+	<id>184</id>
+	<name>Taman "Guard"
+Starting gear: police cap, Oryol jacket, Oryol pants, AKs-74u, energy drink
+Unlocked perks: Sharpshooter (level 2), Bullet Farmer</name>
+</text>
+
+<text>
+	<id>185</id>
+	<name>Taman "Guard"
+Unlock requirement: kill a "Tank" with the Humvee's mounted machine gun
+On "Legendary" difficulty</name>
+</text>
+
+<text>
+	<id>186</id>
+	<name>Daria "Scientist"
+Starting gear: cargo pants, apron, shirt, tetracycline, empty blood bag, vitamins, morphine, bandage x3
+Unlocked perks: Red+ (level 2), Sprinter</name>
+</text>
+
+<text>
+	<id>187</id>
+	<name>Daria "Scientist"
+Unlock requirement: reach the fifth island
+On "Legendary" difficulty</name>
+</text>
+
+<text>
+	<id>188</id>
+	<name>Sharpen (+25%)</name>
+</text>
+
+<text>
+	<id>189</id>
+	<name>Desert Eagle pistol
+Unlock requirement: wear a cowboy hat and a shirt and carry a Magnum, all at once
+On "Regular" difficulty or higher
+Current status:</name>
+</text>
+
+<text>
+	<id>190</id>
+	<name>Desert Eagle pistol
+Unlocked
+Locations: bunkers, gun shops</name>
+</text>
+
+<text>
+	<id>191</id>
+	<name>Katana
+Unlock requirement: kill 100 infected with a knife
+On "Legendary" difficulty
+Current status:</name>
+</text>
+
+<text>
+	<id>192</id>
+	<name>Katana
+Unlocked
+Locations: gun shops</name>
+</text>
+
+<text>
+	<id>193</id>
+	<name>The weapon is sharper now</name>
+</text>
+
+<text>
+	<id>194</id>
+	<name>This weapon can't be sharpened</name>
+</text>
+
+<text>
+	<id>195</id>
+	<name>Craft rope</name>
+</text>
+
+<text>
+	<id>196</id>
+	<name>I need 3 rags to make it</name>
+</text>
+
+<text>
+	<id>197</id>
+	<name>Follow me!</name>
+</text>
+
+<text>
+	<id>198</id>
+	<name>Patrol here!</name>
+</text>
+
+<text>
+	<id>199</id>
+	<name>Go away!</name>
+</text>
+
+<text>
+	<id>200</id>
+	<name>Hello, survivor!</name>
+</text>
+
+<text>
+	<id>201</id>
+	<name>I can't do that here</name>
+</text>
+
+<text>
+	<id>202</id>
+	<name>There are enemies nearby!</name>
+</text>
+
+<text>
+	<id>203</id>
+	<name>Looks like I could jump it with a car</name>
+</text>
+
+<text>
+	<id>204</id>
+	<name>Are you sure you want to jump onto the broken bridge?
+You won't be able to come back here, and the broken bridge is still full of danger!</name>
+</text>
+
+<text>
+	<id>205</id>
+	<name>Hello!</name>
+</text>
+
+<text>
+	<id>206</id>
+	<name>Hey, survivor! Can you help us?</name>
+</text>
+
+<text>
+	<id>207</id>
+	<name>Don't shoot! We're friends</name>
+</text>
+
+<text>
+	<id>208</id>
+	<name>Hi</name>
+</text>
+
+<text>
+	<id>209</id>
+	<name>Thanks!</name>
+</text>
+
+<text>
+	<id>210</id>
+	<name>Hey, survivor! We've heard of you!
+You've helped many people in trouble
+We want to help you
+Take this, and may God bless you</name>
+</text>
+
+<text>
+	<id>611</id>
+	<name>I've learned something from this!</name>
+</text>
+
+<text>
+	<id>612</id>
+	<name>Read</name>
+</text>
+
+<text>
+	<id>613</id>
+	<name>I thought I was immortal, but sadly I'm not</name>
+</text>
+
+<text>
+	<id>614</id>
+	<name>minutes</name>
+</text>
+
+<text>
+	<id>615</id>
+	<name>Craft canvas</name>
+</text>
+
+<text>
+	<id>616</id>
+	<name>Loot stash</name>
+</text>
+
+<text>
+	<id>617</id>
+	<name>•Hunger and thirst rise slowly
+•Warm weather
+•NPCs deal less damage to players
+</name>
+</text>
+
+<text>
+	<id>618</id>
+	<name>•Hunger and thirst rise moderately
+•Normal weather
+•NPCs deal normal damage to players
+</name>
+</text>
+
+<text>
+	<id>619</id>
+	<name>•Hunger and thirst rise faster
+•Cold weather
+•NPCs deal more damage to players
+•More infected in some places
+</name>
+</text>
+
+<text>
+	<id>620</id>
+	<name>•Hunger and thirst rise faster
+•Extreme weather
+•NPC ranged attacks can land headshots
+•More infected in some places
+•Unexplored areas no longer show on the minimap
+</name>
+</text>
+
+<text>
+	<id>621</id>
+	<name>Start
+</name>
+</text>
+
+<text>
+	<id>622</id>
+	<name>Are you sure you want to go to the fifth island?
+You won't be able to come back
+</name>
+</text>
+
+<text>
+	<id>623</id>
+	<name>Are you sure you want to go to the fifth island?
+You won't be able to come back
+</name>
+</text>
+
+<text>
+	<id>624</id>
+	<name>The fishing rod's condition is too low
+</name>
+</text>
+
+<text>
+	<id>625</id>
+	<name>Craft Molotov
+</name>
+</text>
+
+<text>
+	<id>626</id>
+	<name>MOLOTOV AND ROPE
+</name>
+</text>
+
+<text>
+	<id>627</id>
+	<name>Rags x3 = rope
+</name>
+</text>
+
+<text>
+	<id>628</id>
+	<name>Whiskey + flare = Molotov
+</name>
+</text>
+
+<text>
+	<id>629</id>
+	<name>STASHING LOOT
+</name>
+</text>
+
+<text>
+	<id>630</id>
+	<name>Burlap sack x2 = canvas
+</name>
+</text>
+
+<text>
+	<id>631</id>
+	<name>Canvas + woodpiles = loot stash
+Supplies hidden inside never disappear
+</name>
+</text>
+
+<text>
+	<id>632</id>
+	<name>Mike "Designer"
+Unlock requirement: reach the unknown island
+On "Legendary" difficulty
+</name>
+</text>
+
+<text>
+	<id>633</id>
+	<name>Mike "Designer"
+Starting gear: Awesome Hoodie, cargo pants, sword, Vector, energy drink x4, .45 ACP ammo x60
+Unlocked perks: Sharpshooter, Scout, Sprinter, Puncher</name>
+</text>
+
+<text>
+	<id>634</id>
+	<name>Adhesive Plaster
+Unlock requirement: escape as Emilio "Doc", Billy "Red" or Dave "Boxer"</name>
+</text>
+
+<text>
+	<id>635</id>
+	<name>Lighter
+Unlock requirement: escape as Lee "Maniac", Sergey "Slav" or John "Biker"</name>
+</text>
+
+<text>
+	<id>636</id>
+	<name>Smoke Grenade
+Unlock requirement: escape as Ganzo "Dragon", Tom "Survivor" or Garry "Veteran"</name>
+</text>
+
+<text>
+	<id>637</id>
+	<name>Laser Sight
+Unlock requirement: escape as Kate "Tourist", Jasmine "Lumber" or Aika "Stringer"</name>
+</text>
+
+<text>
+	<id>638</id>
+	<name>Keycard
+Unlock requirement: escape as Xavier "Pilot", Rudolf "Hunter", Taman "Guard" or Daria "Scientist"</name>
+</text>
+
+<text>
+	<id>639</id>
+	<name>...Repeat! We hear you! We'll be there in a day! Hold on...</name>
+</text>
+
+<text>
+	<id>640</id>
+	<name>Try the radio
+Contact the survivors nearby?</name>
+</text>
+
+<text>
+	<id>641</id>
+	<name>Smoke</name>
+</text>
+
+<text>
+	<id>642</id>
+	<name>Protect</name>
+</text>
+
+<text>
+	<id>643</id>
+	<name>Fertilize</name>
+</text>
+
+<text>
+	<id>644</id>
+	<name>Items</name>
+</text>
+
+<text>
+	<id>645</id>
+	<name>Adhesive Plaster
+Unlocked
+Locations: hospitals, cities</name>
+</text>
+
+<text>
+	<id>646</id>
+	<name>Lighter
+Unlocked
+Locations: fire stations, warehouses</name>
+</text>
+
+<text>
+	<id>647</id>
+	<name>Smoke Grenade
+Unlocked
+Locations: bunkers, military bases</name>
+</text>
+
+<text>
+	<id>648</id>
+	<name>Laser Sight
+Unlocked
+Locations: bunkers, military bases</name>
+</text>
+
+<text>
+	<id>649</id>
+	<name>Keycard
+Unlocked
+Locations: carried by infected officers</name>
+</text>
+
+<text>
+	<id>650</id>
+	<name>I need fire to light it</name>
+</text>
+
+<text>
+	<id>651</id>
+	<name>I can't sleep - I can't miss the rescue helicopter</name>
+</text>
+
+<text>
+	<id>652</id>
+	<name>I can't go to the bunker - I can't miss the rescue helicopter</name>
+</text>
+
+<text>
+	<id>653</id>
+	<name>Hey, survivor! I'm Boris, welcome aboard!</name>
+</text>
+
+<text>
+	<id>654</id>
+	<name>Nadia, we're flying east - signal 4316!</name>
+</text>
+
+<text>
+	<id>655</id>
+	<name>Survivor escaped</name>
+</text>
+
+<text>
+	<id>656</id>
+	<name>I need to get back to the radio!</name>
+</text>
+
+<text>
+	<id>657</id>
+	<name>Unknown island #</name>
+</text>
+
+<text>
+	<id>658</id>
+	<name>Are you ready to use the elevator?
+You won't be able to come back</name>
+</text>
+
+<text>
+	<id>659</id>
+	<name>This door needs a keycard</name>
+</text>
+
+<text>
+	<id>660</id>
+	<name>I need a plant</name>
+</text>
+
+<text>
+	<id>661</id>
+	<name>Keyboard (WASD)</name>
+</text>
+
+<text>
+	<id>662</id>
+	<name>Thanks!</name>
+</text>
+
+<text>
+	<id>663</id>
+	<name>Craft makeshift suppressor</name>
+</text>
+
+<text>
+	<id>664</id>
+	<name>Combine</name>
+</text>
+
+<text>
+	<id>665</id>
+	<name>Build bed</name>
+</text>
+
+<text>
+	<id>666</id>
+	<name>Bob "Black Bandit Squad"
+Unlock requirement: unlock every character
+</name>
+</text>
+
+<text>
+	<id>667</id>
+	<name>Bob "Black Bandit Squad"
+Starting gear: gorka helmet, cloak, cargo pants, bulletproof vest, AKM, 7.62x39 ammo x50, rifle sling
+Unlocked perks: Sharpshooter (level 2), Scout (level 2)
+Black bandit faction: karma -100, teammates start in the same outfit, black bandits won't attack you
+</name>
+</text>
+
+<text>
+	<id>668</id>
+	<name>•Includes every Legendary difficulty setting
+•Every character starts with default gear
+•All positive changes forced off
+•All negative changes forced on
+•Expansion features disabled
+</name>
+</text>
+
+
+
+
+<text>
+	<id>700</id>
+	<name>Heat +3
+Movement speed +10%</name>
+</text>
+
+<text>
+	<id>701</id>
+	<name>Ignores the penalty for looting corpses
+Heat +1
+Melee block chance +5%</name>
+</text>
+
+<text>
+	<id>702</id>
+	<name>An airtight Level A protective suit
+	
+While condition is at least 50%: protects against rain, radiation and chemical contact
+Can be sealed to block contaminated air for 2 minutes</name>
+</text>
+
+<text>
+	<id>703</id>
+	<name>A Level C protective suit with only basic protection
+	
+While condition is at least 50%: protects against rain and chemical contact
+</name>
+</text>
+
+<text>
+	<id>704</id>
+	<name>Drum holding 20 rounds of 12 cal
+
+Fits: Saiga-12K
+</name>
+</text>
+
+<text>
+	<id>705</id>
+	<name>Changes the color of tops, pants, backpacks and vehicles
+</name>
+</text>
+
+<text>
+	<id>706</id>
+	<name>Heat +1
+Needs a battery to work
+</name>
+</text>
+
+<text>
+	<id>707</id>
+	<name>Heat +1
+Needs a battery to work
+</name>
+</text>
+
+<text>
+	<id>708</id>
+	<name>Blood +50
+Effect: ignore radiation for a while
+Duration: 120 s
+</name>
+</text>
+
+<text>
+	<id>709</id>
+	<name>Lets the dog out or calls it back in
+The dog can carry the first item it touches for you
+</name>
+</text>
+
+<text>
+	<id>710</id>
+	<name>Blood +10
+Effect: headshot chance, block chance and movement speed each +20%
+Duration: 120 s
+Max stack: 3
+</name>
+</text>
+
+<text>
+	<id>711</id>
+	<name>A military-grade protective suit; a ghillie suit, Kevlar vest or M heavy armor can be worn over it
+
+While condition is at least 50%: protects against rain, radiation and chemical contact
+Can be sealed to block contaminated air for 2 minutes</name>
+</text>
+
+<text>
+	<id>712</id>
+	<name>Reveals the map of the next island you travel to</name>
+</text>
+
+<text>
+	<id>713</id>
+	<name>A Level B protective suit that protects against radiation
+	
+While condition is at least 50%: protects against rain, radiation and chemical contact</name>
+</text>
+
+<text>
+	<id>714</id>
+	<name>Can craft: bed (needs woodpiles)</name>
+</text>
+
+<text>
+	<id>715</id>
+	<name>Twin drum holding 95 rounds of 5.45x39
+
+Fits: AK-74, AKs-74u
+</name>
+</text>
+
+<text>
+	<id>716</id>
+	<name>Lets your dog attack</name>
+</text>
+
+<text>
+	<id>717</id>
+	<name>Lets your dog automatically pick up items like the one it carries
+Auto-picked items can't be taken to the next island</name>
+</text>
+
+<text>
+	<id>718</id>
+	<name>Food +10
+Water +10
+Max stack: 3
+
+Can craft: Fried Eggs (needs campfire + frying pan), Shakshuka (needs tomato + campfire + frying pan)
+</name>
+</text>
+
+<text>
+	<id>719</id>
+	<name>Food +25
+Water +10
+50% chance to get sick after eating
+
+Can be cooked over a fire
+
+Can craft: Pepper Steak (needs bell pepper + campfire + frying pan)
+</name>
+</text>
+
+<text>
+	<id>720</id>
+	<name>Food +35
+Water +10
+Blood +20
+</name>
+</text>
+
+<text>
+	<id>721</id>
+	<name>Spread -1
+Headshot chance +5%
+
+Fits: FNX, Glock, Desert Eagle, Remington
+</name>
+</text>
+
+<text>
+	<id>722</id>
+	<name>Gives some suppression
+
+Fits: FNX, Colt 1911, Glock, Desert Eagle
+MAC-10, Mini-UZI, MP5K, UMP-45
+Bizon, Vector
+</name>
+</text>
+
+<text>
+	<id>723</id>
+	<name>Mounted on a pistol, it lights a small area at night
+
+Fits: FNX, Colt 1911, Glock
+</name>
+</text>
+
+<text>
+	<id>724</id>
+	<name>Food +20
+Water +5
+Blood +5
+Health +5
+Blood regeneration doubled for 10 s
+</name>
+</text>
+
+<text>
+	<id>725</id>
+	<name>Food +60
+Water +15
+Blood +30
+Health +30
+Blood regeneration doubled for 60 s
+</name>
+</text>
+
+<text>
+	<id>726</id>
+	<name>Food +35
+Water +20
+Blood +10
+Health +10
+Blood regeneration doubled for 30 s
+</name>
+</text>
+
+<text>
+	<id>727</id>
+	<name>A searchlight that gives light; it needs a generator to work
+</name>
+</text>
+
+<text>
+	<id>728</id>
+	<name>Food +5
+Health -10
+Max stack: 10
+
+Restores condition on a fishing rod
+</name>
+</text>
+
+<text>
+	<id>729</id>
+	<name>Explodes after being thrown
+</name>
+</text>
+
+<text>
+	<id>730</id>
+	<name>A nimble pistol, popular with most people
+Damage: 21-35
+Spread: 6
+Aim speed: 4
+Recoil: 9
+Moving spread: 2
+Ammo: .45 ACP
+Mag size: 15
+</name>
+</text>
+
+<text>
+	<id>731</id>
+	<name>A pistol the US military often used in battle
+Damage: 18-30
+Spread: 6
+Aim speed: 4
+Recoil: 10
+Moving spread: 2
+Ammo: .45 ACP
+Mag size: 7
+</name>
+</text>
+
+<text>
+	<id>732</id>
+	<name>One of the most powerful pistols in the world
+Damage: 34-56
+Spread: 6
+Aim speed: 2
+Recoil: 15
+Moving spread: 3
+Ammo: .357
+Mag size: 6
+</name>
+</text>
+
+<text>
+	<id>733</id>
+	<name>A pistol for navy divers fighting underwater
+Built-in suppressor
+Damage: 11-19
+Spread: 4
+Aim speed: 4
+Recoil: 9
+Moving spread: 3
+Ammo: 22 LR
+Mag size: 10
+</name>
+</text>
+
+<text>
+	<id>734</id>
+	<name>A pistol made in Austria
+Damage: 15-25
+Spread: 5
+Aim speed: 4
+Recoil: 10
+Moving spread: 2
+Ammo: 9mm
+Mag size: 18
+</name>
+</text>
+
+<text>
+	<id>735</id>
+	<name>A sawed-off IZh-43 shotgun
+Damage: 22-188
+Spread: 13
+Aim speed: 3
+Recoil: 20
+Moving spread: 2
+Ammo: 12 cal
+Mag size: 2
+</name>
+</text>
+
+<text>
+	<id>736</id>
+	<name>A sawed-off Mosin Nagant rifle
+Damage: 79-131
+Spread: 12
+Aim speed: 3
+Recoil: 25
+Moving spread: 1
+Ammo: 7.62x54
+Mag size: 5
+</name>
+</text>
+
+<text>
+	<id>737</id>
+	<name>A carefully engraved Colt pistol
+Damage: 18-30
+Spread: 5
+Aim speed: 4
+Recoil: 10
+Moving spread: 2
+Ammo: .45 ACP
+Mag size: 12
+</name>
+</text>
+
+<text>
+	<id>738</id>
+	<name>A sawed-off Rossi M92 lever-action rifle
+Damage: 34-56
+Spread: 11
+Aim speed: 3
+Recoil: 17
+Moving spread: 2
+Ammo: .357
+Mag size: 7
+</name>
+</text>
+
+<text>
+	<id>739</id>
+	<name>Small and light, a favourite of Soviet officers
+Damage: 18-30
+Spread: 8
+Aim speed: 4
+Recoil: 10
+Moving spread: 2
+Ammo: 9x18
+Mag size: 8
+</name>
+</text>
+
+<text>
+	<id>740</id>
+	<name>A Soviet military assassination weapon - someone might be aiming at your head right now
+Built-in suppressor
+Damage: 18-30
+Spread: 9
+Aim speed: 4
+Recoil: 8
+Moving spread: 2
+Ammo: 9x18
+Mag size: 8
+</name>
+</text>
+
+<text>
+	<id>741</id>
+	<name>A gun collector's favourite
+Damage: 30-50
+Spread: 6
+Aim speed: 3
+Recoil: 13
+Moving spread: 2
+Ammo: .357
+Mag size: 9
+</name>
+</text>
+
+<text>
+	<id>742</id>
+	<name>It may look outdated, but it still works
+Damage: 45-540
+Spread: 8
+Aim speed: 3
+Recoil: 6
+Moving spread: 2
+Ammo: 40mm grenades
+Mag size: 1
+</name>
+</text>
+
+<text>
+	<id>743</id>
+	<name>A sawed-off Blaze double rifle
+Damage: 71-119
+Spread: 12
+Aim speed: 3
+Recoil: 10
+Moving spread: 2
+Ammo: .308
+Mag size: 2
+</name>
+</text>
+
+<text>
+	<id>744</id>
+	<name>Holds only one round, but its built-in scope makes it extremely accurate
+Built-in scope: headshot chance +25%, range +50%
+Damage: 79-131
+Spread: 1
+Aim speed: 2
+Recoil: 25
+Moving spread: 2
+Ammo: .308
+Mag size: 1
+</name>
+</text>
+
+<text>
+	<id>745</id>
+	<name>One of the world's famous guns, made in the USA
+Damage: 15-25
+Spread: 10
+Aim speed: 3
+Recoil: 2
+Moving spread: 0
+Fire rate: 650 rounds/min
+Ammo: 9mm
+Mag size: 30
+</name>
+</text>
+
+<text>
+	<id>746</id>
+	<name>A light submachine gun made in Israel
+Damage: 18-30
+Spread: 10
+Aim speed: 3
+Recoil: 2
+Moving spread: 0
+Fire rate: 600 rounds/min
+Ammo: .45 ACP
+Mag size: 22
+</name>
+</text>
+
+<text>
+	<id>747</id>
+	<name>An extremely powerful explosive; once placed and timed, it keeps attracting the infected
+Explodes after a 15 s countdown
+</name>
+</text>
+
+<text>
+	<id>748</id>
+	<name>Cosmetic item
+A festive red hat
+
+*From the Christmas Content Pack*
+</name>
+</text>
+
+<text>
+	<id>749</id>
+	<name>A gift from winter
+	
+*From the Christmas Content Pack*
+</name>
+</text>
+
+<text>
+	<id>750</id>
+	<name>If you have the stomach and no moral limits, it can be eaten in an emergency
+	
+Food +15
+Water +10
+Health -10
+100% chance to get sick after eating
+</name>
+</text>
+
+<text>
+	<id>751</id>
+	<name>If you have the stomach and no moral limits, it can be eaten in an emergency
+
+Food +25
+Water +10
+Health -10
+50% chance to get sick after eating
+</name>
+</text>
+
+<text>
+	<id>752</id>
+	<name>Carry slots +2
+</name>
+</text>
+
+<text>
+	<id>753</id>
+	<name>Carry slots +1
+Tool slots +3
+Can hold knives, matches, lighters, flares and canteens
+</name>
+</text>
+
+<text>
+	<id>754</id>
+	<name>Carry slots +1
+Medical slots +3
+Can hold any medical supplies and any medicine
+</name>
+</text>
+
+<text>
+	<id>755</id>
+	<name>Stores or takes out a primary firearm
+</name>
+</text>
+
+<text>
+	<id>756</id>
+	<name>Worn on the waist, lets you carry one extra secondary firearm
+</name>
+</text>
+
+
+<text>
+	<id>757</id>
+	<name>Ignores the penalty for looting corpses
+Heat +2
+Melee crit chance +5%
+</name>
+</text>
+
+<text>
+	<id>758</id>
+	<name>Loads into: OSV-96
+Max stack: 30
+</name>
+</text>
+
+<text>
+	<id>759</id>
+	<name>Water +12
+Each use takes 25% of its capacity
+
+Filters lake water; charcoal tablets restore the filter afterwards
+Can be filled at a water pump
+Drop it on the ground in the rain to collect rainwater
+</name>
+</text>
+
+<text>
+	<id>760</id>
+	<name>Water +12
+Each use takes 25% of its capacity
+
+Filters lake water; charcoal tablets restore the filter afterwards
+Can be filled at a water pump
+Drop it on the ground in the rain to collect rainwater
+</name>
+</text>
+
+<text>
+	<id>761</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>762</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>763</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>764</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>765</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>766</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>767</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>768</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>769</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>770</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>771</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>772</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>773</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>774</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>775</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>776</id>
+	<name>Holds ammo up to 10x the stack limit
+</name>
+</text>
+
+<text>
+	<id>777</id>
+	<name>Food +10
+Water +20
+Max stack: 3
+</name>
+</text>
+
+<text>
+	<id>778</id>
+	<name>There's a live chicken in this sack
+A released chicken never despawns, and won't wander off near a feeding trough
+</name>
+</text>
+
+<text>
+	<id>779</id>
+	<name>There's a live pig in this sack
+A released pig never despawns, and won't wander off near a feeding trough
+</name>
+</text>
+
+<text>
+	<id>780</id>
+	<name>A piece of wolf meat that doesn't taste great, like most predator meat
+and since it has fed on the infected, it may poison you
+
+Food +20
+Water +10
+Health -10
+50% chance to get sick after eating
+50% chance to be poisoned after eating
+
+Can be cooked over a fire
+</name>
+</text>
+
+<text>
+	<id>781</id>
+	<name>A piece of wolf meat that doesn't taste great, like most predator meat
+and since it has fed on the infected, it may poison you
+
+Food +40
+Water +10
+Health -10
+50% chance to be poisoned after eating
+</name>
+</text>
+
+<text>
+	<id>782</id>
+	<name>A piece of bear meat that doesn't taste great, like most predator meat
+and since it has fed on the infected, it may poison you
+
+Food +30
+Water +10
+Health -10
+50% chance to get sick after eating
+50% chance to be poisoned after eating
+
+Can be cooked over a fire
+</name>
+</text>
+
+<text>
+	<id>783</id>
+	<name>A piece of bear meat that doesn't taste great, like most predator meat
+and since it has fed on the infected, it may poison you
+
+Food +60
+Water +10
+Health -10
+50% chance to be poisoned after eating
+</name>
+</text>
+
+<text>
+	<id>784</id>
+	<name>Can craft: bed (needs woodpiles)</name>
+</text>
+
+<text>
+	<id>785</id>
+	<name>Damage: 71-119/22-188
+Spread: 12     Aim speed: 3
+Recoil: 10     Moving spread: 2
+Ammo: .308/12 cal     Mag size: 2/1
+
+Damage: 38-63     Crit chance: 25%
+Block chance: 25%     Attack interval: 1.5s
+
+Can chop trees
+Can be put in a slot as an item</name>
+</text>
+
+<text>
+	<id>786</id>
+	<name>Cosmetic item
+A festive pumpkin head with a faint glow inside
+
+*From the Halloween Content Pack*</name>
+</text>
+
+<text>
+	<id>787</id>
+	<name>Cosmetic item
+"Burn it!"
+
+*From the Halloween Content Pack*</name>
+</text>
+
+<text>
+	<id>788</id>
+	<name>Can be put on a tent to make it more festive
+Needs a generator to work
+
+*From the Christmas Content Pack*</name>
+</text>
+
+<text>
+	<id>789</id>
+	<name>A compact submachine gun fed from a detachable magazine
+Damage: 18-30
+Spread: 10
+Aim speed: 3
+Recoil: 2
+Moving spread: 0
+Fire rate: 900 rounds/min
+Ammo: 9x18
+Mag size: 20
+
+Can be put in a slot as an item</name>
+</text>
+
+<text>
+	<id>790</id>
+	<name>Spread -3
+Headshot chance +25%
+Aim range +50%
+
+Fits: AK-74, AN-94, AKM, Groza
+SVD, VSS, OSV-96</name>
+</text>
+
+<text>
+	<id>791</id>
+	<name>Suppresses a firearm
+
+Fits: SVD, SV-98, PKM</name>
+</text>
+
+<text>
+	<id>792</id>
+	<name>Suppresses a firearm
+
+Fits: FN-FAL, M14</name>
+</text>
+
+<text>
+	<id>793</id>
+	<name>Ignores the penalty for looting corpses
+Heat +3</name>
+</text>
+
+<text>
+	<id>794</id>
+	<name>Ignores the penalty for looting corpses
+Heat +2
+Melee crit chance +5%
+Melee block chance +5%</name>
+</text>
+
+<text>
+	<id>795</id>
+	<name>Heat +2
+Movement speed +15%</name>
+</text>
+
+<text>
+	<id>796</id>
+	<name>Ignores swamp slowdown
+Heat +2
+Movement speed +5%</name>
+</text>
+
+<text>
+	<id>797</id>
+	<name>Food +15
+Water +20
+</name>
+</text>
+
+<text>
+	<id>798</id>
+	<name>Food +25
+Water +10
+</name>
+</text>
+
+<text>
+	<id>799</id>
+	<name>Food +0 to 40
+Water +0 to 20
+Health -0 to 20
+</name>
+</text>
+
+<text>
+	<id>800</id>
+	<name>Food +15
+Water +10
+</name>
+</text>
+
+<text>
+	<id>801</id>
+	<name>Damage: 30-50
+Crit chance: 25%
+Block chance: 10%
+Attack interval: 0.8s
+
+Can be skinned
+
+Gives a firearm melee attacks and melee blocking
+Fits: AKs-74u, AN-94, AK-74, AKM
+</name>
+</text>
+
+<text>
+	<id>802</id>
+	<name>Damage: 30-50
+Crit chance: 25%
+Block chance: 10%
+Attack interval: 0.8s
+
+Can be skinned
+
+Gives a firearm melee attacks and melee blocking
+Fits: M4, M16A2, L85, AUG, M249
+</name>
+</text>
+
+
+<text>
+	<id>803</id>
+	<name>A mysterious key; it may open a door in some dangerous area
+
+This is a story item and won't respawn</name>
+</text>
+
+<text>
+	<id>804</id>
+	<name>An access card from the heavy radiation zone; opens the special gate of island C's bunker
+
+This is a story item and won't respawn</name>
+</text>
+
+
+<text>
+	<id>64</id>
+	<name>AK Grip🔄Rail Grip  5.45 Suppressor🔄5.56 Suppressor
+GP-25 Grenade Launcher🔄M203 Grenade Launcher
+40mm Grenade🔄VOG Grenade
+Magpull🔄Bandolier  ACOG scope🔄PSO-1 scope
+Cleaning kit🔄Blowtorch  Pipsi🔄Nota-Cola
+1PN51 Scope🔄PVS-4 Scope
+C-MAG Drum (5.45)🔄C-MAG Drum (5.56)
+7.62x39 Drum🔄12 Cal Drum
+</name>
+</text>
+
+<text>
+	<id>65</id>
+	<name>Carry slots +6
+This feature keeps the items stored inside for your next game
+</name>
+</text>
+
+<text>
+	<id>66</id>
+	<name>When deploying, tapping X to cancel no longer gives the item back - it is stored inside instead
+</name>
+</text>
+
+<text>
+	<id>67</id>
+	<name>The random supply list refreshes daily at 0:00
+</name>
+</text>
+
+</list>

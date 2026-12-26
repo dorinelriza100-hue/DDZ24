@@ -1,0 +1,4943 @@
+<?xml version="1.0" ?>
+
+<list>
+<!-- Inventory items-->
+<text>
+	<id>0</id>
+	<name>
+</name>
+</text>
+
+<text>
+	<id>1</id>
+	<name>Jídlo +30
+Voda +5
+</name>
+</text>
+
+<text>
+	<id>2</id>
+	<name>Jídlo +20
+</name>
+</text>
+
+<text>
+	<id>3</id>
+	<name>Jídlo +35
+</name>
+</text>
+
+<text>
+	<id>4</id>
+	<name>Jídlo +65
+</name>
+</text>
+
+<text>
+	<id>5</id>
+	<name>Jídlo +15
+Voda +5
+Max. ve stohu: 3
+
+Lze zasadit
+
+Lze uvařit: šakšuka (potřeba vejce + táborák + pánev)
+</name>
+</text>
+
+<text>
+	<id>6</id>
+	<name>Jídlo +15
+Voda +5
+Max. ve stohu: 3
+</name>
+</text>
+
+<text>
+	<id>7</id>
+	<name>Jídlo +15
+Voda +5
+Max. ve stohu: 3
+</name>
+</text>
+
+<text>
+	<id>8</id>
+	<name>Voda +30
+</name>
+</text>
+
+<text>
+	<id>9</id>
+	<name>Voda +30
+</name>
+</text>
+
+<text>
+	<id>10</id>
+	<name>Voda +50
+</name>
+</text>
+
+<text>
+	<id>11</id>
+	<name>Pro: M4, M16A2, L85, AUG
+FAMAS, Mini-14, M249
+Max. ve stohu: 50
+</name>
+</text>
+
+<text>
+	<id>12</id>
+	<name>Pro: FNX, Colt 1911, UMP-45
+Vector, Mini-UZI
+Max. ve stohu: 60
+</name>
+</text>
+
+<text>
+	<id>13</id>
+	<name>Pro: Mosin Nagant, upilovaný Mosin
+SVD, SV-98, PKM
+Max. ve stohu: 40
+</name>
+</text>
+
+<text>
+	<id>14</id>
+	<name>Pro: SKS, AKM, RPK
+Max. ve stohu: 50
+</name>
+</text>
+
+<text>
+	<id>15</id>
+	<name>Pro: AKs-74u, AK-74, AN-94
+Max. ve stohu: 50
+</name>
+</text>
+
+<text>
+	<id>16</id>
+	<name>Pro: Magnum, Desert Eagle
+upilovaný Rossi M92, Rossi M92
+Max. ve stohu: 50
+</name>
+</text>
+
+<text>
+	<id>17</id>
+	<name>Pro: IZh-43, upilovaná IZh-43
+Remington, Saiga-12K
+Max. ve stohu: 30
+</name>
+</text>
+
+<text>
+	<id>18</id>
+	<name>Zastavuje krvácení
+Doba použití: 2 s
+Max. ve stohu: 3
+</name>
+</text>
+
+<text>
+	<id>19</id>
+	<name>Krev +50
+Zdraví +50
+Doba použití: 6 s
+</name>
+</text>
+
+<text>
+	<id>20</id>
+	<name>Svítí a přitahuje okolní nakažené
+Doba svícení: 90 s
+
+Lze vyrobit: Molotovův koktejl (potřeba whisky)
+</name>
+</text>
+
+<text>
+	<id>21</id>
+	<name>Po hodu vybuchne
+</name>
+</text>
+
+<text>
+	<id>22</id>
+	<name>Pro předměty, které potřebují energii
+</name>
+</text>
+
+<text>
+	<id>23</id>
+	<name>Po postavení ho lze třikrát zapálit zápalkami, pokaždé na 3 minut
+</name>
+</text>
+
+<text>
+	<id>24</id>
+	<name>Zapálí soupravu na táborák nebo cigaretu
+</name>
+</text>
+
+<text>
+	<id>25</id>
+	<name>Pamatuj: alkohol škodí zdraví, pij s mírou
+
+Voda +20
+Teplota +40
+
+Lze vyrobit: Molotovův koktejl (potřeba světlice)
+</name>
+</text>
+
+<text>
+	<id>26</id>
+	<name>Zastavuje krvácení
+Doba použití: 5 s
+Max. ve stohu: 3
+
+Lze vyrobit: souprava na táborák (potřeba dříví), pochodeň (potřeba klacky)
+</name>
+</text>
+
+<text>
+	<id>27</id>
+	<name>Jídlo +15
+Voda +15
+Max. ve stohu: 5
+</name>
+</text>
+
+<text>
+	<id>28</id>
+	<name>Krev +25
+Zdraví +25
+Doba použití: 6 s
+</name>
+</text>
+
+<text>
+	<id>29</id>
+	<name>Zdraví +10
+Účinek: obnova krve zdvojnásobena
+Trvání: 60 s
+Max. ve stohu: 3
+</name>
+</text>
+
+<text>
+	<id>30</id>
+	<name>Voda +30
+</name>
+</text>
+
+<text>
+	<id>31</id>
+	<name>Jídlo +20
+Voda +20
+
+Lze zasadit
+</name>
+</text>
+
+<text>
+	<id>32</id>
+	<name>Jídlo +20
+Voda +5
+Max. ve stohu: 3
+
+Lze zasadit
+
+Lze uvařit: maso s paprikou (potřeba syrový steak/syrový králík/syrové kuře + táborák + pánev)
+</name>
+</text>
+
+<text>
+	<id>33</id>
+	<name>Jídlo +15
+Voda +15
+Max. ve stohu: 3
+</name>
+</text>
+
+<text>
+	<id>34</id>
+	<name>Teplota +25
+</name>
+</text>
+
+<text>
+	<id>35</id>
+	<name>Opraví 50% stavu oblečení a některým pokrývkám hlavy
+</name>
+</text>
+
+<text>
+	<id>36</id>
+	<name>Obnoví 25% stavu střelné zbraně
+</name>
+</text>
+
+<text>
+	<id>37</id>
+	<name>Lze vyrobit: rybářský prut (potřeba lano), luk (potřeba lano)
+</name>
+</text>
+
+<text>
+	<id>38</id>
+	<name>Max. ve stohu: 5
+	
+Lze vyrobit: souprava na táborák (potřeba dříví), podomácku vyrobené šípy (potřeba nůž)
+improvizovaný batoh (potřeba improvizovaná taška), dřevěná barikáda (potřeba dříví)
+pochodeň (potřeba hadry)
+</name>
+</text>
+
+<text>
+	<id>39</id>
+	<name>Opraví 15% stavu oblečení
+	
+Lze vyrobit: improvizovaný tlumič (potřeba láhev s vodou)
+</name>
+</text>
+
+<text>
+	<id>40</id>
+	<name>Do pytle můžeš chytit slepici nebo prase a odnést je
+	
+Lze vyrobit: improvizovaná taška (potřeba lano), plachta (potřeba pytle)
+</name>
+</text>
+
+<text>
+	<id>41</id>
+	<name>Nosí se u pasu a umožní nést jednu zbraň na blízko navíc
+	
+Lze vyrobit: improvizovaná taška (potřeba pytel), luk (potřeba jasanová hůl)
+rybářský prut (potřeba jasanová hůl)
+</name>
+</text>
+
+<text>
+	<id>42</id>
+	<name>Poškození: 15-25
+Šance na kritický zásah: 15%
+Šance na blok: 5%
+Interval útoku: 0.8 s
+
+Lze stáhnout z kůže
+</name>
+</text>
+
+<text>
+	<id>43</id>
+	<name>Poškození: 16-26
+Šance na kritický zásah: 20%
+Šance na blok: 5%
+Interval útoku: 0.8 s
+
+Lze stáhnout z kůže
+</name>
+</text>
+
+<text>
+	<id>44</id>
+	<name>Poškození: 14-24
+Šance na kritický zásah: 10%
+Šance na blok: 5%
+Interval útoku: 0.8 s
+
+Lze stáhnout z kůže
+</name>
+</text>
+
+<text>
+	<id>45</id>
+	<name>Zdraví -10
+Účinek: na chvíli rychlá obnova krve, rychlost pohybu +20%
+Trvání: 20 s (na konci krev klesne na 10)
+Max. ve stohu: 3
+</name>
+</text>
+
+<text>
+	<id>46</id>
+	<name>Zdraví +10
+Účinek: vyléčí nemoc i otravu a na chvíli před nimi chrání
+Trvání: 60 s
+Max. ve stohu: 3
+</name>
+</text>
+
+<text>
+	<id>47</id>
+	<name>Lze použít 5krát
+Lze zasadit
+</name>
+</text>
+
+<text>
+	<id>48</id>
+	<name>Lze použít 5krát
+Lze zasadit
+</name>
+</text>
+
+<text>
+	<id>49</id>
+	<name>ZK +50
+
+Lze vyrobit: souprava na táborák (potřeba dříví)
+</name>
+</text>
+
+<text>
+	<id>50</id>
+	<name>Lze vyrobit: souprava na táborák (potřeba klacky ×3/hadry ×3/noviny), dřevěná barikáda (potřeba klacky ×5)
+skrýš (potřeba plachta), plot z plechu (potřeba plech), postel (potřeba jelení/medvědí kůže)
+krmítko (potřeba pilka na kov)
+</name>
+</text>
+
+<text>
+	<id>51</id>
+	<name>75% šance, že se po použití rozbije
+Nabíjí se do: luk, kuše
+Poškození: 37-63
+Max. ve stohu: 10
+</name>
+</text>
+
+<text>
+	<id>52</id>
+	<name>Nikdy se nerozbije
+Nabíjí se do: luk, kuše
+Poškození: 56-94
+Max. ve stohu: 10
+</name>
+</text>
+
+<text>
+	<id>53</id>
+	<name>Tankuje vozidla, motorové pily a generátory
+</name>
+</text>
+
+<text>
+	<id>54</id>
+	<name>Voda +12
+Každé použití spotřebuje 25% obsahu
+
+Lze naplnit u pumpy
+Za deště ji polož na zem a nasbírá dešťovou vodu
+
+Lze vyrobit: improvizovaný tlumič (potřeba lepicí páska)
+</name>
+</text>
+
+<text>
+	<id>55</id>
+	<name>Voda +25
+Každé použití spotřebuje 25% obsahu
+
+Lze naplnit u pumpy
+</name>
+</text>
+
+<text>
+	<id>56</id>
+	<name>Vybuchne, když ji spustí kdokoli kromě tebe a parťáků
+</name>
+</text>
+
+<text>
+	<id>57</id>
+	<name>Způsobí 200 poškození, když ji spustí kdokoli kromě tebe a parťáků
+
+Opakovaně použitelné
+</name>
+</text>
+
+<text>
+	<id>58</id>
+	<name>Pro: Sporter 22, MK II
+Max. ve stohu: 80
+</name>
+</text>
+
+<text>
+	<id>59</id>
+	<name>Opraví vozidlu 25% odolnosti
+</name>
+</text>
+
+<text>
+	<id>60</id>
+	<name>Jídlo +25
+Voda +10
+50% šance onemocnět po snědení
+
+Lze upéct na ohni
+
+Lze uvařit: maso s paprikou (potřeba paprika + táborák + pánev)
+</name>
+</text>
+
+<text>
+	<id>61</id>
+	<name>Jídlo +50
+Voda +10
+Krev +15
+</name>
+</text>
+
+<text>
+	<id>62</id>
+	<name>Voda +100
+ZK +200
+Obnova krve zdvojnásobena na 60 s
+</name>
+</text>
+
+<text>
+	<id>63</id>
+	<name>Voda +20
+Rychlost pohybu +15% na 20 s
+</name>
+</text>
+
+<text>
+	<id>68</id>
+	<name>Lze použít 5krát
+Lze zasadit
+</name>
+</text>
+
+<text>
+	<id>69</id>
+	<name>Pro: Glock, MP5, MAC-10
+Max. ve stohu: 60
+</name>
+</text>
+
+<text>
+	<id>70</id>
+	<name>Po umístění lehce zraní přibližující se tvory a na 2 s je zpomalí
+
+Lze vyrobit: pálka s ostnatým drátem (potřeba baseballová pálka)
+</name>
+</text>
+
+<text>
+	<id>71</id>
+	<name>Jídlo +25
+Voda +10
+50% šance onemocnět po snědení
+
+Lze upéct na ohni
+
+Lze uvařit: maso s paprikou (potřeba paprika + táborák + pánev)
+</name>
+</text>
+
+<text>
+	<id>72</id>
+	<name>Jídlo +35
+Voda +10
+Krev +30
+</name>
+</text>
+
+<text>
+	<id>73</id>
+	<name>Jídlo +10
+Voda +10
+Rychlejší obnova krve na 30 s
+Max. ve stohu: 5
+</name>
+</text>
+
+<text>
+	<id>74</id>
+	<name>Jídlo +10
+Voda +20
+Max. ve stohu: 5
+</name>
+</text>
+
+<text>
+	<id>75</id>
+	<name>Odhalí vojenské vraky v okolí
+Každé použití spotřebuje 10% náboje
+</name>
+</text>
+
+<text>
+	<id>76</id>
+	<name>Rozptyl -1
+Šance na zásah do hlavy +5%
+
+Pasuje na: MP5, UMP-45, Vector, AKs-74u
+AK-74, AN-94, AKM, M4, M16A2, L85
+FN-FAL, RPK, Saiga-12K, Bizon, Groza
+VSS, SV-98, Mini-14, AS-VAL, M249, kuše
+M14
+</name>
+</text>
+
+<text>
+	<id>77</id>
+	<name>Rozptyl -2
+Šance na zásah do hlavy +15%
+Dosah míření +20%
+
+Pasuje na: SKS, Mosin Nagant, M70, Blaze
+</name>
+</text>
+
+<text>
+	<id>78</id>
+	<name>Rozptyl -2
+Šance na zásah do hlavy +15%
+Dosah míření +20%
+
+Pasuje na: AKs-74u, AK-74, AN-94, AKM
+RPK, Bizon, Groza, SVD, VSS, Saiga-12K
+OSV-96, PKM
+</name>
+</text>
+
+<text>
+	<id>79</id>
+	<name>Rozptyl -2
+Šance na zásah do hlavy +15%
+Dosah míření +20%
+
+Pasuje na: MP5, UMP-45, Vector, M4
+M16A2, L85, FN-FAL, SV-98, Mini-14
+AS-VAL, M249, M14, kuše
+</name>
+</text>
+
+<text>
+	<id>80</id>
+	<name>Ztlumí střelnou zbraň
+
+Pasuje na: AKs-74u, AN-94, AK-74
+</name>
+</text>
+
+<text>
+	<id>81</id>
+	<name>Ztlumí střelnou zbraň
+		
+Pasuje na: M4, M16A2, L85, AUG, M249
+</name>
+</text>
+
+<text>
+	<id>82</id>
+	<name>Může upilovat hlaveň některých střelných zbraní
+	
+Lze vyrobit: podomácku vyrobený granát VOG-25 (potřeba granát VOG-25)
+krmítko (potřeba dříví)
+</name>
+</text>
+
+<text>
+	<id>83</id>
+	<name>Rychlost přebíjení +30%
+
+Pasuje na: IZh-43, Remington, SKS, Mosin Nagant
+Rossi M92, M70, Blaze
+</name>
+</text>
+
+<text>
+	<id>85</id>
+	<name>Jídlo +40
+Voda +40
+Každé použití spotřebuje 50% obsahu
+</name>
+</text>
+
+<text>
+	<id>86</id>
+	<name>Lze použít k rybaření
+Každé použití stojí 10% stavu
+</name>
+</text>
+
+<text>
+	<id>87</id>
+	<name>Lze použít k rybaření
+Každé použití stojí 25% stavu
+</name>
+</text>
+
+<text>
+	<id>88</id>
+	<name>Předměty ztracené přeživšími
+Můžeš je vrátit nebo si je nechat
+</name>
+</text>
+
+<text>
+	<id>89</id>
+	<name>Rychlost přebíjení +30%
+
+Pasuje na: AKs-74u, AK-74, AN-94, AKM
+M4, M16A2, L85, FN-FAL, AUG, RPK
+Saiga-12K, Groza, VSS, FAMAS, Mini-14
+</name>
+</text>
+
+<text>
+	<id>90</id>
+	<name>Rozptyl broků -8
+
+Pasuje na: IZh-43, Remington, Saiga-12K
+</name>
+</text>
+
+<text>
+	<id>91</id>
+	<name>Jídlo +10
+Voda +10
+50% šance onemocnět, když to sníš
+
+Lze upéct na ohni
+</name>
+</text>
+
+<text>
+	<id>92</id>
+	<name>Jídlo +35
+Voda +15
+50% šance onemocnět, když to sníš
+
+Lze upéct na ohni
+</name>
+</text>
+
+<text>
+	<id>93</id>
+	<name>Jídlo +10
+Voda +10
+50% šance onemocnět, když to sníš
+
+Lze upéct na ohni
+</name>
+</text>
+
+<text>
+	<id>94</id>
+	<name>Jídlo +35
+Voda +15
+50% šance onemocnět, když to sníš
+
+Lze upéct na ohni
+</name>
+</text>
+
+<text>
+	<id>95</id>
+	<name>Jídlo +25
+Voda +10
+Krev +10
+</name>
+</text>
+
+<text>
+	<id>96</id>
+	<name>Jídlo +50
+Voda +10
+Krev +10
+</name>
+</text>
+
+<text>
+	<id>97</id>
+	<name>Před tebou je těžká cesta
+</name>
+</text>
+
+<text>
+	<id>98</id>
+	<name>Rozptyl -3
+Šance na zásah do hlavy +25%
+Dosah míření +50%
+
+Pasuje na: M4, M16A2, L85, FN-FAL, SV-98
+Mini-14, AS-VAL, M14, kuše
+</name>
+</text>
+
+<text>
+	<id>99</id>
+	<name>Když ji spustí kdokoli kromě tebe a parťáků, vybuchne v nastaveném směru
+</name>
+</text>
+
+<text>
+	<id>100</id>
+	<name>Pro: PM, PB, Bizon
+Max. ve stohu: 60
+</name>
+</text>
+
+<text>
+	<id>101</id>
+	<name>Pro: VSS, Groza, AS-VAL
+Max. ve stohu: 50
+</name>
+</text>
+
+<text>
+	<id>102</id>
+	<name>Po hodu dál hoří a zraňuje tvory
+</name>
+</text>
+
+<text>
+	<id>103</id>
+	<name>Vystřelí světlici do nebe; za 20 s dopadne shoz zásob
+</name>
+</text>
+
+<text>
+	<id>104</id>
+	<name>Zásobuje kulomet na vozidle
+</name>
+</text>
+
+<text>
+	<id>105</id>
+	<name>Vystřeluje se z granátometu M203 a vybuchne s obrovským poškozením
+Max. ve stohu: 10
+</name>
+</text>
+
+<text>
+	<id>106</id>
+	<name>Vystřeluje se z granátometu GP-25 a vybuchne s obrovským poškozením
+Max. ve stohu: 10
+
+Lze vyrobit: podomácku vyrobený granát VOG-25 (potřeba pilka na kov)
+</name>
+</text>
+
+<text>
+	<id>107</id>
+	<name>Granátomet pro zbraně NATO
+Nabíjí a vystřeluje puškové granáty 40 mm
+
+Pasuje na: M4, M16A2, L85, FN-FAL, FAMAS
+</name>
+</text>
+
+<text>
+	<id>108</id>
+	<name>Granátomet pro zbraně Varšavské smlouvy
+Nabíjí a vystřeluje tříštivé granáty VOG-25
+
+Pasuje na: AK-74, AKM, AN-94
+</name>
+</text>
+
+<text>
+	<id>109</id>
+	<name>Lze použít, když je krev nad 50%
+Odebere tvou krev do vaku na krev
+</name>
+</text>
+
+<text>
+	<id>110</id>
+	<name>K broušení zbraní
+Obnoví 25% stavu některým zbraním na blízko
+</name>
+</text>
+
+<text>
+	<id>111</id>
+	<name>Univerzální přední rukojeť pro zbraně řady AK
+Zpětný ráz při střelbě -30%
+
+Pasuje na: AK-74, AKM, RPK
+
+Lze vyrobit: laserová rukojeť AK (potřeba laserový zaměřovač)
+</name>
+</text>
+
+<text>
+	<id>112</id>
+	<name>Přední rukojeť pro zbraně s lištou Picatinny
+Zpětný ráz při střelbě -30%
+
+Pasuje na: UMP-45, M4, L85, Vector
+
+Lze vyrobit: laserová rukojeť na lištu (potřeba laserový zaměřovač)
+</name>
+</text>
+
+<text>
+	<id>113</id>
+	<name>Mapa s poznámkami, která ukazuje skrytá místa tohoto ostrova
+Jen pro aktuální ostrov
+</name>
+</text>
+
+<text>
+	<id>114</id>
+	<name>Jídlo +10
+Voda +10
+Krev +2
+Max. ve stohu: 5
+</name>
+</text>
+
+<text>
+	<id>115</id>
+	<name>
+</name>
+</text>
+
+<text>
+	<id>116</id>
+	<name>ZK +200
+</name>
+</text>
+
+<text>
+	<id>117</id>
+	<name>Lze vyrobit: skrýš (potřeba dříví)
+</name>
+</text>
+
+<text>
+	<id>118</id>
+	<name>Zastavuje krvácení
+Doba použití: 1 s
+Max. ve stohu: 5
+</name>
+</text>
+
+<text>
+	<id>119</id>
+	<name>Vytvoří na 15 s kouřovou clonu, která nepřátelům zakryje výhled
+</name>
+</text>
+
+<text>
+	<id>120</id>
+	<name>Kouření škodí zdraví
+	
+Teplota +5
+Karma +5 při darování přeživšímu
+Účinek: zpomalí hlad a žízeň
+Trvání: 30 s
+Max. ve stohu: 10
+</name>
+</text>
+
+<text>
+	<id>121</id>
+	<name>Pamatuj: alkohol škodí zdraví, pij s mírou
+	
+Voda +20
+Teplota +10
+</name>
+</text>
+
+<text>
+	<id>122</id>
+	<name>Opraví 25% stavu většině vybavení
+</name>
+</text>
+
+<text>
+	<id>123</id>
+	<name>Urychlí růst rostlin
+</name>
+</text>
+
+<text>
+	<id>124</id>
+	<name>Rychlost obnovy míření +30%
+
+Pasuje na: UMP-45, Vector, AKs-74u, AK-74
+AN-94, AKM, M4, L85, RPK, Mosin Nagant
+SKS, SVD, SV-98, VSS, M70, Saiga-12K
+Blaze, Mini-14, AS-VAL, M14
+
+Lze vyrobit: laserová rukojeť AK (potřeba rukojeť AK), laserová rukojeť na lištu (potřeba rukojeť na lištu)
+</name>
+</text>
+
+<text>
+	<id>125</id>
+	<name>Zapálí soupravu na táborák nebo cigaretu
+</name>
+</text>
+
+<text>
+	<id>126</id>
+	<name>Přístupová karta neznámého majitele; otevře zvláštní bránu bunkru
+Jen pro bunkr na aktuálním ostrově (kromě ostrova C)
+</name>
+</text>
+
+<text>
+	<id>127</id>
+	<name>Podomácku vyrobený tlumič, který trochu sníží hluk zbraně
+	
+Pasuje na: M4, M16A2, L85, AUG, FN-FAL
+AKs-74u, AN-94, AK-74, AKM, FAMAS
+Mini-14, M249
+</name>
+</text>
+
+<text>
+	<id>128</id>
+	<name>Standardní noční puškohled na lištu
+Rozptyl -2
+Šance na zásah do hlavy +12%
+Dosah míření +10%
+Viditelnost v noci +10%
+
+Pasuje na: MP5, UMP-45, Vector, M4
+M16A2, L85, FN-FAL, SV-98, Mini-14
+AS-VAL, M249, M14
+</name>
+</text>
+
+<text>
+	<id>129</id>
+	<name>Noční puškohled s bočním upevněním
+Rozptyl -2
+Šance na zásah do hlavy +12%
+Dosah míření +10%
+Viditelnost v noci +10%
+
+Pasuje na: AKs-74u, AK-74, AN-94, AKM
+RPK, Bizon, Groza, SVD, VSS, Saiga-12K
+OSV-96, PKM
+</name>
+</text>
+
+<text>
+	<id>130</id>
+	<name>Dvojitý buben na 100 nábojů 5.56x45
+
+Pasuje na: M4, M16A2, AUG
+</name>
+</text>
+
+<text>
+	<id>131</id>
+	<name>Buben na 75 nábojů 7.62x39
+
+Pasuje na: AKM, RPK
+</name>
+</text>
+
+<text>
+	<id>132</id>
+	<name>Prostřelí to vůbec kulka?
+Poškození: 25-41
+Šance na kritický zásah: 40%
+Šance na blok: 35%
+Interval útoku: 0.9 s
+
+Lze uvařit: smažená vejce (potřeba vejce + táborák), šakšuka (potřeba vejce + rajče + táborák)
+maso s paprikou (potřeba syrový steak/syrový králík/syrové kuře + paprika + táborák)
+</name>
+</text>
+
+<text>
+	<id>133</id>
+	<name>Filtruje zamořený vzduch a spotřebovává stav
+</name>
+</text>
+
+<text>
+	<id>134</id>
+	<name>Teplo +2
+</name>
+</text>
+
+<text>
+	<id>135</id>
+	<name>Teplo +1
+Filtruje zamořený vzduch a spotřebovává stav
+</name>
+</text>
+
+<text>
+	<id>136</id>
+	<name>Dokud to máš na sobě, zabíjení neutrálních přeživších nesnižuje karmu
+</name>
+</text>
+
+<text>
+	<id>137</id>
+	<name>Ignoruje postih za prohledávání mrtvol
+</name>
+</text>
+
+<text>
+	<id>138</id>
+	<name>Pro: M70, FN-FAL, Blaze
+upilovaný Blaze, Longhorn, M134
+Max. ve stohu: 40
+</name>
+</text>
+
+<text>
+	<id>139</id>
+	<name>Rychlost pohybu +5%
+</name>
+</text>
+
+<text>
+	<id>140</id>
+	<name>Teplo +1
+Rychlost pohybu +5%
+</name>
+</text>
+
+<text>
+	<id>141</id>
+	<name>Teplo +2
+Šance na blok zblízka +5%
+</name>
+</text>
+
+<text>
+	<id>142</id>
+	<name>Nosí se přes rameno a umožní nést jednu hlavní zbraň navíc
+</name>
+</text>
+
+<text>
+	<id>143</id>
+	<name>Obnoví 50% stavu plynové masky
+Max. ve stohu: 3
+</name>
+</text>
+
+<text>
+	<id>144</id>
+	<name>Opraví 25% stavu vozidlům nebo kovovému vybavení
+Zpevní vozidlo plechem; zpevněné vozidlo nedostává poškození ze srážek
+</name>
+</text>
+
+<text>
+	<id>145</id>
+	<name>Při stavu alespoň 50%: po chvíli bez pohybu tě skryje
+Když jsi skrytý, okolní cíle tě nevidí; pohyb nebo útok to zruší
+</name>
+</text>
+
+<text>
+	<id>146</id>
+	<name>Připevněná na zbraň nebo útočnou helmu v noci osvětlí malou oblast
+	
+Pasuje na: UMP-45, Vector, AKs-74u, AK-74
+AN-94, AKM, M4, L85, RPK, Mosin Nagant
+SKS, SVD, SV-98, VSS, M70, Saiga-12K
+Blaze, Mini-14, AS-VAL, M14
+</name>
+</text>
+
+<text>
+	<id>147</id>
+	<name>Univerzální přední rukojeť s bočním laserovým zaměřovačem pro zbraně řady AK
+Zpětný ráz při střelbě -30%
+Rychlost obnovy míření +30%
+
+Pasuje na: AK-74, AKM, RPK
+</name>
+</text>
+
+<text>
+	<id>148</id>
+	<name>Přední rukojeť s laserovým zaměřovačem pro zbraně s lištou Picatinny
+Zpětný ráz při střelbě -30%
+Rychlost obnovy míření +30%
+
+Pasuje na: UMP-45, Vector, M4, L85
+</name>
+</text>
+
+<!-- Pistols-->
+<!-- fnx -->
+<text>
+	<id>211</id>
+	<name>Obratná pistole, oblíbená u většiny lidí
+Poškození: 21-35
+Rozptyl: 6
+Rychlost míření: 4
+Zpětný ráz: 9
+Rozptyl za pohybu: 2
+Náboje: .45 ACP
+Kapacita zásobníku: 15
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- colt -->
+
+<text>
+	<id>212</id>
+	<name>Pistole, kterou armáda USA často používala v boji
+Poškození: 18-30
+Rozptyl: 6
+Rychlost míření: 4
+Zpětný ráz: 10
+Rozptyl za pohybu: 2
+Náboje: .45 ACP
+Kapacita zásobníku: 7
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- magnum -->
+
+<text>
+	<id>213</id>
+	<name>Jedna z nejsilnějších pistolí na světě
+Poškození: 34-56
+Rozptyl: 6
+Rychlost míření: 2
+Zpětný ráz: 15
+Rozptyl za pohybu: 3
+Náboje: .357
+Kapacita zásobníku: 6
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- glock -->
+
+<text>
+	<id>214</id>
+	<name>Pistole vyrobená v Rakousku
+Poškození: 15-25
+Rozptyl: 5
+Rychlost míření: 4
+Zpětný ráz: 10
+Rozptyl za pohybu: 2
+Náboje: 9 mm
+Kapacita zásobníku: 18
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- amphibia-->
+
+<text>
+	<id>215</id>
+	<name>Pistole pro bojové potápěče námořnictva
+Vestavěný tlumič
+Poškození: 11-19
+Rozptyl: 4
+Rychlost míření: 4
+Zpětný ráz: 9
+Rozptyl za pohybu: 3
+Náboje: 22 LR
+Kapacita zásobníku: 10
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- IZH S-->
+
+<text>
+	<id>216</id>
+	<name>Upilovaná verze brokovnice IZh-43
+Poškození: 22-188
+Rozptyl: 13
+Rychlost míření: 3
+Zpětný ráz: 20
+Rozptyl za pohybu: 2
+Náboje: ráže 12
+Kapacita zásobníku: 2
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- Mosin S-->
+
+<text>
+	<id>217</id>
+	<name>Upilovaná verze pušky Mosin Nagant
+Poškození: 79-131
+Rozptyl: 12
+Rychlost míření: 3
+Zpětný ráz: 25
+Rozptyl za pohybu: 1
+Náboje: 7.62x54
+Kapacita zásobníku: 5
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- Rare colt-->
+
+<text>
+	<id>218</id>
+	<name>Pečlivě rytá pistole Colt
+Poškození: 18-30
+Rozptyl: 5
+Rychlost míření: 4
+Zpětný ráz: 10
+Rozptyl za pohybu: 2
+Náboje: .45 ACP
+Kapacita zásobníku: 12
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- Mac-->
+
+<text>
+	<id>219</id>
+	<name>Jedna ze světově proslulých zbraní, vyrobená v USA
+Poškození: 15-25
+Rozptyl: 10
+Rychlost míření: 3
+Zpětný ráz: 2
+Rozptyl za pohybu: 0
+Kadence: 650 ran/min
+Náboje: 9 mm
+Kapacita zásobníku: 30
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- Rossi-->
+
+<text>
+	<id>220</id>
+	<name>Upilovaná verze pákové pušky Rossi M92
+Poškození: 34-56
+Rozptyl: 11
+Rychlost míření: 3
+Zpětný ráz: 17
+Rozptyl za pohybu: 2
+Náboje: .357
+Kapacita zásobníku: 7
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- PM-->
+
+<text>
+	<id>221</id>
+	<name>Malá a lehká, oblíbená u sovětských důstojníků
+Poškození: 18-30
+Rozptyl: 8
+Rychlost míření: 4
+Zpětný ráz: 10
+Rozptyl za pohybu: 2
+Náboje: 9x18
+Kapacita zásobníku: 8
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- PB-->
+
+<text>
+	<id>222</id>
+	<name>Sovětská atentátnická zbraň – možná ti právě teď někdo míří na hlavu
+Vestavěný tlumič
+Poškození: 18-30
+Rozptyl: 9
+Rychlost míření: 4
+Zpětný ráz: 8
+Rozptyl za pohybu: 2
+Náboje: 9x18
+Kapacita zásobníku: 8
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- Deagle-->
+
+<text>
+	<id>223</id>
+	<name>Oblíbenkyně sběratelů zbraní
+Poškození: 30-50
+Rozptyl: 6
+Rychlost míření: 3
+Zpětný ráz: 13
+Rozptyl za pohybu: 2
+Náboje: .357
+Kapacita zásobníku: 9
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- M79-->
+
+<text>
+	<id>224</id>
+	<name>Může vypadat zastarale, ale pořád funguje
+Poškození: 45-540
+Rozptyl: 8
+Rychlost míření: 3
+Zpětný ráz: 6
+Rozptyl za pohybu: 2
+Náboje: granáty 40 mm
+Kapacita zásobníku: 1
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- Blaze S-->
+
+<text>
+	<id>225</id>
+	<name>Upilovaná verze dvouhlavňové pušky Blaze
+Poškození: 71-119
+Rozptyl: 12
+Rychlost míření: 3
+Zpětný ráz: 10
+Rozptyl za pohybu: 2
+Náboje: .308
+Kapacita zásobníku: 2
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- Thompson-->
+
+<text>
+	<id>226</id>
+	<name>Pojme jen jeden náboj, ale vestavěný puškohled jí dává mimořádnou přesnost
+Vestavěný puškohled: šance na zásah do hlavy +25%, dostřel +50%
+Poškození: 79-131
+Rozptyl: 1
+Rychlost míření: 2
+Zpětný ráz: 25
+Rozptyl za pohybu: 2
+Náboje: .308
+Kapacita zásobníku: 1
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- uzi-->
+
+<text>
+	<id>227</id>
+	<name>Lehký samopal vyrobený v Izraeli
+Poškození: 18-30
+Rozptyl: 10
+Rychlost míření: 3
+Zpětný ráz: 2
+Rozptyl za pohybu: 0
+Kadence: 600 ran/min
+Náboje: .45 ACP
+Kapacita zásobníku: 22
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- 3g-->
+
+<text>
+	<id>228</id>
+	<name>Poškození: 71-119/22-188
+Rozptyl: 12     Rychlost míření: 3
+Zpětný ráz: 10     Rozptyl za pohybu: 2
+Náboje: .308/ráže 12     Zásobník: 2/1
+
+Poškození: 38-63     Šance na kritický zásah: 25%
+Šance na blok: 25%     Interval útoku: 1.5 s
+
+Může kácet stromy
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- cr61-->
+
+<text>
+	<id>229</id>
+	<name>Kompaktní samopal s výměnným zásobníkem
+Poškození: 18-30
+Rozptyl: 10
+Rychlost míření: 3
+Zpětný ráz: 2
+Rozptyl za pohybu: 0
+Kadence: 900 ran/min
+Náboje: 9x18
+Kapacita zásobníku: 20
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- Main Weapons-->
+
+<!-- null-->
+
+<!-- Mosin-->
+<text>
+	<id>232</id>
+	<name>Puška vyrobená v Rusku na konci 19. století
+Poškození: 79-131
+Rozptyl: 3
+Rychlost míření: 1
+Zpětný ráz: 20
+Rozptyl za pohybu: 5
+Kadence: 46 ran/min
+Náboje: 7.62x54
+Kapacita zásobníku: 5
+</name>
+</text>
+
+<!-- M4-->
+<text>
+	<id>233</id>
+	<name>Výkonná puška armády USA
+Poškození: 22-38
+Rozptyl: 4
+Rychlost míření: 1.5
+Zpětný ráz: 3
+Rozptyl za pohybu: 2
+Kadence: 600 ran/min
+Náboje: 5.56x45
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- IZH -->
+<text>
+	<id>234</id>
+	<name>Dobrý pomocník lovců
+Poškození: 22-188
+Rozptyl: 13
+Rychlost míření: 1
+Zpětný ráz: 20
+Rozptyl za pohybu: 2
+Náboje: ráže 12
+Kapacita zásobníku: 2
+</name>
+</text>
+
+<!-- AK-74 -->
+<text>
+	<id>235</id>
+	<name>Sovětská puška vhodná pro každé drsné prostředí
+Poškození: 26-44
+Rozptyl: 5
+Rychlost míření: 1.5
+Zpětný ráz: 4
+Rozptyl za pohybu: 2
+Kadence: 600 ran/min
+Náboje: 5.45x39
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- AKM -->
+<text>
+	<id>236</id>
+	<name>Zbraň odvozená od slavné zbraně
+Poškození: 30-50
+Rozptyl: 5
+Rychlost míření: 1.5
+Zpětný ráz: 5
+Rozptyl za pohybu: 2
+Kadence: 460 ran/min
+Náboje: 7.62x39
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- AK-74u -->
+<text>
+	<id>237</id>
+	<name>Jedna z hlavních služebních zbraní ruské armády
+Poškození: 26-44
+Rozptyl: 8
+Rychlost míření: 2
+Zpětný ráz: 4
+Rozptyl za pohybu: 1
+Kadence: 750 ran/min
+Náboje: 5.45x39
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- SKS -->
+<text>
+	<id>238</id>
+	<name>Výkonná zbraň sovětské výroby
+Poškození: 34-56
+Rozptyl: 4
+Rychlost míření: 1.5
+Zpětný ráz: 10
+Rozptyl za pohybu: 4
+Kadence: 200 ran/min
+Náboje: 7.62x39
+Kapacita zásobníku: 10
+</name>
+</text>
+
+<!-- L85 -->
+<text>
+	<id>240</id>
+	<name>Jedna z hlavních zbraní britské armády
+Poškození: 22-38
+Rozptyl: 3
+Rychlost míření: 1.5
+Zpětný ráz: 3
+Rozptyl za pohybu: 3
+Kadence: 500 ran/min
+Náboje: 5.56x45
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- Remington -->
+<text>
+	<id>241</id>
+	<name>Oblíbená zbraň amerických civilistů
+Poškození: 22-188
+Rozptyl: 15
+Rychlost míření: 1
+Zpětný ráz: 20
+Rozptyl za pohybu: 2
+Kadence: 66 ran/min
+Náboje: ráže 12
+Kapacita zásobníku: 6
+</name>
+</text>
+
+<!-- Bow -->
+<text>
+	<id>243</id>
+	<name>Tisíce let stará zbraň, která se používá dodnes
+Poškození: 37-94
+Rozptyl: 6
+Rychlost míření: 2
+Rozptyl za pohybu: 3
+Náboje: podomácku vyrobené šípy/kompozitní šípy
+Kapacita zásobníku: 1
+</name>
+</text>
+
+<!-- CrossBow -->
+<text>
+	<id>244</id>
+	<name>Kuše – a hrozivá
+Poškození: 37-94
+Rozptyl: 3
+Rychlost míření: 2
+Rozptyl za pohybu: 3
+Náboje: podomácku vyrobené šípy/kompozitní šípy
+Kapacita zásobníku: 1
+</name>
+</text>
+
+<!-- Sporter -->
+<text>
+	<id>246</id>
+	<name>Malorážka
+Vestavěný tlumič
+Poškození: 15-25
+Rozptyl: 4
+Rychlost míření: 2
+Zpětný ráz: 8
+Rozptyl za pohybu: 3
+Kadence: 300 ran/min
+Náboje: 22 LR
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- Repeater -->
+<text>
+	<id>247</id>
+	<name>Vojenská zbraň Británie z konce 19. století
+Poškození: 30-50
+Rozptyl: 5
+Rychlost míření: 2
+Zpětný ráz: 10
+Rozptyl za pohybu: 3
+Kadence: 85 ran/min
+Náboje: .357
+Kapacita zásobníku: 7
+</name>
+</text>
+
+<!-- SVD -->
+<text>
+	<id>248</id>
+	<name>Odstřelovací puška, kterou sovětská armáda nahradila Mosin Nagant
+Poškození: 71-119
+Rozptyl: 3
+Rychlost míření: 1.5
+Zpětný ráz: 13
+Rozptyl za pohybu: 5
+Kadence: 150 ran/min
+Náboje: 7.62x54
+Kapacita zásobníku: 10
+</name>
+</text>
+
+<!-- MP5k -->
+<text>
+	<id>249</id>
+	<name>Ultrakompaktní samopal vyrobený v Německu
+Vestavěná rukojeť
+Poškození: 21-35
+Rozptyl: 10
+Rychlost míření: 2
+Zpětný ráz: 1
+Rozptyl za pohybu: 0
+Kadence: 850 ran/min
+Náboje: 9 mm
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- UMP -->
+<text>
+	<id>251</id>
+	<name>Zbraň k sebeobraně amerických speciálních jednotek
+Poškození: 21-35
+Rozptyl: 9
+Rychlost míření: 2
+Zpětný ráz: 2
+Rozptyl za pohybu: 0
+Kadence: 650 ran/min
+Náboje: .45 ACP
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- RPK -->
+<text>
+	<id>252</id>
+	<name>Lehký kulomet odvozený od AKM
+Vestavěná dvojnožka: po chvíli bez pohybu zpětný ráz výrazně klesne
+Poškození: 30-50
+Rozptyl: 5
+Rychlost míření: 1.5
+Zpětný ráz: 6
+Rozptyl za pohybu: 2
+Kadence: 600 ran/min
+Náboje: 7.62x39
+Kapacita zásobníku: 40
+</name>
+</text>
+
+<!-- FN-FAL -->
+<text>
+	<id>253</id>
+	<name>Bitevní puška vyvinutá v Belgii
+Poškození: 64-106
+Rozptyl: 4
+Rychlost míření: 1.5
+Zpětný ráz: 6
+Rozptyl za pohybu: 2
+Kadence: 600 ran/min
+Náboje: .308
+Kapacita zásobníku: 20
+</name>
+</text>
+
+<!-- Saiga12 -->
+<text>
+	<id>254</id>
+	<name>Ruská poloautomatická bojová brokovnice
+Poškození: 22-188
+Rozptyl: 17
+Rychlost míření: 1
+Zpětný ráz: 19
+Rozptyl za pohybu: 2
+Kadence: 200 ran/min
+Náboje: ráže 12
+Kapacita zásobníku: 8
+</name>
+</text>
+
+<!-- AUG -->
+<text>
+	<id>255</id>
+	<name>První útočná puška v historii s modulární koncepcí bullpup
+Vestavěná rukojeť, vestavěný puškohled: šance na zásah do hlavy +15%, dostřel +20%
+Poškození: 25-41
+Rozptyl: 3
+Rychlost míření: 1.5
+Zpětný ráz: 1.5
+Rozptyl za pohybu: 2.5
+Kadence: 650 ran/min
+Náboje: 5.56x45
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- Bizon -->
+<text>
+	<id>256</id>
+	<name>Ruský samopal neobvyklé konstrukce
+Poškození: 18-30
+Rozptyl: 8
+Rychlost míření: 2
+Zpětný ráz: 3
+Rozptyl za pohybu: 0
+Kadence: 550 ran/min
+Auto: 9x18
+Kapacita zásobníku: 64
+</name>
+</text>
+
+<!-- Groza -->
+<text>
+	<id>257</id>
+	<name>Zbraňový systém útočná puška + granátomet ruské armády
+Vestavěný granátomet GP-25
+Poškození: 34-56
+Rozptyl: 5
+Rychlost míření: 1.5
+Zpětný ráz: 3
+Rozptyl za pohybu: 3
+Kadence: 600 ran/min
+Náboje: 9x39
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- VSS -->
+<text>
+	<id>258</id>
+	<name>Sovětská tichá odstřelovací puška
+Vestavěný tlumič
+Poškození: 37-62
+Rozptyl: 2
+Rychlost míření: 1.5
+Zpětný ráz: 4
+Rozptyl za pohybu: 2
+Kadence: 600 ran/min
+Náboje: 9x39
+Kapacita zásobníku: 20
+</name>
+</text>
+
+<!-- SV98 -->
+<text>
+	<id>259</id>
+	<name>Odstřelovací puška vylepšená z SVD
+Poškození: 86-144
+Rozptyl: 3
+Rychlost míření: 1.5
+Zpětný ráz: 9
+Rozptyl za pohybu: 5
+Kadence: 66 ran/min
+Náboje: 7.62x54
+Kapacita zásobníku: 10
+</name>
+</text>
+
+<!-- MAdsen -->
+<text>
+	<id>260</id>
+	<name>První lehký kulomet na světě, dávno pokrytý rzí
+Vestavěná dvojnožka: po chvíli bez pohybu zpětný ráz výrazně klesne
+Poškození: 56-94
+Rozptyl: 6
+Rychlost míření: 1.5
+Zpětný ráz: 6
+Rozptyl za pohybu: 2
+Kadence: 500 ran/min
+Náboje: 7.62x54
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- AN94 -->
+<text>
+	<id>261</id>
+	<name>Moderní malorážná puška ve výzbroji Ruska
+Poškození: 28-46
+Rozptyl: 4
+Rychlost míření: 1.5
+Zpětný ráz: 3
+Rozptyl za pohybu: 2
+Kadence: 1800 ran/min
+Náboje: 5.45x39
+Kapacita zásobníku: 30
+</name>
+</text>
+
+
+<!-- Slilenced Remington-->
+<text>
+	<id>262</id>
+	<name>„Když se snažíš získat zpět, co jsi ztratil, můžeš ztratit ještě víc...“
+Vestavěný tlumič
+Poškození: 22-188
+Rozptyl: 15
+Rychlost míření: 1.5
+Zpětný ráz: 20
+Rozptyl za pohybu: 2
+Kadence: 66 ran/min
+Náboje: ráže 12
+Kapacita zásobníku: 6
+</name>
+</text>
+
+<!-- M16A2-->
+<text>
+	<id>263</id>
+	<name>Jedna z pušek americké služební řady M16
+Poškození: 22-38
+Rozptyl: 4
+Rychlost míření: 1.5
+Zpětný ráz: 3
+Rozptyl za pohybu: 3
+Kadence: 1800 ran/min
+Náboje: 5.56x45
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- Vector-->
+<text>
+	<id>264</id>
+	<name>Mimořádná stabilita a drtivá kadence dělají z této zbraně hrůzu
+Poškození: 21-35
+Rozptyl: 10
+Rychlost míření: 2
+Zpětný ráz: 2
+Rozptyl za pohybu: 0
+Kadence: 1200 ran/min
+Náboje: .45 ACP
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- M4+-->
+<text>
+	<id>265</id>
+	<name>Výkonná puška armády USA
+Poškození: 22-38
+Rozptyl: 4
+Rychlost míření: 1.5
+Zpětný ráz: 3
+Rozptyl za pohybu: 2
+Kadence: 600 ran/min
+Náboje: 5.56x45
+Kapacita zásobníku: 100
+</name>
+</text>
+
+<!-- AKM -->
+<text>
+	<id>266</id>
+	<name>Zbraň odvozená od slavné zbraně
+Poškození: 30-50
+Rozptyl: 5
+Rychlost míření: 1.5
+Zpětný ráz: 5
+Rozptyl za pohybu: 2
+Kadence: 460 ran/min
+Náboje: 7.62x39
+Kapacita zásobníku: 75
+</name>
+</text>
+
+<!-- M70 -->
+<text>
+	<id>267</id>
+	<name>Pětiranová opakovací lovecká puška s vnitřním zásobníkem
+Poškození: 79-131
+Rozptyl: 3
+Rychlost míření: 1
+Zpětný ráz: 20
+Rozptyl za pohybu: 5
+Kadence: 46 ran/min
+Náboje: .308
+Kapacita zásobníku: 5
+</name>
+</text>
+
+<!-- Saiga12 -->
+<text>
+	<id>268</id>
+	<name>Ruská poloautomatická bojová brokovnice
+Poškození: 22-188
+Rozptyl: 17
+Rychlost míření: 1
+Zpětný ráz: 19
+Rozptyl za pohybu: 2
+Kadence: 200 ran/min
+Náboje: ráže 12
+Kapacita zásobníku: 20
+</name>
+</text>
+
+<!-- RPK -->
+<text>
+	<id>269</id>
+	<name>Lehký kulomet odvozený od AKM
+Vestavěná dvojnožka: po chvíli bez pohybu zpětný ráz výrazně klesne
+Poškození: 30-50
+Rozptyl: 5
+Rychlost míření: 1.5
+Zpětný ráz: 6
+Rozptyl za pohybu: 2
+Kadence: 600 ran/min
+Náboje: 7.62x39
+Kapacita zásobníku: 75
+</name>
+</text>
+
+<!-- M16A2-->
+<text>
+	<id>270</id>
+	<name>Jedna z pušek americké služební řady M16
+Poškození: 22-38
+Rozptyl: 4
+Rychlost míření: 1.5
+Zpětný ráz: 3
+Rozptyl za pohybu: 3
+Kadence: 1800 ran/min
+Náboje: 5.56x45
+Kapacita zásobníku: 100
+</name>
+</text>
+
+<!-- AUG -->
+<text>
+	<id>271</id>
+	<name>První útočná puška v historii s modulární koncepcí bullpup
+Vestavěná rukojeť, vestavěný puškohled: šance na zásah do hlavy +15%, dostřel +20%
+Poškození: 25-41
+Rozptyl: 3
+Rychlost míření: 1.5
+Zpětný ráz: 1.5
+Rozptyl za pohybu: 2.5
+Kadence: 650 ran/min
+Náboje: 5.56x45
+Kapacita zásobníku: 100
+</name>
+</text>
+
+<!-- MGL -->
+<text>
+	<id>272</id>
+	<name>Revolverový granátomet na 6 granátů
+Poškození: 45-540
+Rozptyl: 5
+Rychlost míření: 1.5
+Zpětný ráz: 4
+Rozptyl za pohybu: 2.5
+Náboje: granáty 40 mm
+Kapacita zásobníku: 6
+</name>
+</text>
+
+<!-- Blaze -->
+<text>
+	<id>273</id>
+	<name>Díky zvláštní dvouhlavňové konstrukci může hned vystřelit ránu č. 2
+Poškození: 71-119
+Rozptyl: 5
+Rychlost míření: 1.5
+Zpětný ráz: 6
+Rozptyl za pohybu: 3
+Náboje: .308
+Kapacita zásobníku: 2
+</name>
+</text>
+
+<!-- FAMAS -->
+<text>
+	<id>274</id>
+	<name>Útočná puška bullpup, kompaktní kvůli vysoké kadenci
+Vestavěná dvojnožka: po chvíli bez pohybu zpětný ráz výrazně klesne
+Poškození: 25-41
+Rozptyl: 4
+Rychlost míření: 1.5
+Zpětný ráz: 3
+Rozptyl za pohybu: 2
+Kadence: 900 ran/min
+Náboje: 5.56x45
+Kapacita zásobníku: 25
+</name>
+</text>
+
+<!-- mini14 -->
+<text>
+	<id>275</id>
+	<name>Vylepšená M14, upravená na menší ráži 5.56x45
+Poškození: 27-45
+Rozptyl: 4
+Rychlost míření: 1.5
+Zpětný ráz: 3
+Rozptyl za pohybu: 2
+Kadence: 300 ran/min
+Náboje: 5.56x45
+Kapacita zásobníku: 20
+</name>
+</text>
+
+<!-- AK-74 -->
+<text>
+	<id>276</id>
+	<name>Sovětská puška vhodná pro každé drsné prostředí
+Poškození: 26-44
+Rozptyl: 5
+Rychlost míření: 1.5
+Zpětný ráz: 4
+Rozptyl za pohybu: 2
+Kadence: 600 ran/min
+Náboje: 5.45x39
+Kapacita zásobníku: 95
+</name>
+</text>
+
+<!-- AK-74u -->
+<text>
+	<id>277</id>
+	<name>Jedna z hlavních služebních zbraní ruské armády
+Poškození: 26-44
+Rozptyl: 8
+Rychlost míření: 2
+Zpětný ráz: 4
+Rozptyl za pohybu: 1
+Kadence: 750 ran/min
+Náboje: 5.45x39
+Kapacita zásobníku: 95
+</name>
+</text>
+
+<!-- VAL -->
+<text>
+	<id>278</id>
+	<name>Varianta VSS s lištou Picatinny na pouzdře závěru
+Vestavěný tlumič
+Poškození: 37-62
+Rozptyl: 3
+Rychlost míření: 1.5
+Zpětný ráz: 4
+Rozptyl za pohybu: 2
+Kadence: 800 ran/min
+Náboje: 9x39
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<!-- M249-->
+<text>
+	<id>279</id>
+	<name>Napájená ze schránky s pásem na 200 nábojů; velmi spolehlivá a palebně silná
+Vestavěná dvojnožka: po chvíli bez pohybu zpětný ráz výrazně klesne
+Poškození: 25-41
+Rozptyl: 5
+Rychlost míření: 1.5
+Zpětný ráz: 4
+Rozptyl za pohybu: 3
+Kadence: 1000 ran/min
+Náboje: 5.56x45
+Kapacita zásobníku: 200
+</name>
+</text>
+
+<!-- OSV-96 -->
+<text>
+	<id>280</id>
+	<name>Velkorážní poloautomatická protitechnická odstřelovací puška vyvinutá v 1990. letech
+Vestavěná dvojnožka: po chvíli bez pohybu zpětný ráz výrazně klesne
+Poškození: 255-425
+Rozptyl: 3
+Rychlost míření: 1.5
+Zpětný ráz: 20
+Rozptyl za pohybu: 5
+Kadence: 50 ran/min
+Náboje: 12.7x108
+Kapacita zásobníku: 5
+</name>
+</text>
+
+<!-- fire weapon -->
+<text>
+	<id>281</id>
+	<name>Starý plamenomet napájený z prstencového palivového batohu
+Průrazné plošné poškození, které zapálí cíle
+Poškození za sekundu: 60-300
+Rozptyl: 5-6
+Náboje: benzín
+Vyžaduje: palivový batoh
+</name>
+</text>
+
+<!-- m134 -->
+<text>
+	<id>282</id>
+	<name>6hlavňový kulomet vyvinutý v roce 1960 jako zmenšený M61 Vulcan
+Elektromotor otáčí hlavněmi, nabíjí, střílí a vyhazuje nábojnice
+Rychlost pohybu snížena o 10%, dokud ji držíš
+Poškození: 60-100
+Max. rozptyl: 10
+Kadence: 1000 ran/min
+Náboje: .308
+Kapacita zásobníku: 300
+</name>
+</text>
+
+<!-- PKM -->
+<text>
+	<id>283</id>
+	<name>Jeden z nejklasičtějších univerzálních kulometů na světě
+Vestavěná dvojnožka: po chvíli bez pohybu zpětný ráz výrazně klesne
+Poškození: 60-100
+Rozptyl: 5
+Rychlost míření: 1.5
+Zpětný ráz: 6
+Rozptyl za pohybu: 2
+Kadence: 650 ran/min
+Náboje: 7.62x54
+Kapacita zásobníku: 100
+</name>
+</text>
+
+<!-- M14 -->
+<text>
+	<id>284</id>
+	<name>Mimořádně silná puška pro přesné střelce na velké vzdálenosti
+Poškození: 79-131
+Rozptyl: 3
+Rychlost míření: 1.5
+Zpětný ráz: 13
+Rozptyl za pohybu: 5
+Kadence: 150 ran/min
+Náboje: .308
+Kapacita zásobníku: 20
+</name>
+</text>
+
+
+<!-- Backpacks -->
+<!-- Taloon -->
+<text>
+	<id>301</id>
+	<name>Sloty +5
+Pojme vršky a kalhoty
+</name>
+</text>
+
+<text>
+	<id>302</id>
+	<name>Sloty +11
+Pojme helmu
+Pojme vršky a kalhoty
+</name>
+</text>
+
+<text>
+	<id>303</id>
+	<name>Sloty +7
+Pojme vršky a kalhoty
+</name>
+</text>
+
+<text>
+	<id>304</id>
+	<name>Sloty +3
+</name>
+</text>
+
+<text>
+	<id>305</id>
+	<name>Sloty +4
+Pojme vršky a kalhoty
+</name>
+</text>
+
+<text>
+	<id>306</id>
+	<name>Sloty +6
+Pojme vršky a kalhoty
+</name>
+</text>
+
+<text>
+	<id>307</id>
+	<name>Lze postavit na zem
+Po umístění předměty uvnitř nikdy nezmizí
+</name>
+</text>
+
+<text>
+	<id>308</id>
+	<name>Sloty +9
+Pojme helmu
+Pojme vršky a kalhoty
+</name>
+</text>
+
+<text>
+	<id>309</id>
+	<name>Sloty +2
+</name>
+</text>
+
+<text>
+	<id>310</id>
+	<name>Sloty +1
+Sloty na nástroje +3
+Pojme nože, zápalky, zapalovače, světlice a polní lahve
+</name>
+</text>
+
+<text>
+	<id>311</id>
+	<name>Sloty +1
+Zdravotnické sloty +3
+Pojme jakýkoli zdravotnický materiál a léky
+</name>
+</text>
+
+<text>
+	<id>312</id>
+	<name>Sloty +6
+Tato funkce uchová předměty uvnitř do další hry
+</name>
+</text>
+
+<text>
+	<id>313</id>
+	<name>Pojme až 200% benzínu
+Tankuje vozidla, motorové pily, generátory a plamenomety
+</name>
+</text>
+
+
+
+<!-- Pants -->
+<!-- Jeans -->
+<text>
+	<id>351</id>
+	<name>Sloty +2
+Teplo +5
+</name>
+</text>
+
+<!-- Worker -->
+<text>
+	<id>352</id>
+	<name>Sloty +3
+Teplo +5
+</name>
+</text>
+
+<!-- Sport -->
+<text>
+	<id>353</id>
+	<name>Sloty +1
+Teplo +3
+</name>
+</text>
+
+<!-- Gorka -->
+<text>
+	<id>354</id>
+	<name>Sloty +3
+Teplo +8
+Zbroj +2
+Šance na blok zblízka +10%
+</name>
+</text>
+
+<!-- Medic -->
+<text>
+	<id>355</id>
+	<name>Sloty +2
+Teplo +4
+</name>
+</text>
+
+<!-- Orel -->
+<text>
+	<id>356</id>
+	<name>Sloty +2
+Teplo +5
+Zbroj +1
+</name>
+</text>
+
+<!-- Hunter -->
+<text>
+	<id>357</id>
+	<name>Sloty +3
+Teplo +6
+Zbroj +1
+Šance na blok zblízka +5%
+</name>
+</text>
+
+<!-- fire -->
+<text>
+	<id>358</id>
+	<name>Sloty +2
+Teplo +5
+Zbroj +1
+Šance na blok zblízka +5%
+
+Ohnivzdorné (když máš na sobě i hasičskou bundu)
+</name>
+</text>
+
+<!-- Vest -->
+<!-- Bulletproof -->
+<text>
+	<id>401</id>
+	<name>Zbroj +8
+Šance na blok zblízka +10%
+</name>
+</text>
+
+<!-- assault -->
+<text>
+	<id>402</id>
+	<name>Sloty +2
+Zbroj +3
+Šance na blok zblízka +5%
+
+Pojme až 3 granátů a dýmovnic
+</name>
+</text>
+
+<!-- press -->
+<text>
+	<id>403</id>
+	<name>Sloty +1
+Zbroj +6
+Šance na blok zblízka +5%
+</name>
+</text>
+
+<!-- High Capacity -->
+<text>
+	<id>404</id>
+	<name>Sloty +3
+Zbroj +3
+Šance na blok zblízka +5%
+
+Pojme až 3 granátů a dýmovnic
+</name>
+</text>
+
+<!-- Kevlar -->
+<text>
+	<id>405</id>
+	<name>Sloty +3
+Zbroj +10
+Šance na blok zblízka +10%
+
+Pojme až 3 granátů a dýmovnic
+</name>
+</text>
+
+<!-- Soviet -->
+<text>
+	<id>406</id>
+	<name>Sloty +2
+Zbroj +8
+Šance na blok zblízka +10%
+</name>
+</text>
+
+<!-- FARTUK -->
+<text>
+	<id>407</id>
+	<name>Sloty +1
+</name>
+</text>
+
+<!-- jilifu -->
+<text>
+	<id>408</id>
+	<name>Při stavu alespoň 50%: po chvíli bez pohybu tě skryje
+Když jsi skrytý, okolní cíle tě nevidí; pohyb nebo útok to zruší
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- M vest -->
+<text>
+	<id>409</id>
+	<name>Zbroj +20
+Šance na blok zblízka +15%
+</name>
+</text>
+
+<!-- fanghuafu -->
+<text>
+	<id>410</id>
+	<name>Vzduchotěsný ochranný oblek třídy A
+	
+Při stavu alespoň 50%: chrání před deštěm, radiací a chemickým kontaktem
+Lze utěsnit proti zamořenému vzduchu na 2 minut
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- re fanghuafu -->
+<text>
+	<id>411</id>
+	<name>Sloty +3
+Zbroj +10
+Šance na blok zblízka +10%
+
+Pojme až 3 granátů a dýmovnic
+
+Při stavu alespoň 50%: chrání před deštěm, radiací a chemickým kontaktem
+Lze utěsnit proti zamořenému vzduchu na 2 minut
+</name>
+</text>
+
+<!-- m fanghuafu -->
+<text>
+	<id>412</id>
+	<name>Zbroj +20
+Šance na blok zblízka +15%
+
+Při stavu alespoň 50%: chrání před deštěm, radiací a chemickým kontaktem
+Lze utěsnit proti zamořenému vzduchu na 2 minut
+</name>
+</text>
+
+<!-- ji fanghuafu -->
+<text>
+	<id>413</id>
+	<name>Při stavu alespoň 50%: po chvíli bez pohybu tě skryje
+Když jsi skrytý, okolní cíle tě nevidí; pohyb nebo útok to zruší
+
+Při stavu alespoň 50%: chrání před deštěm, radiací a chemickým kontaktem
+Lze utěsnit proti zamořenému vzduchu na 2 minut
+</name>
+</text>
+
+<!-- c fanghuafu -->
+<text>
+	<id>414</id>
+	<name>Ochranný oblek třídy C jen se základní ochranou
+	
+Při stavu alespoň 50%: chrání před deštěm a chemickým kontaktem
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- b fanghuafu -->
+<text>
+	<id>415</id>
+	<name>Ochranný oblek třídy B s ochranou proti radiaci
+	
+Při stavu alespoň 50%: chrání před deštěm, radiací a chemickým kontaktem
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- a fanghuafu -->
+<text>
+	<id>416</id>
+	<name>Vojenský ochranný oblek; navrch lze obléct hejkala, kevlarovou vestu nebo těžkou zbroj M
+
+Při stavu alespoň 50%: chrání před deštěm, radiací a chemickým kontaktem
+Lze utěsnit proti zamořenému vzduchu na 2 minut
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+
+
+
+<!-- Helmets -->
+<text>
+	<id>450</id>
+	<name>Klepnutím sundáš vnitřní vrstvu
+</name>
+</text>
+
+<!-- Moto -->
+<text>
+	<id>451</id>
+	<name>Teplo +2
+Zbroj +3
+Šance na blok zblízka +10%
+</name>
+</text>
+
+<!-- Military -->
+<text>
+	<id>452</id>
+	<name>Teplo +2
+Zbroj +4
+Šance na blok zblízka +5%
+
+Snižuje poškození ze zásahů do hlavy
+</name>
+</text>
+
+<!-- Hard -->
+<text>
+	<id>453</id>
+	<name>Teplo +2
+Zbroj +2
+Šance na blok zblízka +5%
+</name>
+</text>
+
+<!-- Gasmask -->
+<text>
+	<id>454</id>
+	<name>Teplo +2
+Filtruje zamořený vzduch, dokud má stav; v zamořené zóně stav neustále klesá
+</name>
+</text>
+
+<!-- Moto2 -->
+<text>
+	<id>455</id>
+	<name>Teplo +2
+Zbroj +3
+Šance na blok zblízka +10%
+</name>
+</text>
+
+<!-- Moto3 -->
+<text>
+	<id>456</id>
+	<name>Teplo +2
+Zbroj +3
+Šance na blok zblízka +10%
+</name>
+</text>
+
+<!-- Cap -->
+<text>
+	<id>457</id>
+	<name>Teplo +2
+</name>
+</text>
+
+<!-- WarmHat -->
+<text>
+	<id>458</id>
+	<name>Teplo +4
+</name>
+</text>
+
+<!-- Ushanka -->
+<text>
+	<id>459</id>
+	<name>Teplo +6
+</name>
+</text>
+
+<!-- Beret -->
+<text>
+	<id>460</id>
+	<name>Teplo +2
+</name>
+</text>
+
+<!-- Balaklava -->
+<text>
+	<id>461</id>
+	<name>Teplo +3
+</name>
+</text>
+
+<!-- Lamp -->
+<text>
+	<id>462</id>
+	<name>Teplo +1
+Potřebuje baterii
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- Cowboy -->
+<text>
+	<id>463</id>
+	<name>Teplo +2
+</name>
+</text>
+
+<!-- Welding -->
+<text>
+	<id>464</id>
+	<name>Teplo +1
+Zbroj +1
+</name>
+</text>
+
+<!-- Gorka -->
+<text>
+	<id>465</id>
+	<name>Teplo +3
+Zbroj +5
+Šance na blok zblízka +10%
+
+Snižuje poškození ze zásahů do hlavy
+</name>
+</text>
+
+<!-- Police Hat -->
+<text>
+	<id>466</id>
+	<name>Teplo +2
+</name>
+</text>
+
+<!-- NVG -->
+<text>
+	<id>467</id>
+	<name>Teplo +1
+Potřebuje baterii
+
+Lze vložit do slotu jako předmět
+</name>
+</text>
+
+<!-- Bandana -->
+<text>
+	<id>468</id>
+	<name>Teplo +2
+Lze roztrhat na hadry
+</name>
+</text>
+
+<!-- Knight helmet -->
+<text>
+	<id>469</id>
+	<name>Teplo +4
+Zbroj +5
+Šance na blok zblízka +15%
+
+Snižuje poškození ze zásahů do hlavy
+</name>
+</text>
+
+<!-- Pilot helmet -->
+<text>
+	<id>470</id>
+	<name>Teplo +3
+Zbroj +2
+Šance na blok zblízka +5%
+</name>
+</text>
+
+<!-- m2 helmet -->
+<text>
+	<id>471</id>
+	<name>Teplo +3
+Zbroj +10
+Šance na blok zblízka +10%
+
+Snižuje poškození ze zásahů do hlavy
+</name>
+</text>
+
+<!-- m3 helmet -->
+<text>
+	<id>472</id>
+	<name>Teplo +3
+Zbroj +10
+Šance na blok zblízka +10%
+
+Snižuje poškození ze zásahů do hlavy
+</name>
+</text>
+
+<!-- gp5 -->
+<text>
+	<id>473</id>
+	<name>Teplo +2
+Filtruje zamořený vzduch, dokud má stav; v zamořené zóně stav neustále klesá
+</name>
+</text>
+
+<!-- joker -->
+<text>
+	<id>474</id>
+	<name>Teplo +1
+</name>
+</text>
+
+<!-- tuji -->
+<text>
+	<id>475</id>
+	<name>Teplo +3
+Zbroj +3
+Šance na blok zblízka +5%
+
+Snižuje poškození ze zásahů do hlavy
+Lze připevnit noktovizor a podvěsnou svítilnu
+</name>
+</text>
+
+<!-- tuji -->
+<text>
+	<id>476</id>
+	<name>Teplo +3
+Zbroj +3
+Šance na blok zblízka +5%
+
+Snižuje poškození ze zásahů do hlavy
+Lze připevnit noktovizor a podvěsnou svítilnu
+</name>
+</text>
+
+<!-- tuji -->
+<text>
+	<id>477</id>
+	<name>Teplo +3
+Zbroj +3
+Šance na blok zblízka +5%
+
+Snižuje poškození ze zásahů do hlavy
+Lze připevnit noktovizor a podvěsnou svítilnu
+</name>
+</text>
+
+<!-- tuji -->
+<text>
+	<id>478</id>
+	<name>Teplo +3
+Zbroj +3
+Šance na blok zblízka +5%
+
+Snižuje poškození ze zásahů do hlavy
+Lze připevnit noktovizor a podvěsnou svítilnu
+</name>
+</text>
+
+<!-- m2 helmet -->
+<text>
+	<id>479</id>
+	<name>Teplo +3
+Zbroj +10
+Šance na blok zblízka +10%
+
+Vestavěný noktovizor: potřebuje baterii
+Snižuje poškození ze zásahů do hlavy
+</name>
+</text>
+
+<!-- Outfits -->
+
+<!-- Hoodie -->
+<text>
+	<id>501</id>
+	<name>Sloty +2
+Teplo +5
+</name>
+</text>
+
+<!-- Shirt -->
+<text>
+	<id>502</id>
+	<name>Sloty +1
+Teplo +3
+Lze roztrhat na hadry
+</name>
+</text>
+
+<!-- Hoodie -->
+<text>
+	<id>504</id>
+	<name>Sloty +2
+Teplo +5
+</name>
+</text>
+
+<!-- rain -->
+<text>
+	<id>505</id>
+	<name>Sloty +2
+Teplo +6
+
+Odolné vůči dešti, déšť nemá vliv
+</name>
+</text>
+
+<!-- rain2 -->
+<text>
+	<id>506</id>
+	<name>Sloty +2
+Teplo +6
+
+Odolné vůči dešti, déšť nemá vliv
+</name>
+</text>
+
+<!-- raider jacket -->
+<text>
+	<id>507</id>
+	<name>Sloty +2
+Teplo +4
+Zbroj +2
+Šance na blok zblízka +5%
+</name>
+</text>
+
+<!-- fur coat -->
+<text>
+	<id>509</id>
+	<name>Sloty +1
+Teplo +9
+</name>
+</text>
+
+<!-- Gorka -->
+<text>
+	<id>510</id>
+	<name>Sloty +3
+Teplo +8
+Zbroj +2
+Šance na blok zblízka +10%
+</name>
+</text>
+
+<!-- tshirt -->
+<text>
+	<id>511</id>
+	<name>
+Lze roztrhat na hadry
+</name>
+</text>
+
+<!-- paramedic -->
+<text>
+	<id>512</id>
+	<name>Sloty +2
+Teplo +5
+</name>
+</text>
+
+<!-- orel -->
+<text>
+	<id>513</id>
+	<name>Sloty +2
+Teplo +5
+Zbroj +1
+</name>
+</text>
+
+<!-- tracksuit -->
+<text>
+	<id>514</id>
+	<name>Sloty +1
+Teplo +4
+</name>
+</text>
+
+<!-- Dress -->
+<text>
+	<id>515</id>
+	<name>Sloty +1
+Teplo +4
+</name>
+</text>
+
+<!-- Down -->
+<text>
+	<id>516</id>
+	<name>Sloty +2
+Teplo +8
+</name>
+</text>
+
+<!-- Hunter -->
+<text>
+	<id>517</id>
+	<name>Sloty +3
+Teplo +6
+Zbroj +1
+Šance na blok zblízka +5%
+</name>
+</text>
+
+<!-- Sweater -->
+<text>
+	<id>518</id>
+	<name>Sloty +1
+Teplo +6
+</name>
+</text>
+
+<!-- Hoodie Red-->
+<text>
+	<id>519</id>
+	<name>Sloty +3
+Teplo +8
+</name>
+</text>
+
+<!-- fire -->
+<text>
+	<id>520</id>
+	<name>Sloty +2
+Teplo +5
+Zbroj +1
+Šance na blok zblízka +5%
+
+Ohnivzdorné (když máš na sobě i hasičské kalhoty)
+</name>
+</text>
+
+<!-- suolian -->
+<text>
+	<id>521</id>
+	<name>Teplo +3
+Zbroj +10
+Šance na blok zblízka +15%
+</name>
+</text>
+
+
+<!-- Melee -->
+
+<!-- Axe -->
+<text>
+	<id>551</id>
+	<name>Poškození: 38-63
+Šance na kritický zásah: 25%
+Šance na blok: 25%
+Interval útoku: 1.5 s
+
+Může kácet stromy
+</name>
+</text>
+
+<!-- Shovel -->
+<text>
+	<id>552</id>
+	<name>Poškození: 19-31
+Šance na kritický zásah: 15%
+Šance na blok: 35%
+Interval útoku: 1.6 s
+
+Lze použít jako zemědělský nástroj
+Umožní pohřbít mrtvoly přeživších
+</name>
+</text>
+
+<!-- Wrench -->
+<text>
+	<id>553</id>
+	<name>Poškození: 23-38
+Šance na kritický zásah: 25%
+Šance na blok: 15%
+Interval útoku: 1.3 s
+
+Rozebere tvé stavby a plechy na vrakách aut
+</name>
+</text>
+
+<!-- Baseball bat -->
+<text>
+	<id>554</id>
+	<name>Poškození: 26-44
+Šance na kritický zásah: 25%
+Šance na blok: 15%
+Interval útoku: 1 s
+
+Lze vyrobit: pálka s ostnatým drátem (potřeba ostnatý drát)
+</name>
+</text>
+
+<!-- Fire axe -->
+<text>
+	<id>555</id>
+	<name>Poškození: 45-75
+Šance na kritický zásah: 25%
+Šance na blok: 25%
+Interval útoku: 1.6 s
+
+Může kácet stromy
+Rozebere tvé stavby a plechy na vrakách aut
+</name>
+</text>
+
+<!-- Crowbar -->
+<text>
+	<id>556</id>
+	<name>Poškození: 19-31
+Šance na kritický zásah: 25%
+Šance na blok: 15%
+Interval útoku: 1.2 s
+</name>
+</text>
+
+<!-- Kitchen knife -->
+<text>
+	<id>557</id>
+	<name>Poškození: 14-24
+Šance na kritický zásah: 10%
+Šance na blok: 5%
+Interval útoku: 0.8 s
+
+Lze stáhnout z kůže
+</name>
+</text>
+
+<!-- Hunter knife -->
+<text>
+	<id>558</id>
+	<name>Poškození: 15-25
+Šance na kritický zásah: 15%
+Šance na blok: 5%
+Interval útoku: 0.8 s
+
+Lze stáhnout z kůže
+</name>
+</text>
+
+<!-- Army knife -->
+<text>
+	<id>559</id>
+	<name>Poškození: 16-26
+Šance na kritický zásah: 20%
+Šance na blok: 5%
+Interval útoku: 0.8 s
+
+Lze stáhnout z kůže
+</name>
+</text>
+
+<!-- Pickaxe-->
+<text>
+	<id>560</id>
+	<name>Poškození: 33-55
+Šance na kritický zásah: 15%
+Šance na blok: 35%
+Interval útoku: 1.3 s
+
+Lze použít jako zemědělský nástroj
+</name>
+</text>
+
+<!-- Pitchfork -->
+<text>
+	<id>561</id>
+	<name>Poškození: 30-50
+Šance na kritický zásah: 15%
+Šance na blok: 35%
+Interval útoku: 1.2 s
+
+Lze použít jako zemědělský nástroj
+</name>
+</text>
+
+<!-- Sledgehammer -->
+<text>
+	<id>562</id>
+	<name>Poškození: 41-69
+Šance na kritický zásah: 40%
+Šance na blok: 15%
+Interval útoku: 1.8 s
+
+Rozebere tvé stavby a plechy na vrakách aut
+</name>
+</text>
+
+<!-- Sword -->
+<text>
+	<id>563</id>
+	<name>Elegantnější zbraň, stále ostrá a smrtící
+Poškození: 56-94
+Šance na kritický zásah: 35%
+Šance na blok: 25%
+Interval útoku: 1.5 s
+
+Může kácet stromy
+</name>
+</text>
+
+<!-- Pan -->
+<text>
+	<id>564</id>
+	<name>Prostřelí to vůbec kulka?
+Poškození: 25-41
+Šance na kritický zásah: 40%
+Šance na blok: 35%
+Interval útoku: 0.9 s
+
+Lze uvařit: smažená vejce (potřeba vejce + táborák), šakšuka (potřeba vejce + rajče + táborák)
+maso s paprikou (potřeba syrový steak/syrový králík/syrové kuře + paprika + táborák)
+</name>
+</text>
+
+<!-- Katana -->
+<text>
+	<id>565</id>
+	<name>Poškození: 48-81
+Šance na kritický zásah: 35%
+Šance na blok: 25%
+Interval útoku: 1.2 s
+
+Může kácet stromy
+</name>
+</text>
+
+<!-- Baseball bat+ -->
+<text>
+	<id>566</id>
+	<name>Baseballová pálka omotaná ostnatým drátem, která obětem způsobuje velkou bolest
+Poškození: 38-63
+Šance na kritický zásah: 35%
+Šance na blok: 20%
+Interval útoku: 1 s
+</name>
+</text>
+
+<!-- Dianju -->
+<text>
+	<id>567</id>
+	<name>Poškození: 0 (vyp.)/10 (běží)
+Šance na kritický zásah: 0% (vyp.)/20% (běží)
+Šance na blok: 0% (vyp.)/40% (běží)
+Interval útoku: 0.1 s
+
+Tankuje se benzínem; když běží, neustále spotřebovává palivo
+Může kácet stromy (když běží)
+</name>
+</text>
+
+<!-- Fadianji -->
+<text>
+	<id>568</id>
+	<name>Těžký generátor; k přenášení potřebuješ obě ruce
+</name>
+</text>
+
+<!-- Tiepi -->
+<text>
+	<id>569</id>
+	<name>Obrovský plech; k přenášení potřebuješ obě ruce
+	
+Lze vyrobit: plot z plechu (potřeba dříví), zpevnit vozidlo (potřeba letlampa + vozidlo)
+</name>
+</text>
+
+<!-- Fire -->
+<text>
+	<id>570</id>
+	<name>Svítí, dokud ji držíš, a postupně ztrácí stav
+Zapaluje cíle
+Poškození: 8-13
+Šance na kritický zásah: 0%
+Šance na blok: 0%
+Interval útoku: 1.5 s
+
+Zapálí soupravu na táborák
+</name>
+</text>
+
+
+<!-- Secret location reveal-->
+<text>
+	<id>150</id>
+	<name>Tohle je tajné místo!</name>
+</text>
+
+<text>
+	<id>151</id>
+	<name>Přivolej shoz zásob!</name>
+</text>
+
+<text>
+	<id>152</id>
+	<name>Nabít</name>
+</text>
+
+<text>
+	<id>153</id>
+	<name>Toto vozidlo nemá kulomet</name>
+</text>
+
+<text>
+	<id>154</id>
+	<name>Tady to udělat nemůžu</name>
+</text>
+
+<text>
+	<id>155</id>
+	<name>Vyber obtížnost
+Některá odemčení lze získat jen na vyšší obtížnosti
+</name>
+</text>
+
+<text>
+	<id>156</id>
+	<name>Potřebuji zbraň s granátometem</name>
+</text>
+
+<text>
+	<id>157</id>
+	<name>Náboje: </name>
+</text>
+
+<text>
+	<id>158</id>
+	<name>To nemůžu, když jsem nemocný</name>
+</text>
+
+<text>
+	<id>159</id>
+	<name>Jsem moc slabý... ještě to nezvládnu</name>
+</text>
+
+<text>
+	<id>160</id>
+	<name>Krvácím!</name>
+</text>
+
+<text>
+	<id>161</id>
+	<name>Odmítnout</name>
+</text>
+
+<text>
+	<id>162</id>
+	<name>Už si nemáme co říct</name>
+</text>
+
+<!-- Фразы бота при командах-->
+
+
+<text>
+	<id>163</id>
+	<name>Dobře! Jdeme!</name>
+</text>
+
+<text>
+	<id>164</id>
+	<name>Budu hlídat tuhle oblast!</name>
+</text>
+
+<!-- Фразы для сна-->
+
+<text>
+	<id>165</id>
+	<name>Nepřátelé jsou blízko, teď nemůžu spát</name>
+</text>
+
+<text>
+	<id>166</id>
+	<name>Radši budu spát v noci</name>
+</text>
+
+<text>
+	<id>167</id>
+	<name>V noci můžeš spát. Když jsi v dobré kondici, probudíš se ráno v 6:00; když máš hlad nebo žízeň, dřív
+</name>
+</text>
+
+<text>
+	<id>168</id>
+	<name>Spát</name>
+</text>
+
+<text>
+	<id>169</id>
+	<name>Teď můžeš spát</name>
+</text>
+
+<text>
+	<id>170</id>
+	<name>Je tu moc zima, nemůžu usnout</name>
+</text>
+
+<text>
+	<id>171</id>
+	<name>Mám takový hlad</name>
+</text>
+
+<text>
+	<id>172</id>
+	<name>Mám takovou žízeň</name>
+</text>
+
+<text>
+	<id>173</id>
+	<name>Krvácím, to nejde</name>
+</text>
+
+<text>
+	<id>174</id>
+	<name>Musím spát v domě</name>
+</text>
+
+<text>
+	<id>175</id>
+	<name>Nejsem v dobré kondici, nemůžu usnout</name>
+</text>
+
+<text>
+	<id>176</id>
+	<name>Přes den nemůžu spát</name>
+</text>
+
+<text>
+	<id>177</id>
+	<name>Nemůžu usnout</name>
+</text>
+
+<text>
+	<id>178</id>
+	<name>Legendární</name>
+</text>
+
+<text>
+	<id>179</id>
+	<name>Moc blízko! Zasáhne to i mě!</name>
+</text>
+
+<!-- Персонажи -->
+
+<text>
+	<id>180</id>
+	<name>Xavier „Pilot“
+Základní výbava: kalhoty Gorka, svetr, pilotní helma, UMP-45, světlice
+Odemčené výhody: Survivalista (úr. 2), Zvěd</name>
+</text>
+
+<text>
+	<id>181</id>
+	<name>Xavier „Pilot“
+Podmínka k odemčení: Najdi během jedné hry 13 míst vojenských havárií
+Na obtížnost „Legendární“</name>
+</text>
+
+<text>
+	<id>182</id>
+	<name>Rudolf „Lovec“
+Základní výbava: IZh-43, ušanka, náboje ráže 12 ×10, bodák 6x4, prut s navijákem
+lovecká bunda, lovecké kalhoty
+Odemčené výhody: Lovec (úr. 2), Ostražitost</name>
+</text>
+
+<text>
+	<id>183</id>
+	<name>Rudolf „Lovec“
+Podmínka k odemčení: Najdi a zabij 3 albínských jelenů
+Na obtížnost „Legendární“</name>
+</text>
+
+<text>
+	<id>184</id>
+	<name>Taman „Strážce“
+Základní výbava: policejní čepice, bunda Orjol, kalhoty Orjol, AKs-74u, energetický nápoj
+Odemčené výhody: Ostrostřelec (úr. 2), Pěstitel nábojů</name>
+</text>
+
+<text>
+	<id>185</id>
+	<name>Taman „Strážce“
+Podmínka k odemčení: Zabij „Tanka“ kulometem Humvee
+Na obtížnost „Legendární“</name>
+</text>
+
+<text>
+	<id>186</id>
+	<name>Darja „Vědkyně“
+Základní výbava: pracovní kalhoty, zástěra, košile, tetracyklin, prázdný vak na krev, vitamíny, morfin, obvaz ×3
+Odemčené výhody: Rudé+ (úr. 2), Sprinter</name>
+</text>
+
+<text>
+	<id>187</id>
+	<name>Darja „Vědkyně“
+Podmínka k odemčení: Dostaň se na pátý ostrov
+Na obtížnost „Legendární“</name>
+</text>
+
+<text>
+	<id>188</id>
+	<name>Nabrousit (+25%)</name>
+</text>
+
+<text>
+	<id>189</id>
+	<name>Pistole Desert Eagle
+Podmínka k odemčení: Měj současně kovbojský klobouk, košili a u sebe Magnum
+Na obtížnost „Normální“ nebo vyšší
+Nynější stav:</name>
+</text>
+
+<text>
+	<id>190</id>
+	<name>Pistole Desert Eagle
+Odemčeno
+Výskyt: bunkry, obchody se zbraněmi</name>
+</text>
+
+<text>
+	<id>191</id>
+	<name>Katana
+Podmínka k odemčení: Zabij nožem 100 nakažených
+Na obtížnost „Legendární“
+Nynější stav:</name>
+</text>
+
+<text>
+	<id>192</id>
+	<name>Katana
+Odemčeno
+Výskyt: obchody se zbraněmi</name>
+</text>
+
+<text>
+	<id>193</id>
+	<name>Zbraň je teď ostřejší</name>
+</text>
+
+<text>
+	<id>194</id>
+	<name>Tuto zbraň nelze nabrousit</name>
+</text>
+
+<text>
+	<id>195</id>
+	<name>Vyrobit lano</name>
+</text>
+
+<text>
+	<id>196</id>
+	<name>Potřebuji na to 3 hadrů</name>
+</text>
+
+<text>
+	<id>197</id>
+	<name>Za mnou!</name>
+</text>
+
+<text>
+	<id>198</id>
+	<name>Hlídkuj tady!</name>
+</text>
+
+<text>
+	<id>199</id>
+	<name>Odejdi!</name>
+</text>
+
+<text>
+	<id>200</id>
+	<name>Ahoj, přeživší!</name>
+</text>
+
+<text>
+	<id>201</id>
+	<name>Tady to udělat nemůžu</name>
+</text>
+
+<text>
+	<id>202</id>
+	<name>Poblíž jsou nepřátelé!</name>
+</text>
+
+<text>
+	<id>203</id>
+	<name>Vypadá to, že bych to mohl přeskočit autem</name>
+</text>
+
+<text>
+	<id>204</id>
+	<name>Opravdu chceš skočit na zničený most?
+Sem se už nevrátíš a na zničeném mostě je pořád spousta nebezpečí!</name>
+</text>
+
+<text>
+	<id>205</id>
+	<name>Ahoj!</name>
+</text>
+
+<text>
+	<id>206</id>
+	<name>Hej, přeživší! Pomůžeš nám?</name>
+</text>
+
+<text>
+	<id>207</id>
+	<name>Nestřílej! Jsme přátelé</name>
+</text>
+
+<text>
+	<id>208</id>
+	<name>Ahoj</name>
+</text>
+
+<text>
+	<id>209</id>
+	<name>Díky!</name>
+</text>
+
+<text>
+	<id>210</id>
+	<name>Hej, přeživší! Slyšeli jsme o tobě!
+Pomohl jsi spoustě lidí v nouzi
+Chceme ti pomoct
+Vezmi si tohle a Bůh tě ochraňuj</name>
+</text>
+
+<text>
+	<id>611</id>
+	<name>Z tohohle jsem se něco naučil!</name>
+</text>
+
+<text>
+	<id>612</id>
+	<name>Číst</name>
+</text>
+
+<text>
+	<id>613</id>
+	<name>Myslel jsem, že jsem nesmrtelný, ale bohužel nejsem</name>
+</text>
+
+<text>
+	<id>614</id>
+	<name>minut</name>
+</text>
+
+<text>
+	<id>615</id>
+	<name>Vyrobit plachtu</name>
+</text>
+
+<text>
+	<id>616</id>
+	<name>Skrýš</name>
+</text>
+
+<text>
+	<id>617</id>
+	<name>•Hlad a žízeň rostou pomalu
+•Teplé počasí
+•NPC způsobují hráčům menší poškození
+</name>
+</text>
+
+<text>
+	<id>618</id>
+	<name>•Hlad a žízeň rostou středně rychle
+•Normální počasí
+•NPC způsobují hráčům normální poškození
+</name>
+</text>
+
+<text>
+	<id>619</id>
+	<name>•Hlad a žízeň rostou rychleji
+•Chladné počasí
+•NPC způsobují hráčům větší poškození
+•Na některých místech více nakažených
+</name>
+</text>
+
+<text>
+	<id>620</id>
+	<name>•Hlad a žízeň rostou rychleji
+•Extrémní počasí
+•Útoky NPC na dálku mohou zasáhnout hlavu
+•Na některých místech více nakažených
+•Neprozkoumané oblasti už se neukazují na minimapě
+</name>
+</text>
+
+<text>
+	<id>621</id>
+	<name>Začít
+</name>
+</text>
+
+<text>
+	<id>622</id>
+	<name>Opravdu chceš plout na pátý ostrov?
+Už se nebudeš moci vrátit
+</name>
+</text>
+
+<text>
+	<id>623</id>
+	<name>Opravdu chceš plout na pátý ostrov?
+Už se nebudeš moci vrátit
+</name>
+</text>
+
+<text>
+	<id>624</id>
+	<name>Rybářský prut má příliš nízký stav
+</name>
+</text>
+
+<text>
+	<id>625</id>
+	<name>Vyrobit Molotovův koktejl
+</name>
+</text>
+
+<text>
+	<id>626</id>
+	<name>MOLOTOVŮV KOKTEJL A LANO
+</name>
+</text>
+
+<text>
+	<id>627</id>
+	<name>Hadry ×3 = lano
+</name>
+</text>
+
+<text>
+	<id>628</id>
+	<name>Whisky + světlice = Molotovův koktejl
+</name>
+</text>
+
+<text>
+	<id>629</id>
+	<name>SKRÝVÁNÍ ZÁSOB
+</name>
+</text>
+
+<text>
+	<id>630</id>
+	<name>Pytle ×2 = plachta
+</name>
+</text>
+
+<text>
+	<id>631</id>
+	<name>Plachta + dříví = skrýš
+Zásoby schované uvnitř nikdy nezmizí
+</name>
+</text>
+
+<text>
+	<id>632</id>
+	<name>Mike „Designér“
+Podmínka k odemčení: Dostaň se na neznámý ostrov
+Na obtížnost „Legendární“
+</name>
+</text>
+
+<text>
+	<id>633</id>
+	<name>Mike „Designér“
+Základní výbava: super mikina, pracovní kalhoty, meč, Vector, energetický nápoj ×4, náboje .45 ACP ×60
+Odemčené výhody: Ostrostřelec, Zvěd, Sprinter, Ranař</name>
+</text>
+
+<text>
+	<id>634</id>
+	<name>Náplast
+Podmínka k odemčení: Uteč za Emilia „Doktora“, Billyho „Zrzka“ nebo Davea „Boxera“</name>
+</text>
+
+<text>
+	<id>635</id>
+	<name>Zapalovač
+Podmínka k odemčení: Uteč za Leeho „Šílence“, Sergeje „Slovana“ nebo Johna „Motorkáře“</name>
+</text>
+
+<text>
+	<id>636</id>
+	<name>Dýmovnice
+Podmínka k odemčení: Uteč za Ganza „Draka“, Toma „Přeživšího“ nebo Garryho „Veterána“</name>
+</text>
+
+<text>
+	<id>637</id>
+	<name>Laserový zaměřovač
+Podmínka k odemčení: Uteč za Kate „Turistku“, Jasmine „Dřevorubkyni“ nebo Aiku „Zpravodajku“</name>
+</text>
+
+<text>
+	<id>638</id>
+	<name>Přístupová karta
+Podmínka k odemčení: Uteč za Xaviera „Pilota“, Rudolfa „Lovce“, Tamana „Strážce“ nebo Darju „Vědkyni“</name>
+</text>
+
+<text>
+	<id>639</id>
+	<name>...Opakuji! Slyšíme vás! Budeme tam za den! Vydržte...</name>
+</text>
+
+<text>
+	<id>640</id>
+	<name>Zkus vysílačku
+Spojit se s přeživšími v okolí?</name>
+</text>
+
+<text>
+	<id>641</id>
+	<name>Kouřit</name>
+</text>
+
+<text>
+	<id>642</id>
+	<name>Chránit</name>
+</text>
+
+<text>
+	<id>643</id>
+	<name>Pohnojit</name>
+</text>
+
+<text>
+	<id>644</id>
+	<name>Předměty</name>
+</text>
+
+<text>
+	<id>645</id>
+	<name>Náplast
+Odemčeno
+Výskyt: nemocnice, města</name>
+</text>
+
+<text>
+	<id>646</id>
+	<name>Zapalovač
+Odemčeno
+Výskyt: hasičské stanice, sklady</name>
+</text>
+
+<text>
+	<id>647</id>
+	<name>Dýmovnice
+Odemčeno
+Výskyt: bunkry, vojenské základny</name>
+</text>
+
+<text>
+	<id>648</id>
+	<name>Laserový zaměřovač
+Odemčeno
+Výskyt: bunkry, vojenské základny</name>
+</text>
+
+<text>
+	<id>649</id>
+	<name>Přístupová karta
+Odemčeno
+Výskyt: nosí ho nakažení důstojníci</name>
+</text>
+
+<text>
+	<id>650</id>
+	<name>Potřebuji oheň, abych to zapálil</name>
+</text>
+
+<text>
+	<id>651</id>
+	<name>Nemůžu spát – nesmím propást záchranný vrtulník</name>
+</text>
+
+<text>
+	<id>652</id>
+	<name>Nemůžu do bunkru – nesmím propást záchranný vrtulník</name>
+</text>
+
+<text>
+	<id>653</id>
+	<name>Hej, přeživší! Jsem Boris, vítej na palubě!</name>
+</text>
+
+<text>
+	<id>654</id>
+	<name>Naďo, letíme na východ – dej signál 4316!</name>
+</text>
+
+<text>
+	<id>655</id>
+	<name>Přeživší utekl</name>
+</text>
+
+<text>
+	<id>656</id>
+	<name>Musím se vrátit k vysílačce!</name>
+</text>
+
+<text>
+	<id>657</id>
+	<name>Neznámý ostrov č.</name>
+</text>
+
+<text>
+	<id>658</id>
+	<name>Připraven použít výtah?
+Už se nebudeš moci vrátit</name>
+</text>
+
+<text>
+	<id>659</id>
+	<name>Tyto dveře potřebují přístupovou kartu</name>
+</text>
+
+<text>
+	<id>660</id>
+	<name>Potřebuji rostlinu</name>
+</text>
+
+<text>
+	<id>661</id>
+	<name>Klávesnice (WASD)</name>
+</text>
+
+<text>
+	<id>662</id>
+	<name>Díky!</name>
+</text>
+
+<text>
+	<id>663</id>
+	<name>Vyrobit improvizovaný tlumič</name>
+</text>
+
+<text>
+	<id>664</id>
+	<name>Spojit</name>
+</text>
+
+<text>
+	<id>665</id>
+	<name>Postavit postel</name>
+</text>
+
+<text>
+	<id>666</id>
+	<name>Bob „Oddíl černých banditů“
+Podmínka k odemčení: Odemkni všechny postavy
+</name>
+</text>
+
+<text>
+	<id>667</id>
+	<name>Bob „Oddíl černých banditů“
+Základní výbava: helma Gorka, plášť, pracovní kalhoty, neprůstřelná vesta, AKM, náboje 7.62x39 ×50, popruh na pušku
+Odemčené výhody: Ostrostřelec (úr. 2), Zvěd (úr. 2)
+Frakce černých banditů: karma -100, parťáci začínají ve stejném oblečení, černí bandité na tebe neútočí
+</name>
+</text>
+
+<text>
+	<id>668</id>
+	<name>•Zahrnuje všechna nastavení obtížnosti Legendární
+•Všechny postavy začínají se základní výbavou
+•Všechny pozitivní změny vynuceně vypnuty
+•Všechny negativní změny vynuceně zapnuty
+•Rozšiřující funkce vypnuty
+</name>
+</text>
+
+
+
+
+<text>
+	<id>700</id>
+	<name>Teplo +3
+Rychlost pohybu +10%</name>
+</text>
+
+<text>
+	<id>701</id>
+	<name>Ignoruje postih za prohledávání mrtvol
+Teplo +1
+Šance na blok zblízka +5%</name>
+</text>
+
+<text>
+	<id>702</id>
+	<name>Vzduchotěsný ochranný oblek třídy A
+	
+Při stavu alespoň 50%: chrání před deštěm, radiací a chemickým kontaktem
+Lze utěsnit proti zamořenému vzduchu na 2 minut</name>
+</text>
+
+<text>
+	<id>703</id>
+	<name>Ochranný oblek třídy C jen se základní ochranou
+	
+Při stavu alespoň 50%: chrání před deštěm a chemickým kontaktem
+</name>
+</text>
+
+<text>
+	<id>704</id>
+	<name>Buben na 20 nábojů ráže 12
+
+Pasuje na: Saiga-12K
+</name>
+</text>
+
+<text>
+	<id>705</id>
+	<name>Mění barvu vršků, kalhot, batohů a vozidel
+</name>
+</text>
+
+<text>
+	<id>706</id>
+	<name>Teplo +1
+Potřebuje baterii
+</name>
+</text>
+
+<text>
+	<id>707</id>
+	<name>Teplo +1
+Potřebuje baterii
+</name>
+</text>
+
+<text>
+	<id>708</id>
+	<name>Krev +50
+Účinek: na chvíli ignoruje radiaci
+Trvání: 120 s
+</name>
+</text>
+
+<text>
+	<id>709</id>
+	<name>Vypustí psa nebo ho zavolá zpět
+Pes ti může přinést první předmět, kterého se dotkne
+</name>
+</text>
+
+<text>
+	<id>710</id>
+	<name>Krev +10
+Účinek: šance na zásah do hlavy, šance na blok a rychlost pohybu každá +20%
+Trvání: 120 s
+Max. ve stohu: 3
+</name>
+</text>
+
+<text>
+	<id>711</id>
+	<name>Vojenský ochranný oblek; navrch lze obléct hejkala, kevlarovou vestu nebo těžkou zbroj M
+
+Při stavu alespoň 50%: chrání před deštěm, radiací a chemickým kontaktem
+Lze utěsnit proti zamořenému vzduchu na 2 minut</name>
+</text>
+
+<text>
+	<id>712</id>
+	<name>Odhalí mapu dalšího ostrova, na který se vydáš</name>
+</text>
+
+<text>
+	<id>713</id>
+	<name>Ochranný oblek třídy B s ochranou proti radiaci
+	
+Při stavu alespoň 50%: chrání před deštěm, radiací a chemickým kontaktem</name>
+</text>
+
+<text>
+	<id>714</id>
+	<name>Lze vyrobit: postel (potřeba dříví)</name>
+</text>
+
+<text>
+	<id>715</id>
+	<name>Dvojitý buben na 95 nábojů 5.45x39
+
+Pasuje na: AK-74, AKs-74u
+</name>
+</text>
+
+<text>
+	<id>716</id>
+	<name>Umožní tvému psovi útočit</name>
+</text>
+
+<text>
+	<id>717</id>
+	<name>Tvůj pes sám sbírá předměty stejné jako ten, který nese
+Automaticky sebrané předměty nelze vzít na další ostrov</name>
+</text>
+
+<text>
+	<id>718</id>
+	<name>Jídlo +10
+Voda +10
+Max. ve stohu: 3
+
+Lze uvařit: smažená vejce (potřeba táborák + pánev), šakšuka (potřeba rajče + táborák + pánev)
+</name>
+</text>
+
+<text>
+	<id>719</id>
+	<name>Jídlo +25
+Voda +10
+50% šance onemocnět po snědení
+
+Lze upéct na ohni
+
+Lze uvařit: maso s paprikou (potřeba paprika + táborák + pánev)
+</name>
+</text>
+
+<text>
+	<id>720</id>
+	<name>Jídlo +35
+Voda +10
+Krev +20
+</name>
+</text>
+
+<text>
+	<id>721</id>
+	<name>Rozptyl -1
+Šance na zásah do hlavy +5%
+
+Pasuje na: FNX, Glock, Desert Eagle, Remington
+</name>
+</text>
+
+<text>
+	<id>722</id>
+	<name>Trochu tlumí
+
+Pasuje na: FNX, Colt 1911, Glock, Desert Eagle
+MAC-10, Mini-UZI, MP5K, UMP-45
+Bizon, Vector
+</name>
+</text>
+
+<text>
+	<id>723</id>
+	<name>Připevněná na pistoli v noci osvětlí malou oblast
+
+Pasuje na: FNX, Colt 1911, Glock
+</name>
+</text>
+
+<text>
+	<id>724</id>
+	<name>Jídlo +20
+Voda +5
+Krev +5
+Zdraví +5
+Obnova krve zdvojnásobena na 10 s
+</name>
+</text>
+
+<text>
+	<id>725</id>
+	<name>Jídlo +60
+Voda +15
+Krev +30
+Zdraví +30
+Obnova krve zdvojnásobena na 60 s
+</name>
+</text>
+
+<text>
+	<id>726</id>
+	<name>Jídlo +35
+Voda +20
+Krev +10
+Zdraví +10
+Obnova krve zdvojnásobena na 30 s
+</name>
+</text>
+
+<text>
+	<id>727</id>
+	<name>Světlomet, který svítí; potřebuje k provozu generátor
+</name>
+</text>
+
+<text>
+	<id>728</id>
+	<name>Jídlo +5
+Zdraví -10
+Max. ve stohu: 10
+
+Obnoví stav rybářského prutu
+</name>
+</text>
+
+<text>
+	<id>729</id>
+	<name>Po hodu vybuchne
+</name>
+</text>
+
+<text>
+	<id>730</id>
+	<name>Obratná pistole, oblíbená u většiny lidí
+Poškození: 21-35
+Rozptyl: 6
+Rychlost míření: 4
+Zpětný ráz: 9
+Rozptyl za pohybu: 2
+Náboje: .45 ACP
+Kapacita zásobníku: 15
+</name>
+</text>
+
+<text>
+	<id>731</id>
+	<name>Pistole, kterou armáda USA často používala v boji
+Poškození: 18-30
+Rozptyl: 6
+Rychlost míření: 4
+Zpětný ráz: 10
+Rozptyl za pohybu: 2
+Náboje: .45 ACP
+Kapacita zásobníku: 7
+</name>
+</text>
+
+<text>
+	<id>732</id>
+	<name>Jedna z nejsilnějších pistolí na světě
+Poškození: 34-56
+Rozptyl: 6
+Rychlost míření: 2
+Zpětný ráz: 15
+Rozptyl za pohybu: 3
+Náboje: .357
+Kapacita zásobníku: 6
+</name>
+</text>
+
+<text>
+	<id>733</id>
+	<name>Pistole pro bojové potápěče námořnictva
+Vestavěný tlumič
+Poškození: 11-19
+Rozptyl: 4
+Rychlost míření: 4
+Zpětný ráz: 9
+Rozptyl za pohybu: 3
+Náboje: 22 LR
+Kapacita zásobníku: 10
+</name>
+</text>
+
+<text>
+	<id>734</id>
+	<name>Pistole vyrobená v Rakousku
+Poškození: 15-25
+Rozptyl: 5
+Rychlost míření: 4
+Zpětný ráz: 10
+Rozptyl za pohybu: 2
+Náboje: 9 mm
+Kapacita zásobníku: 18
+</name>
+</text>
+
+<text>
+	<id>735</id>
+	<name>Upilovaná verze brokovnice IZh-43
+Poškození: 22-188
+Rozptyl: 13
+Rychlost míření: 3
+Zpětný ráz: 20
+Rozptyl za pohybu: 2
+Náboje: ráže 12
+Kapacita zásobníku: 2
+</name>
+</text>
+
+<text>
+	<id>736</id>
+	<name>Upilovaná verze pušky Mosin Nagant
+Poškození: 79-131
+Rozptyl: 12
+Rychlost míření: 3
+Zpětný ráz: 25
+Rozptyl za pohybu: 1
+Náboje: 7.62x54
+Kapacita zásobníku: 5
+</name>
+</text>
+
+<text>
+	<id>737</id>
+	<name>Pečlivě rytá pistole Colt
+Poškození: 18-30
+Rozptyl: 5
+Rychlost míření: 4
+Zpětný ráz: 10
+Rozptyl za pohybu: 2
+Náboje: .45 ACP
+Kapacita zásobníku: 12
+</name>
+</text>
+
+<text>
+	<id>738</id>
+	<name>Upilovaná verze pákové pušky Rossi M92
+Poškození: 34-56
+Rozptyl: 11
+Rychlost míření: 3
+Zpětný ráz: 17
+Rozptyl za pohybu: 2
+Náboje: .357
+Kapacita zásobníku: 7
+</name>
+</text>
+
+<text>
+	<id>739</id>
+	<name>Malá a lehká, oblíbená u sovětských důstojníků
+Poškození: 18-30
+Rozptyl: 8
+Rychlost míření: 4
+Zpětný ráz: 10
+Rozptyl za pohybu: 2
+Náboje: 9x18
+Kapacita zásobníku: 8
+</name>
+</text>
+
+<text>
+	<id>740</id>
+	<name>Sovětská atentátnická zbraň – možná ti právě teď někdo míří na hlavu
+Vestavěný tlumič
+Poškození: 18-30
+Rozptyl: 9
+Rychlost míření: 4
+Zpětný ráz: 8
+Rozptyl za pohybu: 2
+Náboje: 9x18
+Kapacita zásobníku: 8
+</name>
+</text>
+
+<text>
+	<id>741</id>
+	<name>Oblíbenkyně sběratelů zbraní
+Poškození: 30-50
+Rozptyl: 6
+Rychlost míření: 3
+Zpětný ráz: 13
+Rozptyl za pohybu: 2
+Náboje: .357
+Kapacita zásobníku: 9
+</name>
+</text>
+
+<text>
+	<id>742</id>
+	<name>Může vypadat zastarale, ale pořád funguje
+Poškození: 45-540
+Rozptyl: 8
+Rychlost míření: 3
+Zpětný ráz: 6
+Rozptyl za pohybu: 2
+Náboje: granáty 40 mm
+Kapacita zásobníku: 1
+</name>
+</text>
+
+<text>
+	<id>743</id>
+	<name>Upilovaná verze dvouhlavňové pušky Blaze
+Poškození: 71-119
+Rozptyl: 12
+Rychlost míření: 3
+Zpětný ráz: 10
+Rozptyl za pohybu: 2
+Náboje: .308
+Kapacita zásobníku: 2
+</name>
+</text>
+
+<text>
+	<id>744</id>
+	<name>Pojme jen jeden náboj, ale vestavěný puškohled jí dává mimořádnou přesnost
+Vestavěný puškohled: šance na zásah do hlavy +25%, dostřel +50%
+Poškození: 79-131
+Rozptyl: 1
+Rychlost míření: 2
+Zpětný ráz: 25
+Rozptyl za pohybu: 2
+Náboje: .308
+Kapacita zásobníku: 1
+</name>
+</text>
+
+<text>
+	<id>745</id>
+	<name>Jedna ze světově proslulých zbraní, vyrobená v USA
+Poškození: 15-25
+Rozptyl: 10
+Rychlost míření: 3
+Zpětný ráz: 2
+Rozptyl za pohybu: 0
+Kadence: 650 ran/min
+Náboje: 9 mm
+Kapacita zásobníku: 30
+</name>
+</text>
+
+<text>
+	<id>746</id>
+	<name>Lehký samopal vyrobený v Izraeli
+Poškození: 18-30
+Rozptyl: 10
+Rychlost míření: 3
+Zpětný ráz: 2
+Rozptyl za pohybu: 0
+Kadence: 600 ran/min
+Náboje: .45 ACP
+Kapacita zásobníku: 22
+</name>
+</text>
+
+<text>
+	<id>747</id>
+	<name>Mimořádně silná výbušnina; po umístění a spuštění časovače neustále přitahuje nakažené
+Vybuchne po odpočtu 15 s
+</name>
+</text>
+
+<text>
+	<id>748</id>
+	<name>Kosmetický předmět
+Sváteční červená čepice
+
+*Z vánočního balíčku*
+</name>
+</text>
+
+<text>
+	<id>749</id>
+	<name>Dárek od zimy
+	
+*Z vánočního balíčku*
+</name>
+</text>
+
+<text>
+	<id>750</id>
+	<name>Pokud máš žaludek a žádné morální hranice, dá se to v nouzi sníst
+	
+Jídlo +15
+Voda +10
+Zdraví -10
+100% šance onemocnět po snědení
+</name>
+</text>
+
+<text>
+	<id>751</id>
+	<name>Pokud máš žaludek a žádné morální hranice, dá se to v nouzi sníst
+
+Jídlo +25
+Voda +10
+Zdraví -10
+50% šance onemocnět po snědení
+</name>
+</text>
+
+<text>
+	<id>752</id>
+	<name>Sloty +2
+</name>
+</text>
+
+<text>
+	<id>753</id>
+	<name>Sloty +1
+Sloty na nástroje +3
+Pojme nože, zápalky, zapalovače, světlice a polní lahve
+</name>
+</text>
+
+<text>
+	<id>754</id>
+	<name>Sloty +1
+Zdravotnické sloty +3
+Pojme jakýkoli zdravotnický materiál a léky
+</name>
+</text>
+
+<text>
+	<id>755</id>
+	<name>Uloží nebo vyndá hlavní zbraň
+</name>
+</text>
+
+<text>
+	<id>756</id>
+	<name>Nosí se u pasu a umožní nést jednu vedlejší zbraň navíc
+</name>
+</text>
+
+
+<text>
+	<id>757</id>
+	<name>Ignoruje postih za prohledávání mrtvol
+Teplo +2
+Šance na kritický úder zblízka +5%
+</name>
+</text>
+
+<text>
+	<id>758</id>
+	<name>Pro: OSV-96
+Max. ve stohu: 30
+</name>
+</text>
+
+<text>
+	<id>759</id>
+	<name>Voda +12
+Každé použití spotřebuje 25% obsahu
+
+Filtruje vodu z jezera; filtr pak obnoví uhlíkové tablety
+Lze naplnit u pumpy
+Za deště ji polož na zem a nasbírá dešťovou vodu
+</name>
+</text>
+
+<text>
+	<id>760</id>
+	<name>Voda +12
+Každé použití spotřebuje 25% obsahu
+
+Filtruje vodu z jezera; filtr pak obnoví uhlíkové tablety
+Lze naplnit u pumpy
+Za deště ji polož na zem a nasbírá dešťovou vodu
+</name>
+</text>
+
+<text>
+	<id>761</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>762</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>763</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>764</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>765</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>766</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>767</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>768</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>769</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>770</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>771</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>772</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>773</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>774</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>775</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>776</id>
+	<name>Pojme náboje až do 10x limitu stohu
+</name>
+</text>
+
+<text>
+	<id>777</id>
+	<name>Jídlo +10
+Voda +20
+Max. ve stohu: 3
+</name>
+</text>
+
+<text>
+	<id>778</id>
+	<name>V tomhle pytli je živá slepice
+Vypuštěná slepice nikdy nezmizí a od krmítka se nezatoulá
+</name>
+</text>
+
+<text>
+	<id>779</id>
+	<name>V tomhle pytli je živé prase
+Vypuštěné prase nikdy nezmizí a od krmítka se nezatoulá
+</name>
+</text>
+
+<text>
+	<id>780</id>
+	<name>Kus vlčího masa, které moc nechutná, jako většina masa dravců
+a protože se živilo nakaženými, může tě otrávit
+
+Jídlo +20
+Voda +10
+Zdraví -10
+50% šance onemocnět po snědení
+50% šance na otravu po snědení
+
+Lze upéct na ohni
+</name>
+</text>
+
+<text>
+	<id>781</id>
+	<name>Kus vlčího masa, které moc nechutná, jako většina masa dravců
+a protože se živilo nakaženými, může tě otrávit
+
+Jídlo +40
+Voda +10
+Zdraví -10
+50% šance na otravu po snědení
+</name>
+</text>
+
+<text>
+	<id>782</id>
+	<name>Kus medvědího masa, které moc nechutná, jako většina masa dravců
+a protože se živilo nakaženými, může tě otrávit
+
+Jídlo +30
+Voda +10
+Zdraví -10
+50% šance onemocnět po snědení
+50% šance na otravu po snědení
+
+Lze upéct na ohni
+</name>
+</text>
+
+<text>
+	<id>783</id>
+	<name>Kus medvědího masa, které moc nechutná, jako většina masa dravců
+a protože se živilo nakaženými, může tě otrávit
+
+Jídlo +60
+Voda +10
+Zdraví -10
+50% šance na otravu po snědení
+</name>
+</text>
+
+<text>
+	<id>784</id>
+	<name>Lze vyrobit: postel (potřeba dříví)</name>
+</text>
+
+<text>
+	<id>785</id>
+	<name>Poškození: 71-119/22-188
+Rozptyl: 12     Rychlost míření: 3
+Zpětný ráz: 10     Rozptyl za pohybu: 2
+Náboje: .308/ráže 12     Zásobník: 2/1
+
+Poškození: 38-63     Šance na kritický zásah: 25%
+Šance na blok: 25%     Interval útoku: 1.5 s
+
+Může kácet stromy
+Lze vložit do slotu jako předmět</name>
+</text>
+
+<text>
+	<id>786</id>
+	<name>Kosmetický předmět
+Sváteční dýňová hlava se slabým světlem uvnitř
+
+*Z halloweenského balíčku*</name>
+</text>
+
+<text>
+	<id>787</id>
+	<name>Kosmetický předmět
+„Spal to!“
+
+*Z halloweenského balíčku*</name>
+</text>
+
+<text>
+	<id>788</id>
+	<name>Lze dát na stan, aby byl slavnostnější
+Potřebuje k provozu generátor
+
+*Z vánočního balíčku*</name>
+</text>
+
+<text>
+	<id>789</id>
+	<name>Kompaktní samopal s výměnným zásobníkem
+Poškození: 18-30
+Rozptyl: 10
+Rychlost míření: 3
+Zpětný ráz: 2
+Rozptyl za pohybu: 0
+Kadence: 900 ran/min
+Náboje: 9x18
+Kapacita zásobníku: 20
+
+Lze vložit do slotu jako předmět</name>
+</text>
+
+<text>
+	<id>790</id>
+	<name>Rozptyl -3
+Šance na zásah do hlavy +25%
+Dosah míření +50%
+
+Pasuje na: AK-74, AN-94, AKM, Groza
+SVD, VSS, OSV-96</name>
+</text>
+
+<text>
+	<id>791</id>
+	<name>Ztlumí střelnou zbraň
+
+Pasuje na: SVD, SV-98, PKM</name>
+</text>
+
+<text>
+	<id>792</id>
+	<name>Ztlumí střelnou zbraň
+
+Pasuje na: FN-FAL, M14</name>
+</text>
+
+<text>
+	<id>793</id>
+	<name>Ignoruje postih za prohledávání mrtvol
+Teplo +3</name>
+</text>
+
+<text>
+	<id>794</id>
+	<name>Ignoruje postih za prohledávání mrtvol
+Teplo +2
+Šance na kritický úder zblízka +5%
+Šance na blok zblízka +5%</name>
+</text>
+
+<text>
+	<id>795</id>
+	<name>Teplo +2
+Rychlost pohybu +15%</name>
+</text>
+
+<text>
+	<id>796</id>
+	<name>Ignoruje zpomalení v bažině
+Teplo +2
+Rychlost pohybu +5%</name>
+</text>
+
+<text>
+	<id>797</id>
+	<name>Jídlo +15
+Voda +20
+</name>
+</text>
+
+<text>
+	<id>798</id>
+	<name>Jídlo +25
+Voda +10
+</name>
+</text>
+
+<text>
+	<id>799</id>
+	<name>Jídlo +0 až 40
+Voda +0 až 20
+Zdraví -0 až 20
+</name>
+</text>
+
+<text>
+	<id>800</id>
+	<name>Jídlo +15
+Voda +10
+</name>
+</text>
+
+<text>
+	<id>801</id>
+	<name>Poškození: 30-50
+Šance na kritický zásah: 25%
+Šance na blok: 10%
+Interval útoku: 0.8 s
+
+Lze stáhnout z kůže
+
+Dá střelné zbrani útoky a bloky zblízka
+Pasuje na: AKs-74u, AN-94, AK-74, AKM
+</name>
+</text>
+
+<text>
+	<id>802</id>
+	<name>Poškození: 30-50
+Šance na kritický zásah: 25%
+Šance na blok: 10%
+Interval útoku: 0.8 s
+
+Lze stáhnout z kůže
+
+Dá střelné zbrani útoky a bloky zblízka
+Pasuje na: M4, M16A2, L85, AUG, M249
+</name>
+</text>
+
+
+<text>
+	<id>803</id>
+	<name>Tajemný klíč; možná otevře dveře v nějaké nebezpečné oblasti
+
+Je to příběhový předmět a znovu se neobjeví</name>
+</text>
+
+<text>
+	<id>804</id>
+	<name>Přístupová karta ze zóny silné radiace; otevře zvláštní bránu bunkru na ostrově C
+
+Je to příběhový předmět a znovu se neobjeví</name>
+</text>
+
+
+<text>
+	<id>64</id>
+	<name>Rukojeť AK🔄Rukojeť na lištu  Tlumič 5.45🔄Tlumič 5.56
+Granátomet GP-25🔄Granátomet M203
+Granát 40 mm🔄Granát VOG
+Magpull🔄Bandalír  Puškohled ACOG🔄Puškohled PSO-1
+Čisticí souprava🔄Letlampa  Pipsi🔄Nota-Cola
+Puškohled 1PN51🔄Puškohled PVS-4
+Buben C-MAG (5.45)🔄Buben C-MAG (5.56)
+Buben 7.62x39🔄Buben ráže 12
+</name>
+</text>
+
+<text>
+	<id>65</id>
+	<name>Sloty +6
+Tato funkce uchová předměty uvnitř do další hry
+</name>
+</text>
+
+<text>
+	<id>66</id>
+	<name>Při umisťování zrušení křížkem X už předmět nevrátí – uloží se dovnitř
+</name>
+</text>
+
+<text>
+	<id>67</id>
+	<name>Seznam náhodných zásob se obnovuje denně v 0:00
+</name>
+</text>
+
+</list>

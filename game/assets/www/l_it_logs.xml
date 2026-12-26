@@ -1,0 +1,1153 @@
+<?xml version="1.0" ?>
+
+<list>
+
+<!--Player phrases-->
+
+<text>
+	<id>0</id>
+	<name></name>
+</text>
+
+<text>
+	<id>1</id>
+	<name>Non sanguino più.</name>
+</text>
+
+<text>
+	<id>2</id>
+	<name>Mi sento bene.</name>
+</text>
+
+<text>
+	<id>3</id>
+	<name>Sento il sangue gocciolare.</name>
+</text>
+
+<text>
+	<id>4</id>
+	<name>Sto congelando.</name>
+</text>
+
+<text>
+	<id>5</id>
+	<name>Sto morendo di fame.</name>
+</text>
+
+<text>
+	<id>6</id>
+	<name>Sto morendo di sete.</name>
+</text>
+
+<text>
+	<id>7</id>
+	<name>Ho trovato qualcosa in questo portabagagli.</name>
+</text>
+
+<text>
+	<id>8</id>
+	<name>Non c'è niente in questo portabagagli.</name>
+</text>
+
+<!--Player phrase: when no ammo for reloading-->
+<text>
+	<id>9</id>
+	<name>Munizioni terminate.</name>
+</text>
+<!--Player phrase: when ranged weapon is empited-->
+<text>
+	<id>10</id>
+	<name>Caricatore vuoto.</name>
+</text>
+
+<text>
+	<id>11</id>
+	<name>Arma rovinata!</name>
+</text>
+
+<text>
+	<id>12</id>
+	<name>Non c'è acqua in questa pompa.</name>
+</text>
+
+<text>
+	<id>13</id>
+	<name>Non voglio bere.</name>
+</text>
+
+<text>
+	<id>14</id>
+	<name>Ho mangiato una bistecca cruda.</name>
+</text>
+
+<text>
+	<id>15</id>
+	<name>Ho bisogno di una pompa d'acqua.</name>
+</text>
+
+<text>
+	<id>16</id>
+	<name>L'ho riempita con una pompa d'acqua.</name>
+</text>
+
+<text>
+	<id>17</id>
+	<name>Ho mangiato </name>
+</text>
+
+<text>
+	<id>18</id>
+	<name>Ho bevuto </name>
+</text>
+
+<text>
+	<id>19</id>
+	<name>Ho usato </name>
+</text>
+
+<text>
+	<id>32</id>
+	<name>Arma completamente carica.</name>
+</text>
+
+<text>
+	<id>33</id>
+	<name>Munizioni caricate.</name>
+</text>
+
+<!--Player phrase: when trying to load wrong ammo-->
+<text>
+	<id>34</id>
+	<name>Non sono quelle giuste.</name>
+</text>
+
+<text>
+	<id>35</id>
+	<name>Ho fermato l'emorragia.</name>
+</text>
+
+<text>
+	<id>36</id>
+	<name>Non sanguino.</name>
+</text>
+
+<text>
+	<id>37</id>
+	<name>Trasfusione di sangue completata.</name>
+</text>
+
+<!--Player phrase: when trying to load battery to nvg/headlamp-->
+<text>
+	<id>38</id>
+	<name>Batteria installata.</name>
+</text>
+
+<text>
+	<id>39</id>
+	<name>Ho bisogno di una lampada frontale o di un visore notturno.</name>
+</text>
+
+<text>
+	<id>40</id>
+	<name>Ho bisogno di un kit per falò sul terreno da accendere.</name>
+</text>
+
+<text>
+	<id>41</id>
+	<name>Ho bevuto whisky.</name>
+</text>
+
+<text>
+	<id>42</id>
+	<name>Trasfusione salina completata.</name>
+</text>
+
+<text>
+	<id>43</id>
+	<name>Ho preso le vitamine.</name>
+</text>
+
+<text>
+	<id>44</id>
+	<name>Arma rovinata.</name>
+</text>
+
+<text>
+	<id>45</id>
+	<name>Arma pulita.</name>
+</text>
+
+<text>
+	<id>46</id>
+	<name>Ho preso la tetraciclina.</name>
+</text>
+
+<text>
+	<id>47</id>
+	<name>Serbatoio pieno.</name>
+</text>
+
+<text>
+	<id>48</id>
+	<name>Ho bisogno di un veicolo da guidare.</name>
+</text>
+
+<text>
+	<id>49</id>
+	<name>Bottiglia vuota.</name>
+</text>
+
+<text>
+	<id>50</id>
+	<name>Ho bevuto dalla bottiglia d'acqua.</name>
+</text>
+
+<text>
+	<id>51</id>
+	<name>Borraccia vuota.</name>
+</text>
+
+<text>
+	<id>52</id>
+	<name>Ho bevuto dalla borraccia.</name>
+</text>
+
+<text>
+	<id>53</id>
+	<name>Mina posizionata.</name>
+</text>
+
+<text>
+	<id>54</id>
+	<name>Trappola per orsi posizionata.</name>
+</text>
+
+<text>
+	<id>55</id>
+	<name>Veicolo riparato.</name>
+</text>
+
+<text>
+	<id>56</id>
+	<name>Ho cotto una bistecca.</name>
+</text>
+
+<text>
+	<id>57</id>
+	<name>Ho bisogno di un falò acceso.</name>
+</text>
+
+<text>
+	<id>58</id>
+	<name>Ho mangiato carne cotta.</name>
+</text>
+
+<text>
+	<id>59</id>
+	<name>Ho bevuto una Nuko Cola. Alla grande!</name>
+</text>
+
+<text>
+	<id>60</id>
+	<name>Preda scuoiata.</name>
+</text>
+
+<text>
+	<id>61</id>
+	<name>Non c'è niente da scuoiare.</name>
+</text>
+
+<text>
+	<id>62</id>
+	<name>Non ci sono slot liberi.</name>
+</text>
+
+<text>
+	<id>63</id>
+	<name>Coltello rovinato.</name>
+</text>
+
+<text>
+	<id>64</id>
+	<name>Ho bisogno di più ramoscelli.</name>
+</text>
+
+<text>
+	<id>65</id>
+	<name>Lampada frontale rovinata.</name>
+</text>
+
+<text>
+	<id>66</id>
+	<name>Visore notturno rovinato.</name>
+</text>
+
+<text>
+	<id>67</id>
+	<name>Ho bevuto Kvas.</name>
+</text>
+
+<text>
+	<id>68</id>
+	<name>Richiede un piccone, un forcone o una pala.</name>
+</text>
+
+<text>
+	<id>69</id>
+	<name>Impossibile piantare qui.</name>
+</text>
+
+<text>
+	<id>70</id>
+	<name>Piantato.</name>
+</text>
+
+<text>
+	<id>71</id>
+	<name>Posizionato.</name>
+</text>
+
+<text>
+	<id>72</id>
+	<name>Ho bisogno di un coltello per scuoiare la preda.</name>
+</text>
+
+<!-- When trying to switch to firearm and you dont have any  -->
+<text>
+	<id>73</id>
+	<name>Non ho armi a distanza.</name>
+</text>
+
+<text>
+	<id>74</id>
+	<name>Tocca dove vuoi lanciare il razzo illuminante.</name>
+</text>
+
+<text>
+	<id>75</id>
+	<name>Tocca dove vuoi lanciare la granata.</name>
+</text>
+
+<text>
+	<id>76</id>
+	<name>Già piena.</name>
+</text>
+
+<text>
+	<id>77</id>
+	<name>Ho bevuto dalla pompa d'acqua.</name>
+</text>
+
+<text>
+	<id>78</id>
+	<name>Voglio mangiare qualcosa.</name>
+</text>
+
+<text>
+	<id>79</id>
+	<name>Voglio bere qualcosa.</name>
+</text>
+
+<text>
+	<id>80</id>
+	<name>Fa freddo.</name>
+</text>
+
+<text>
+	<id>81</id>
+	<name>Mi sto raffreddando.</name>
+</text>
+
+<text>
+	<id>82</id>
+	<name>Mi sto riscaldando.</name>
+</text>
+
+<text>
+	<id>83</id>
+	<name>Ho bisogno di più ricarica della batteria.</name>
+</text>
+
+<text>
+	<id>84</id>
+	<name>Sembra che non ci siano schianti militari nelle vicinanze.</name>
+</text>
+
+<text>
+	<id>85</id>
+	<name>Sembra che ci sia un sito di schianto militare nelle vicinanze.</name>
+</text>
+
+<!-- Friend bots phrase: on health lower than 50%  -->
+<text>
+	<id>100</id>
+	<name>Dannazione, sono gravemente ferito.</name>
+</text>
+
+<!-- Friend bots phrases: when player get into house, bot starts patroling entrance  -->
+<text>
+	<id>101</id>
+	<name>Ok, sono in allerta.</name>
+</text>
+
+<text>
+	<id>102</id>
+	<name>Ti copro mentre vai a saccheggiare.</name>
+</text>
+
+<!-- Friend bots phrase: when player gets on firing line -->
+<text>
+	<id>103</id>
+	<name>Stai bloccando il bersaglio!</name>
+</text>
+
+<!-- Friend bots phrase: on health lower than 50%  -->
+<text>
+	<id>104</id>
+	<name>Ehi! Formiamo una squadra!</name>
+</text>
+
+<!-- Enemy Melee bot phrases on getting hit from firearm-->
+<text>
+	<id>105</id>
+	<name>Non è giusto!</name>
+</text>
+
+<text>
+	<id>106</id>
+	<name>Dannazione, ha un'arma!</name>
+</text>
+
+<text>
+	<id>107</id>
+	<name>Porca miseria!</name>
+</text>
+
+<!-- Enemy Bot with firearm when spots player -->
+<text>
+	<id>108</id>
+	<name>Vieni qui!</name>
+</text>
+
+<text>
+	<id>109</id>
+	<name>Prendi questo!</name>
+</text>
+
+<text>
+	<id>110</id>
+	<name>Ti vedo!</name>
+</text>
+
+<text>
+	<id>111</id>
+	<name>Vieni qui!</name>
+</text>
+
+<text>
+	<id>112</id>
+	<name>È qui!</name>
+</text>
+
+<!-- Additional player phrases -->
+
+<text>
+	<id>125</id>
+	<name>Vengo in pace.</name>
+</text>
+
+<text>
+	<id>126</id>
+	<name>Bene.</name>
+</text>
+
+<text>
+	<id>127</id>
+	<name>Grazie per averci riparato la barca.</name>
+</text>
+
+<!-- Update 1.2.0 addings -->
+
+<text>
+	<id>86</id>
+	<name>Questo fucile non può essere tagliato.</name>
+</text>
+
+<text>
+	<id>87</id>
+	<name>Questa porta è completamente rotta.</name>
+</text>
+
+<text>
+	<id>88</id>
+	<name>C'è gas qui! Ho bisogno di una maschera antigas!</name>
+</text>
+
+<!-- Update 1.3.0 addings -->
+
+<text>
+	<id>89</id>
+	<name>Ho bisogno di un veicolo guidabile per farlo.</name>
+</text>
+
+<text>
+	<id>90</id>
+	<name>Non posso farlo da dentro la macchina.</name>
+</text>
+
+<text>
+	<id>91</id>
+	<name>Questo veicolo è già in buone condizioni.</name>
+</text>
+
+<text>
+	<id>92</id>
+	<name>Questo veicolo è stato già rifornito di benzina.</name>
+</text>
+
+<!-- 任务 -->
+
+<text>
+	<id>131</id>
+	<name>Al momento non ho incarichi per te.</name>
+</text>
+
+<text>
+	<id>132</id>
+	<name>Ho bisogno di un lago o di un mare per farlo.</name>
+</text>
+
+<text>
+	<id>133</id>
+	<name>Non vedo nessun pesce nelle vicinanze.</name>
+</text>
+
+<text>
+	<id>135</id>
+	<name>Non mi sento male.</name>
+</text>
+
+<text>
+	<id>136</id>
+	<name>Grazie ancora per il tuo aiuto. Ce ne andiamo presto.</name>
+</text>
+
+<text>
+	<id>137</id>
+	<name>C'è una nota contenente delle informazioni riguardo ad alcuni posti sulla mappa.</name>
+</text>
+
+<text>
+	<id>138</id>
+	<name>Grazie! La tua ricompensa è indicata sulla mappa.</name>
+</text>
+
+<text>
+	<id>140</id>
+	<name>Preso!</name>
+</text>
+
+<text>
+	<id>141</id>
+	<name>Dannazione, mi è sfuggito.</name>
+</text>
+
+<!-- 1.7 -->
+
+<text>
+	<id>142</id>
+	<name>Questo oggetto non può essere montato.</name>
+</text>
+
+<text>
+	<id>143</id>
+	<name>Non ho armi su cui passare.</name>
+</text>
+
+<text>
+	<id>144</id>
+	<name>Non posso più adattarmi.</name>
+</text>
+
+<text>
+	<id>145</id>
+	<name>Non ho questo equipaggiamento.</name>
+</text>
+
+<text>
+	<id>146</id>
+	<name>Senza carburante.</name>
+</text>
+
+<text>
+	<id>147</id>
+	<name>In conflitto con l'elmetto attuale.</name>
+</text>
+
+<text>
+	<id>148</id>
+	<name>La tanica è vuota.</name>
+</text>
+
+<text>
+	<id>149</id>
+	<name>Qui vicino non c'è niente da rifornire.</name>
+</text>
+
+<text>
+	<id>150</id>
+	<name>Mi serve un distributore che abbia ancora carburante.</name>
+</text>
+
+<text>
+	<id>151</id>
+	<name>La stazione di servizio è senza carburante.</name>
+</text>
+
+<text>
+	<id>152</id>
+	<name>Il generatore è senza carburante.</name>
+</text>
+
+<text>
+	<id>153</id>
+	<name>Armi, equipaggiamento e veicoli non si rompono.</name>
+</text>
+
+<text>
+	<id>154</id>
+	<name>Devo essere vicino a un lago per filtrare l'acqua.</name>
+</text>
+
+<text>
+	<id>155</id>
+	<name>Ho filtrato un po' d'acqua del lago.</name>
+</text>
+
+<text>
+	<id>156</id>
+	<name>Tocca dove lanciare il C4.</name>
+</text>
+
+<text>
+	<id>157</id>
+	<name>Sono ferito e la ferita continua a sanguinare.</name>
+</text>
+
+<text>
+	<id>158</id>
+	<name>Non ho ancora un cane.</name>
+</text>
+
+<text>
+	<id>159</id>
+	<name>Dopo la morte, rinasci sulla costa occidentale.</name>
+</text>
+
+<text>
+	<id>160</id>
+	<name>Impermeabile </name>
+</text>
+
+<text>
+	<id>161</id>
+	<name>Protegge dal contatto chimico</name>
+</text>
+
+<text>
+	<id>162</id>
+	<name>Ignora la penalità di saccheggio </name>
+</text>
+
+<text>
+	<id>163</id>
+	<name>Ignora l'acido a terra</name>
+</text>
+
+<text>
+	<id>164</id>
+	<name>Qui vicino non c'è niente da convertire.</name>
+</text>
+
+<text>
+	<id>165</id>
+	<name>Ce l'ha già.</name>
+</text>
+
+<text>
+	<id>166</id>
+	<name>Sono fradicio; velocità e calore calano.</name>
+</text>
+
+<text>
+	<id>167</id>
+	<name>sono fradicio...</name>
+</text>
+
+<text>
+	<id>168</id>
+	<name>Sono malato; sto male e ho più sete e più fame.</name>
+</text>
+
+<text>
+	<id>169</id>
+	<name>Ho scoperto qualcosa sulla prossima isola.</name>
+</text>
+
+<text>
+	<id>170</id>
+	<name>Protegge dalle radiazioni </name>
+</text>
+
+<text>
+	<id>171</id>
+	<name>L'aria qui è molto tossica; farei meglio ad avere una maschera antigas.</name>
+</text>
+
+<text>
+	<id>172</id>
+	<name>Nel veicolo non c'è più posto.</name>
+</text>
+
+<text>
+	<id>173</id>
+	<name>Qui le radiazioni sono forti; mi servirebbe almeno una tuta protettiva di livello B.</name>
+</text>
+
+<text>
+	<id>174</id>
+	<name>Non posso agganciarne altri.</name>
+</text>
+
+<text>
+	<id>175</id>
+	<name>Il mio karma non è abbastanza alto.</name>
+</text>
+
+<text>
+	<id>176</id>
+	<name>Impilamento infinito degli oggetti</name>
+</text>
+
+<text>
+	<id>177</id>
+	<name>Dovrei riuscire ad attraversare con questa barca, ma prima serve carburante.</name>
+</text>
+
+<text>
+	<id>178</id>
+	<name>La maschera antigas non è attrezzata.</name>
+</text>
+
+<text>
+	<id>179</id>
+	<name>Non posso farlo.</name>
+</text>
+
+<text>
+	<id>180</id>
+	<name>Servono almeno 200 XP per aprirlo.</name>
+</text>
+
+<text>
+	<id>181</id>
+	<name>La durata è al massimo.</name>
+</text>
+
+<text>
+	<id>182</id>
+	<name>Barre della salute delle creature nascoste, molti più infetti</name>
+</text>
+
+<text>
+	<id>183</id>
+	<name>I morti meritano rispetto.</name>
+</text>
+
+<text>
+	<id>184</id>
+	<name>Non mi sento bene.</name>
+</text>
+
+<text>
+	<id>185</id>
+	<name>Non ce la farò...</name>
+</text>
+
+<text>
+	<id>186</id>
+	<name>Non c'è nessuna arma da fuoco da riporre.</name>
+</text>
+
+<text>
+	<id>187</id>
+	<name>Sangue max +50%, cibo e acqua max ×2</name>
+</text>
+
+<text>
+	<id>188</id>
+	<name>Non posso indossare altro.</name>
+</text>
+
+<text>
+	<id>189</id>
+	<name>Sono avvelenato; sto male e peggioro.</name>
+</text>
+
+<text>
+	<id>190</id>
+	<name>Copricapo indossato sopra</name>
+</text>
+
+<text>
+	<id>191</id>
+	<name>Copricapo indossato sotto</name>
+</text>
+
+<text>
+	<id>192</id>
+	<name>Moltiplicatore attuale di salute e danni degli infetti: </name>
+</text>
+
+<text>
+	<id>193</id>
+	<name>Il mio corpo è paralizzato.</name>
+</text>
+
+<text>
+	<id>194</id>
+	<name>Mi serve un cadavere per farlo.</name>
+</text>
+
+<text>
+	<id>195</id>
+	<name>Questa bombola di gas è piena.</name>
+</text>
+
+<text>
+	<id>196</id>
+	<name>Non c'è nessun cane vicino a me.</name>
+</text>
+
+<text>
+	<id>197</id>
+	<name>Qui non si possono posare pile di oggetti.</name>
+</text>
+
+<text>
+	<id>198</id>
+	<name>Il serbatoio di questo generatore è già pieno.</name>
+</text>
+
+<text>
+	<id>199</id>
+	<name>Corri!</name>
+</text>
+
+<text>
+	<id>200</id>
+	<name>Non si può usare ora.</name>
+</text>
+
+<text>
+	<id>201</id>
+	<name>Prossima luna di sangue tra </name>
+</text>
+
+<text>
+	<id>202</id>
+	<name>Gli NPC con armi automatiche sparano senza sosta</name>
+</text>
+
+<text>
+	<id>203</id>
+	<name>Questo veicolo non può essere ulteriormente rinforzato.</name>
+</text>
+
+<text>
+	<id>204</id>
+	<name>Una nuova isola!</name>
+</text>
+
+<text>
+	<id>205</id>
+	<name>Non ci vedo bene!</name>
+</text>
+
+<text>
+	<id>206</id>
+	<name>Mi serve una lamiera.</name>
+</text>
+
+<text>
+	<id>207</id>
+	<name>Mi serve il compagno vicino.</name>
+</text>
+
+<text>
+	<id>208</id>
+	<name>Il passato è passato, ora è ora!</name>
+</text>
+
+<text>
+	<id>209</id>
+	<name>E tu chi sei? Un randagio.</name>
+</text>
+
+<text>
+	<id>210</id>
+	<name>Modalità automatica attivata.</name>
+</text>
+
+<text>
+	<id>211</id>
+	<name>Modalità semiautomatica attivata.</name>
+</text>
+
+<text>
+	<id>212</id>
+	<name>Qui vicino non c'è niente da raccogliere.</name>
+</text>
+
+<text>
+	<id>213</id>
+	<name>Carica completa.</name>
+</text>
+
+<text>
+	<id>214</id>
+	<name>Pieno fatto.</name>
+</text>
+
+<text>
+	<id>215</id>
+	<name>Non c'è niente da smantellare nelle vicinanze.</name>
+</text>
+
+<text>
+	<id>216</id>
+	<name>Ignifugo </name>
+</text>
+
+<text>
+	<id>217</id>
+	<name>La barca è senza carburante.</name>
+</text>
+
+<text>
+	<id>218</id>
+	<name>Il serbatoio del carburante della barca è pieno.</name>
+</text>
+
+<text>
+	<id>219</id>
+	<name>Durabilità troppo bassa.</name>
+</text>
+
+<text>
+	<id>220</id>
+	<name>Mi servono 3 stracci.</name>
+</text>
+
+<text>
+	<id>221</id>
+	<name> giorno/i.</name>
+</text>
+
+<text>
+	<id>222</id>
+	<name>C'è la luna di sangue.</name>
+</text>
+
+<text>
+	<id>223</id>
+	<name>Bipiede aperto.</name>
+</text>
+
+<text>
+	<id>224</id>
+	<name>Ho qualcosa in mano, non posso farlo.</name>
+</text>
+
+<text>
+	<id>225</id>
+	<name>Non ho questa attrezzatura con me.</name>
+</text>
+
+<text>
+	<id>226</id>
+	<name>Qui si possono riporre solo coltelli, fiammiferi, accendini, razzi e borracce.</name>
+</text>
+
+<text>
+	<id>227</id>
+	<name>Qui si possono riporre solo forniture mediche e medicinali.</name>
+</text>
+
+<text>
+	<id>228</id>
+	<name>Qui si possono riporre solo nastro adesivo, colla epossidica e kit da cucito.</name>
+</text>
+
+<text>
+	<id>229</id>
+	<name>Mi manca una batteria abbastanza carica.</name>
+</text>
+
+<text>
+	<id>230</id>
+	<name>Ho trovato la posizione di un bunker.</name>
+</text>
+
+<text>
+	<id>231</id>
+	<name>Sembra che questo cancello non abbia corrente; devo avviare gli impianti elettrici qui intorno.</name>
+</text>
+
+<text>
+	<id>232</id>
+	<name>Mi serve un generatore funzionante.</name>
+</text>
+
+<text>
+	<id>233</id>
+	<name>Questa batteria è completamente carica.</name>
+</text>
+
+<text>
+	<id>234</id>
+	<name>Sono entrato in una zona contaminata.</name>
+</text>
+
+<text>
+	<id>235</id>
+	<name>Sono entrato in una zona radioattiva.</name>
+</text>
+
+<text>
+	<id>236</id>
+	<name>Mi servono un falò e una padella in mano.</name>
+</text>
+
+<text>
+	<id>237</id>
+	<name>Ho fritto un uovo.</name>
+</text>
+
+<text>
+	<id>238</id>
+	<name>Ho cucinato carne con peperoni.</name>
+</text>
+
+<text>
+	<id>239</id>
+	<name>Ho cucinato la shakshuka.</name>
+</text>
+
+<text>
+	<id>240</id>
+	<name>Tocca per cambiare. Con lo zaino aperto tieni premuto per togliere; con lo zaino chiuso per lanciare.</name>
+</text>
+
+<text>
+	<id>241</id>
+	<name>Stanotte è pericoloso, non riesco a dormire.</name>
+</text>
+
+<text>
+	<id>242</id>
+	<name>Importo residuo: </name>
+</text>
+
+<text>
+	<id>243</id>
+	<name>Ho sonno; velocità e corpo a corpo calano.</name>
+</text>
+
+<text>
+	<id>244</id>
+	<name>In questo slot mancano i guanti protettivi.</name>
+</text>
+
+<text>
+	<id>245</id>
+	<name>In questo slot mancano gli stivali protettivi.</name>
+</text>
+
+<text>
+	<id>246</id>
+	<name>Nessun oggetto del genere nelle vicinanze.</name>
+</text>
+
+<text>
+	<id>247</id>
+	<name>Mi servono </name>
+</text>
+
+<text>
+	<id>248</id>
+	<name> XP</name>
+</text>
+
+<text>
+	<id>249</id>
+	<name>Nessuna creatura del genere nelle vicinanze.</name>
+</text>
+
+<text>
+	<id>250</id>
+	<name>Salvato nella modalità costruzione.</name>
+</text>
+
+<text>
+	<id>251</id>
+	<name>Manca lo zaino del carburante.</name>
+</text>
+
+<text>
+	<id>252</id>
+	<name>Il serbatoio del carburante è pieno.</name>
+</text>
+
+<text>
+	<id>253</id>
+	<name>Ho bisogno di stare vicino ad una tenda.</name>
+</text>
+
+<text>
+	<id>254</id>
+	<name>Forse dovrei tornare qui di notte.</name>
+</text>
+
+<text>
+	<id>255</id>
+	<name>Quest'arma è scarica.</name>
+</text>
+
+<text>
+	<id>256</id>
+	<name>Non posso scendere dal veicolo in acqua.</name>
+</text>
+
+<text>
+	<id>257</id>
+	<name>Sta piovendo acido; farei meglio a proteggermi dalla pioggia.</name>
+</text>
+
+<text>
+	<id>258</id>
+	<name>Mi serve la chiave della cabina del capitano.</name>
+</text>
+
+<text>
+	<id>259</id>
+	<name>Questa moto sembra rotta; forse posso ripararla.</name>
+</text>
+
+<text>
+	<id>260</id>
+	<name>Sono entrato in una zona ad alta radioattività.</name>
+</text>
+
+
+</list>

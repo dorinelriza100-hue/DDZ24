@@ -1,0 +1,4943 @@
+<?xml version="1.0" ?>
+
+<list>
+<!-- Inventory items-->
+<text>
+	<id>0</id>
+	<name>
+</name>
+</text>
+
+<text>
+	<id>1</id>
+	<name>Cibo +30
+Acqua +5
+</name>
+</text>
+
+<text>
+	<id>2</id>
+	<name>Cibo +20
+</name>
+</text>
+
+<text>
+	<id>3</id>
+	<name>Cibo +35
+</name>
+</text>
+
+<text>
+	<id>4</id>
+	<name>Cibo +65
+</name>
+</text>
+
+<text>
+	<id>5</id>
+	<name>Cibo +15
+Acqua +5
+Pila max: 3
+
+Si può piantare
+
+Si può cucinare: shakshuka (serve uovo + falò + padella)
+</name>
+</text>
+
+<text>
+	<id>6</id>
+	<name>Cibo +15
+Acqua +5
+Pila max: 3
+</name>
+</text>
+
+<text>
+	<id>7</id>
+	<name>Cibo +15
+Acqua +5
+Pila max: 3
+</name>
+</text>
+
+<text>
+	<id>8</id>
+	<name>Acqua +30
+</name>
+</text>
+
+<text>
+	<id>9</id>
+	<name>Acqua +30
+</name>
+</text>
+
+<text>
+	<id>10</id>
+	<name>Acqua +50
+</name>
+</text>
+
+<text>
+	<id>11</id>
+	<name>Per: M4, M16A2, L85, AUG
+FAMAS, Mini-14, M249
+Pila max: 50
+</name>
+</text>
+
+<text>
+	<id>12</id>
+	<name>Per: FNX, Colt 1911, UMP-45
+Vector, Mini-UZI
+Pila max: 60
+</name>
+</text>
+
+<text>
+	<id>13</id>
+	<name>Per: Mosin Nagant, Mosin a canna mozza
+SVD, SV-98, PKM
+Pila max: 40
+</name>
+</text>
+
+<text>
+	<id>14</id>
+	<name>Per: SKS, AKM, RPK
+Pila max: 50
+</name>
+</text>
+
+<text>
+	<id>15</id>
+	<name>Per: AKs-74u, AK-74, AN-94
+Pila max: 50
+</name>
+</text>
+
+<text>
+	<id>16</id>
+	<name>Per: Magnum, Desert Eagle
+Rossi M92 a canna mozza, Rossi M92
+Pila max: 50
+</name>
+</text>
+
+<text>
+	<id>17</id>
+	<name>Per: IZh-43, IZh-43 a canne mozze
+Remington, Saiga-12K
+Pila max: 30
+</name>
+</text>
+
+<text>
+	<id>18</id>
+	<name>Ferma l'emorragia
+Tempo di utilizzo: 2 s
+Pila max: 3
+</name>
+</text>
+
+<text>
+	<id>19</id>
+	<name>Sangue +50
+Salute +50
+Tempo di utilizzo: 6 s
+</name>
+</text>
+
+<text>
+	<id>20</id>
+	<name>Fa luce e attira gli infetti vicini
+Durata della luce: 90 s
+
+Si può creare: molotov (serve whisky)
+</name>
+</text>
+
+<text>
+	<id>21</id>
+	<name>Esplode dopo essere stato lanciato
+</name>
+</text>
+
+<text>
+	<id>22</id>
+	<name>Per oggetti che hanno bisogno di energia
+</name>
+</text>
+
+<text>
+	<id>23</id>
+	<name>Una volta posizionato si accende tre volte con i fiammiferi, 3 minuti ogni volta
+</name>
+</text>
+
+<text>
+	<id>24</id>
+	<name>Accende un kit per falò o una sigaretta
+</name>
+</text>
+
+<text>
+	<id>25</id>
+	<name>Ricorda: l'alcol fa male, bevi con moderazione
+
+Acqua +20
+Temperatura +40
+
+Si può creare: molotov (serve un razzo)
+</name>
+</text>
+
+<text>
+	<id>26</id>
+	<name>Ferma l'emorragia
+Tempo di utilizzo: 5 s
+Pila max: 3
+
+Si può creare: kit per falò (serve legna), torcia (servono bastoni)
+</name>
+</text>
+
+<text>
+	<id>27</id>
+	<name>Cibo +15
+Acqua +15
+Pila max: 5
+</name>
+</text>
+
+<text>
+	<id>28</id>
+	<name>Sangue +25
+Salute +25
+Tempo di utilizzo: 6 s
+</name>
+</text>
+
+<text>
+	<id>29</id>
+	<name>Salute +10
+Effetto: rigenerazione del sangue raddoppiata
+Durata: 60 s
+Pila max: 3
+</name>
+</text>
+
+<text>
+	<id>30</id>
+	<name>Acqua +30
+</name>
+</text>
+
+<text>
+	<id>31</id>
+	<name>Cibo +20
+Acqua +20
+
+Si può piantare
+</name>
+</text>
+
+<text>
+	<id>32</id>
+	<name>Cibo +20
+Acqua +5
+Pila max: 3
+
+Si può piantare
+
+Si può cucinare: carne con peperoni (serve bistecca cruda/coniglio crudo/pollo crudo + falò + padella)
+</name>
+</text>
+
+<text>
+	<id>33</id>
+	<name>Cibo +15
+Acqua +15
+Pila max: 3
+</name>
+</text>
+
+<text>
+	<id>34</id>
+	<name>Temperatura +25
+</name>
+</text>
+
+<text>
+	<id>35</id>
+	<name>Ripara 50% di condizione su vestiti e alcuni cappelli
+</name>
+</text>
+
+<text>
+	<id>36</id>
+	<name>Ripristina 25% di condizione su un'arma da fuoco
+</name>
+</text>
+
+<text>
+	<id>37</id>
+	<name>Si può creare: canna da pesca (serve corda), arco (serve corda)
+</name>
+</text>
+
+<text>
+	<id>38</id>
+	<name>Pila max: 5
+	
+Si può creare: kit per falò (serve legna), frecce artigianali (serve un coltello)
+zaino improvvisato (serve borsa improvvisata), barricata di legno (serve legna)
+torcia (servono stracci)
+</name>
+</text>
+
+<text>
+	<id>39</id>
+	<name>Ripara 15% di condizione sui vestiti
+	
+Si può creare: silenziatore improvvisato (serve una bottiglia d'acqua)
+</name>
+</text>
+
+<text>
+	<id>40</id>
+	<name>Puoi infilare una gallina o un maiale nel sacco e portarlo via
+	
+Si può creare: borsa improvvisata (serve corda), telo (servono sacchi di iuta)
+</name>
+</text>
+
+<text>
+	<id>41</id>
+	<name>Si porta in vita e permette di tenere un'arma da mischia in più
+	
+Si può creare: borsa improvvisata (serve un sacco di iuta), arco (serve un bastone di frassino)
+canna da pesca (serve un bastone di frassino)
+</name>
+</text>
+
+<text>
+	<id>42</id>
+	<name>Danno: 15-25
+Prob. di critico: 15%
+Prob. di parata: 5%
+Intervallo d'attacco: 0.8 s
+
+Si può scuoiare
+</name>
+</text>
+
+<text>
+	<id>43</id>
+	<name>Danno: 16-26
+Prob. di critico: 20%
+Prob. di parata: 5%
+Intervallo d'attacco: 0.8 s
+
+Si può scuoiare
+</name>
+</text>
+
+<text>
+	<id>44</id>
+	<name>Danno: 14-24
+Prob. di critico: 10%
+Prob. di parata: 5%
+Intervallo d'attacco: 0.8 s
+
+Si può scuoiare
+</name>
+</text>
+
+<text>
+	<id>45</id>
+	<name>Salute -10
+Effetto: rigenerazione rapida del sangue per un po', velocità di movimento +20%
+Durata: 20 s (alla fine il sangue scende a 10)
+Pila max: 3
+</name>
+</text>
+
+<text>
+	<id>46</id>
+	<name>Salute +10
+Effetto: cura malattia e avvelenamento e ne protegge per un po'
+Durata: 60 s
+Pila max: 3
+</name>
+</text>
+
+<text>
+	<id>47</id>
+	<name>Si può usare 5 volte
+Si può piantare
+</name>
+</text>
+
+<text>
+	<id>48</id>
+	<name>Si può usare 5 volte
+Si può piantare
+</name>
+</text>
+
+<text>
+	<id>49</id>
+	<name>XP +50
+
+Si può creare: kit per falò (serve legna)
+</name>
+</text>
+
+<text>
+	<id>50</id>
+	<name>Si può creare: kit per falò (servono bastoni ×3/stracci ×3/giornali), barricata di legno (servono bastoni ×5)
+nascondiglio (serve un telo), recinzione in lamiera (serve una lamiera), letto (serve pelle di cervo/d'orso)
+mangiatoia (serve un seghetto)
+</name>
+</text>
+
+<text>
+	<id>51</id>
+	<name>75% di probabilità di rompersi dopo l'uso
+Si carica in: arco, balestra
+Danno: 37-63
+Pila max: 10
+</name>
+</text>
+
+<text>
+	<id>52</id>
+	<name>Non si rompe mai
+Si carica in: arco, balestra
+Danno: 56-94
+Pila max: 10
+</name>
+</text>
+
+<text>
+	<id>53</id>
+	<name>Rifornisce veicoli, motoseghe e generatori
+</name>
+</text>
+
+<text>
+	<id>54</id>
+	<name>Acqua +12
+Ogni uso consuma 25% della capacità
+
+Si può riempire a una pompa dell'acqua
+Lasciala a terra quando piove per raccogliere l'acqua piovana
+
+Si può creare: silenziatore improvvisato (serve nastro adesivo)
+</name>
+</text>
+
+<text>
+	<id>55</id>
+	<name>Acqua +25
+Ogni uso consuma 25% della capacità
+
+Si può riempire a una pompa dell'acqua
+</name>
+</text>
+
+<text>
+	<id>56</id>
+	<name>Esplode se attivato da chiunque tranne te e i tuoi compagni
+</name>
+</text>
+
+<text>
+	<id>57</id>
+	<name>Infligge 200 danni se attivato da chiunque tranne te e i tuoi compagni
+
+Riutilizzabile
+</name>
+</text>
+
+<text>
+	<id>58</id>
+	<name>Per: Sporter 22, MK II
+Pila max: 80
+</name>
+</text>
+
+<text>
+	<id>59</id>
+	<name>Ripara 25% di durabilità di un veicolo
+</name>
+</text>
+
+<text>
+	<id>60</id>
+	<name>Cibo +25
+Acqua +10
+50% di probabilità di ammalarsi dopo averlo mangiato
+
+Si può cuocere sul fuoco
+
+Si può cucinare: carne con peperoni (serve peperone + falò + padella)
+</name>
+</text>
+
+<text>
+	<id>61</id>
+	<name>Cibo +50
+Acqua +10
+Sangue +15
+</name>
+</text>
+
+<text>
+	<id>62</id>
+	<name>Acqua +100
+XP +200
+Rigenerazione del sangue raddoppiata per 60 s
+</name>
+</text>
+
+<text>
+	<id>63</id>
+	<name>Acqua +20
+Velocità di movimento +15% per 20 s
+</name>
+</text>
+
+<text>
+	<id>68</id>
+	<name>Si può usare 5 volte
+Si può piantare
+</name>
+</text>
+
+<text>
+	<id>69</id>
+	<name>Per: Glock, MP5, MAC-10
+Pila max: 60
+</name>
+</text>
+
+<text>
+	<id>70</id>
+	<name>Una volta posizionato ferisce leggermente le creature che si avvicinano e le rallenta per 2 s
+
+Si può creare: mazza spinata (serve una mazza da baseball)
+</name>
+</text>
+
+<text>
+	<id>71</id>
+	<name>Cibo +25
+Acqua +10
+50% di probabilità di ammalarsi dopo averlo mangiato
+
+Si può cuocere sul fuoco
+
+Si può cucinare: carne con peperoni (serve peperone + falò + padella)
+</name>
+</text>
+
+<text>
+	<id>72</id>
+	<name>Cibo +35
+Acqua +10
+Sangue +30
+</name>
+</text>
+
+<text>
+	<id>73</id>
+	<name>Cibo +10
+Acqua +10
+Rigenerazione del sangue più rapida per 30 s
+Pila max: 5
+</name>
+</text>
+
+<text>
+	<id>74</id>
+	<name>Cibo +10
+Acqua +20
+Pila max: 5
+</name>
+</text>
+
+<text>
+	<id>75</id>
+	<name>Rivela i relitti militari vicini
+Ogni uso consuma 10% di carica
+</name>
+</text>
+
+<text>
+	<id>76</id>
+	<name>Dispersione -1
+Prob. di colpo alla testa +5%
+
+Compatibile con: MP5, UMP-45, Vector, AKs-74u
+AK-74, AN-94, AKM, M4, M16A2, L85
+FN-FAL, RPK, Saiga-12K, Bizon, Groza
+VSS, SV-98, Mini-14, AS-VAL, M249, balestra
+M14
+</name>
+</text>
+
+<text>
+	<id>77</id>
+	<name>Dispersione -2
+Prob. di colpo alla testa +15%
+Gittata di mira +20%
+
+Compatibile con: SKS, Mosin Nagant, M70, Blaze
+</name>
+</text>
+
+<text>
+	<id>78</id>
+	<name>Dispersione -2
+Prob. di colpo alla testa +15%
+Gittata di mira +20%
+
+Compatibile con: AKs-74u, AK-74, AN-94, AKM
+RPK, Bizon, Groza, SVD, VSS, Saiga-12K
+OSV-96, PKM
+</name>
+</text>
+
+<text>
+	<id>79</id>
+	<name>Dispersione -2
+Prob. di colpo alla testa +15%
+Gittata di mira +20%
+
+Compatibile con: MP5, UMP-45, Vector, M4
+M16A2, L85, FN-FAL, SV-98, Mini-14
+AS-VAL, M249, M14, balestra
+</name>
+</text>
+
+<text>
+	<id>80</id>
+	<name>Silenzia un'arma da fuoco
+
+Compatibile con: AKs-74u, AN-94, AK-74
+</name>
+</text>
+
+<text>
+	<id>81</id>
+	<name>Silenzia un'arma da fuoco
+		
+Compatibile con: M4, M16A2, L85, AUG, M249
+</name>
+</text>
+
+<text>
+	<id>82</id>
+	<name>Può accorciare la canna di alcune armi da fuoco
+	
+Si può creare: granata artigianale VOG-25 (serve una granata VOG-25)
+mangiatoia (serve legna)
+</name>
+</text>
+
+<text>
+	<id>83</id>
+	<name>Velocità di ricarica +30%
+
+Compatibile con: IZh-43, Remington, SKS, Mosin Nagant
+Rossi M92, M70, Blaze
+</name>
+</text>
+
+<text>
+	<id>85</id>
+	<name>Cibo +40
+Acqua +40
+Ogni uso consuma 50% della capacità
+</name>
+</text>
+
+<text>
+	<id>86</id>
+	<name>Si può usare per pescare
+Ogni uso costa 10% di condizione
+</name>
+</text>
+
+<text>
+	<id>87</id>
+	<name>Si può usare per pescare
+Ogni uso costa 25% di condizione
+</name>
+</text>
+
+<text>
+	<id>88</id>
+	<name>Oggetti persi dai sopravvissuti
+Puoi restituirli o tenerli
+</name>
+</text>
+
+<text>
+	<id>89</id>
+	<name>Velocità di ricarica +30%
+
+Compatibile con: AKs-74u, AK-74, AN-94, AKM
+M4, M16A2, L85, FN-FAL, AUG, RPK
+Saiga-12K, Groza, VSS, FAMAS, Mini-14
+</name>
+</text>
+
+<text>
+	<id>90</id>
+	<name>Rosata dei pallini -8
+
+Compatibile con: IZh-43, Remington, Saiga-12K
+</name>
+</text>
+
+<text>
+	<id>91</id>
+	<name>Cibo +10
+Acqua +10
+50% di probabilità di ammalarsi se lo mangi
+
+Si può cuocere sul fuoco
+</name>
+</text>
+
+<text>
+	<id>92</id>
+	<name>Cibo +35
+Acqua +15
+50% di probabilità di ammalarsi se lo mangi
+
+Si può cuocere sul fuoco
+</name>
+</text>
+
+<text>
+	<id>93</id>
+	<name>Cibo +10
+Acqua +10
+50% di probabilità di ammalarsi se lo mangi
+
+Si può cuocere sul fuoco
+</name>
+</text>
+
+<text>
+	<id>94</id>
+	<name>Cibo +35
+Acqua +15
+50% di probabilità di ammalarsi se lo mangi
+
+Si può cuocere sul fuoco
+</name>
+</text>
+
+<text>
+	<id>95</id>
+	<name>Cibo +25
+Acqua +10
+Sangue +10
+</name>
+</text>
+
+<text>
+	<id>96</id>
+	<name>Cibo +50
+Acqua +10
+Sangue +10
+</name>
+</text>
+
+<text>
+	<id>97</id>
+	<name>Una strada difficile ti aspetta
+</name>
+</text>
+
+<text>
+	<id>98</id>
+	<name>Dispersione -3
+Prob. di colpo alla testa +25%
+Gittata di mira +50%
+
+Compatibile con: M4, M16A2, L85, FN-FAL, SV-98
+Mini-14, AS-VAL, M14, balestra
+</name>
+</text>
+
+<text>
+	<id>99</id>
+	<name>Se attivata da chiunque tranne te e i tuoi compagni, esplode nella direzione impostata
+</name>
+</text>
+
+<text>
+	<id>100</id>
+	<name>Per: PM, PB, Bizon
+Pila max: 60
+</name>
+</text>
+
+<text>
+	<id>101</id>
+	<name>Per: VSS, Groza, AS-VAL
+Pila max: 50
+</name>
+</text>
+
+<text>
+	<id>102</id>
+	<name>Continua a bruciare dopo il lancio, ferendo le creature
+</name>
+</text>
+
+<text>
+	<id>103</id>
+	<name>Spara un razzo in cielo; 20 s dopo arriva un lancio di rifornimenti
+</name>
+</text>
+
+<text>
+	<id>104</id>
+	<name>Alimenta una mitragliatrice montata su veicolo
+</name>
+</text>
+
+<text>
+	<id>105</id>
+	<name>Si spara con un lanciagranate M203 ed esplode con danni enormi
+Pila max: 10
+</name>
+</text>
+
+<text>
+	<id>106</id>
+	<name>Si spara con un lanciagranate GP-25 ed esplode con danni enormi
+Pila max: 10
+
+Si può creare: granata artigianale VOG-25 (serve un seghetto)
+</name>
+</text>
+
+<text>
+	<id>107</id>
+	<name>Lanciagranate per armi NATO
+Carica e spara granate da fucile da 40 mm
+
+Compatibile con: M4, M16A2, L85, FN-FAL, FAMAS
+</name>
+</text>
+
+<text>
+	<id>108</id>
+	<name>Lanciagranate per armi del Patto di Varsavia
+Carica e spara granate a frammentazione VOG-25
+
+Compatibile con: AK-74, AKM, AN-94
+</name>
+</text>
+
+<text>
+	<id>109</id>
+	<name>Si può usare con il sangue sopra 50%
+Preleva il tuo sangue in una sacca
+</name>
+</text>
+
+<text>
+	<id>110</id>
+	<name>Per affilare le armi
+Ripristina 25% di condizione su alcune armi da mischia
+</name>
+</text>
+
+<text>
+	<id>111</id>
+	<name>Impugnatura anteriore universale per armi della serie AK
+Rinculo allo sparo -30%
+
+Compatibile con: AK-74, AKM, RPK
+
+Si può creare: impugnatura AK laser (serve un mirino laser)
+</name>
+</text>
+
+<text>
+	<id>112</id>
+	<name>Impugnatura anteriore per armi con slitta Picatinny
+Rinculo allo sparo -30%
+
+Compatibile con: UMP-45, M4, L85, Vector
+
+Si può creare: impugnatura per slitta laser (serve un mirino laser)
+</name>
+</text>
+
+<text>
+	<id>113</id>
+	<name>Una mappa con appunti che mostra i luoghi nascosti di quest'isola
+Solo per l'isola attuale
+</name>
+</text>
+
+<text>
+	<id>114</id>
+	<name>Cibo +10
+Acqua +10
+Sangue +2
+Pila max: 5
+</name>
+</text>
+
+<text>
+	<id>115</id>
+	<name>
+</name>
+</text>
+
+<text>
+	<id>116</id>
+	<name>XP +200
+</name>
+</text>
+
+<text>
+	<id>117</id>
+	<name>Si può creare: nascondiglio (serve legna)
+</name>
+</text>
+
+<text>
+	<id>118</id>
+	<name>Ferma l'emorragia
+Tempo di utilizzo: 1 s
+Pila max: 5
+</name>
+</text>
+
+<text>
+	<id>119</id>
+	<name>Crea una cortina di fumo per 15 s che blocca la vista dei nemici
+</name>
+</text>
+
+<text>
+	<id>120</id>
+	<name>Il fumo nuoce alla salute
+	
+Temperatura +5
+Karma +5 se regalato a un sopravvissuto
+Effetto: rallenta fame e sete
+Durata: 30 s
+Pila max: 10
+</name>
+</text>
+
+<text>
+	<id>121</id>
+	<name>Ricorda: l'alcol fa male, bevi con moderazione
+	
+Acqua +20
+Temperatura +10
+</name>
+</text>
+
+<text>
+	<id>122</id>
+	<name>Ripara 25% di condizione sulla maggior parte dell'equipaggiamento
+</name>
+</text>
+
+<text>
+	<id>123</id>
+	<name>Fa crescere le piante più in fretta
+</name>
+</text>
+
+<text>
+	<id>124</id>
+	<name>Velocità di recupero della mira +30%
+
+Compatibile con: UMP-45, Vector, AKs-74u, AK-74
+AN-94, AKM, M4, L85, RPK, Mosin Nagant
+SKS, SVD, SV-98, VSS, M70, Saiga-12K
+Blaze, Mini-14, AS-VAL, M14
+
+Si può creare: impugnatura AK laser (serve impugnatura AK), impugnatura per slitta laser (serve impugnatura per slitta)
+</name>
+</text>
+
+<text>
+	<id>125</id>
+	<name>Accende un kit per falò o una sigaretta
+</name>
+</text>
+
+<text>
+	<id>126</id>
+	<name>Una tessera di proprietario ignoto; apre il cancello speciale di un bunker
+Solo per il bunker dell'isola attuale (tranne l'isola C)
+</name>
+</text>
+
+<text>
+	<id>127</id>
+	<name>Un silenziatore fatto in casa che riduce un po' il rumore dell'arma
+	
+Compatibile con: M4, M16A2, L85, AUG, FN-FAL
+AKs-74u, AN-94, AK-74, AKM, FAMAS
+Mini-14, M249
+</name>
+</text>
+
+<text>
+	<id>128</id>
+	<name>Un mirino notturno standard per slitta
+Dispersione -2
+Prob. di colpo alla testa +12%
+Gittata di mira +10%
+Visibilità notturna +10%
+
+Compatibile con: MP5, UMP-45, Vector, M4
+M16A2, L85, FN-FAL, SV-98, Mini-14
+AS-VAL, M249, M14
+</name>
+</text>
+
+<text>
+	<id>129</id>
+	<name>Un mirino notturno a montaggio laterale
+Dispersione -2
+Prob. di colpo alla testa +12%
+Gittata di mira +10%
+Visibilità notturna +10%
+
+Compatibile con: AKs-74u, AK-74, AN-94, AKM
+RPK, Bizon, Groza, SVD, VSS, Saiga-12K
+OSV-96, PKM
+</name>
+</text>
+
+<text>
+	<id>130</id>
+	<name>Doppio tamburo da 100 colpi 5.56x45
+
+Compatibile con: M4, M16A2, AUG
+</name>
+</text>
+
+<text>
+	<id>131</id>
+	<name>Tamburo da 75 colpi 7.62x39
+
+Compatibile con: AKM, RPK
+</name>
+</text>
+
+<text>
+	<id>132</id>
+	<name>I proiettili riescono a passarlo?
+Danno: 25-41
+Prob. di critico: 40%
+Prob. di parata: 35%
+Intervallo d'attacco: 0.9 s
+
+Si può cucinare: uova fritte (serve uovo + falò), shakshuka (serve uovo + pomodoro + falò)
+carne con peperoni (serve bistecca cruda/coniglio crudo/pollo crudo + peperone + falò)
+</name>
+</text>
+
+<text>
+	<id>133</id>
+	<name>Filtra l'aria contaminata consumando condizione
+</name>
+</text>
+
+<text>
+	<id>134</id>
+	<name>Calore +2
+</name>
+</text>
+
+<text>
+	<id>135</id>
+	<name>Calore +1
+Filtra l'aria contaminata consumando condizione
+</name>
+</text>
+
+<text>
+	<id>136</id>
+	<name>Finché lo indossi, uccidere sopravvissuti neutrali non abbassa il karma
+</name>
+</text>
+
+<text>
+	<id>137</id>
+	<name>Ignora la penalità per il saccheggio dei cadaveri
+</name>
+</text>
+
+<text>
+	<id>138</id>
+	<name>Per: M70, FN-FAL, Blaze
+Blaze a canne mozze, Longhorn, M134
+Pila max: 40
+</name>
+</text>
+
+<text>
+	<id>139</id>
+	<name>Velocità di movimento +5%
+</name>
+</text>
+
+<text>
+	<id>140</id>
+	<name>Calore +1
+Velocità di movimento +5%
+</name>
+</text>
+
+<text>
+	<id>141</id>
+	<name>Calore +2
+Prob. di parata in mischia +5%
+</name>
+</text>
+
+<text>
+	<id>142</id>
+	<name>Si porta in spalla e permette di tenere un'arma principale in più
+</name>
+</text>
+
+<text>
+	<id>143</id>
+	<name>Ripristina 50% di condizione su una maschera antigas
+Pila max: 3
+</name>
+</text>
+
+<text>
+	<id>144</id>
+	<name>Ripara 25% di condizione su veicoli o equipaggiamento metallico
+Usa una lamiera per rinforzare un veicolo; un veicolo rinforzato non subisce danni da urto
+</name>
+</text>
+
+<text>
+	<id>145</id>
+	<name>Con condizione almeno 50%: ti nasconde dopo essere rimasto fermo per un po'
+Mentre sei nascosto i bersagli vicini non ti vedono; muoverti o attaccare lo annulla
+</name>
+</text>
+
+<text>
+	<id>146</id>
+	<name>Montata su un'arma o un elmetto d'assalto, illumina una piccola zona di notte
+	
+Compatibile con: UMP-45, Vector, AKs-74u, AK-74
+AN-94, AKM, M4, L85, RPK, Mosin Nagant
+SKS, SVD, SV-98, VSS, M70, Saiga-12K
+Blaze, Mini-14, AS-VAL, M14
+</name>
+</text>
+
+<text>
+	<id>147</id>
+	<name>Impugnatura anteriore universale con mirino laser laterale per armi della serie AK
+Rinculo allo sparo -30%
+Velocità di recupero della mira +30%
+
+Compatibile con: AK-74, AKM, RPK
+</name>
+</text>
+
+<text>
+	<id>148</id>
+	<name>Impugnatura anteriore con mirino laser per armi con slitta Picatinny
+Rinculo allo sparo -30%
+Velocità di recupero della mira +30%
+
+Compatibile con: UMP-45, Vector, M4, L85
+</name>
+</text>
+
+<!-- Pistols-->
+<!-- fnx -->
+<text>
+	<id>211</id>
+	<name>Una pistola maneggevole, amata dai più
+Danno: 21-35
+Dispersione: 6
+Velocità di mira: 4
+Rinculo: 9
+Dispersione in movimento: 2
+Munizioni: .45 ACP
+Caricatore: 15
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- colt -->
+
+<text>
+	<id>212</id>
+	<name>Una pistola spesso usata in battaglia dall'esercito USA
+Danno: 18-30
+Dispersione: 6
+Velocità di mira: 4
+Rinculo: 10
+Dispersione in movimento: 2
+Munizioni: .45 ACP
+Caricatore: 7
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- magnum -->
+
+<text>
+	<id>213</id>
+	<name>Una delle pistole più potenti al mondo
+Danno: 34-56
+Dispersione: 6
+Velocità di mira: 2
+Rinculo: 15
+Dispersione in movimento: 3
+Munizioni: .357
+Caricatore: 6
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- glock -->
+
+<text>
+	<id>214</id>
+	<name>Una pistola prodotta in Austria
+Danno: 15-25
+Dispersione: 5
+Velocità di mira: 4
+Rinculo: 10
+Dispersione in movimento: 2
+Munizioni: 9 mm
+Caricatore: 18
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- amphibia-->
+
+<text>
+	<id>215</id>
+	<name>Una pistola per i sommozzatori d'assalto della marina
+Silenziatore integrato
+Danno: 11-19
+Dispersione: 4
+Velocità di mira: 4
+Rinculo: 9
+Dispersione in movimento: 3
+Munizioni: 22 LR
+Caricatore: 10
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- IZH S-->
+
+<text>
+	<id>216</id>
+	<name>Versione a canne mozze del fucile IZh-43
+Danno: 22-188
+Dispersione: 13
+Velocità di mira: 3
+Rinculo: 20
+Dispersione in movimento: 2
+Munizioni: calibro 12
+Caricatore: 2
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- Mosin S-->
+
+<text>
+	<id>217</id>
+	<name>Versione a canna mozza del fucile Mosin Nagant
+Danno: 79-131
+Dispersione: 12
+Velocità di mira: 3
+Rinculo: 25
+Dispersione in movimento: 1
+Munizioni: 7.62x54
+Caricatore: 5
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- Rare colt-->
+
+<text>
+	<id>218</id>
+	<name>Una pistola Colt incisa con cura
+Danno: 18-30
+Dispersione: 5
+Velocità di mira: 4
+Rinculo: 10
+Dispersione in movimento: 2
+Munizioni: .45 ACP
+Caricatore: 12
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- Mac-->
+
+<text>
+	<id>219</id>
+	<name>Una delle armi più famose al mondo, prodotta negli USA
+Danno: 15-25
+Dispersione: 10
+Velocità di mira: 3
+Rinculo: 2
+Dispersione in movimento: 0
+Cadenza: 650 colpi/min
+Munizioni: 9 mm
+Caricatore: 30
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- Rossi-->
+
+<text>
+	<id>220</id>
+	<name>Versione a canna mozza della carabina a leva Rossi M92
+Danno: 34-56
+Dispersione: 11
+Velocità di mira: 3
+Rinculo: 17
+Dispersione in movimento: 2
+Munizioni: .357
+Caricatore: 7
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- PM-->
+
+<text>
+	<id>221</id>
+	<name>Piccola e leggera, la preferita degli ufficiali sovietici
+Danno: 18-30
+Dispersione: 8
+Velocità di mira: 4
+Rinculo: 10
+Dispersione in movimento: 2
+Munizioni: 9x18
+Caricatore: 8
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- PB-->
+
+<text>
+	<id>222</id>
+	<name>Un'arma sovietica da omicidio mirato; forse qualcuno ti sta mirando alla testa proprio ora
+Silenziatore integrato
+Danno: 18-30
+Dispersione: 9
+Velocità di mira: 4
+Rinculo: 8
+Dispersione in movimento: 2
+Munizioni: 9x18
+Caricatore: 8
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- Deagle-->
+
+<text>
+	<id>223</id>
+	<name>La preferita dei collezionisti d'armi
+Danno: 30-50
+Dispersione: 6
+Velocità di mira: 3
+Rinculo: 13
+Dispersione in movimento: 2
+Munizioni: .357
+Caricatore: 9
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- M79-->
+
+<text>
+	<id>224</id>
+	<name>Può sembrare antiquata, ma funziona ancora
+Danno: 45-540
+Dispersione: 8
+Velocità di mira: 3
+Rinculo: 6
+Dispersione in movimento: 2
+Munizioni: granate da 40 mm
+Caricatore: 1
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- Blaze S-->
+
+<text>
+	<id>225</id>
+	<name>Versione a canne mozze del fucile doppietta Blaze
+Danno: 71-119
+Dispersione: 12
+Velocità di mira: 3
+Rinculo: 10
+Dispersione in movimento: 2
+Munizioni: .308
+Caricatore: 2
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- Thompson-->
+
+<text>
+	<id>226</id>
+	<name>Contiene un solo colpo, ma il mirino integrato le dà una precisione altissima
+Mirino integrato: prob. di colpo alla testa +25%, gittata +50%
+Danno: 79-131
+Dispersione: 1
+Velocità di mira: 2
+Rinculo: 25
+Dispersione in movimento: 2
+Munizioni: .308
+Caricatore: 1
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- uzi-->
+
+<text>
+	<id>227</id>
+	<name>Una pistola mitragliatrice leggera prodotta in Israele
+Danno: 18-30
+Dispersione: 10
+Velocità di mira: 3
+Rinculo: 2
+Dispersione in movimento: 0
+Cadenza: 600 colpi/min
+Munizioni: .45 ACP
+Caricatore: 22
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- 3g-->
+
+<text>
+	<id>228</id>
+	<name>Danno: 71-119/22-188
+Dispersione: 12     Velocità di mira: 3
+Rinculo: 10     Dispersione in movimento: 2
+Munizioni: .308/calibro 12     Caricatore: 2/1
+
+Danno: 38-63     Prob. di critico: 25%
+Prob. di parata: 25%     Intervallo d'attacco: 1.5 s
+
+Può abbattere alberi
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- cr61-->
+
+<text>
+	<id>229</id>
+	<name>Una pistola mitragliatrice compatta alimentata da caricatore rimovibile
+Danno: 18-30
+Dispersione: 10
+Velocità di mira: 3
+Rinculo: 2
+Dispersione in movimento: 0
+Cadenza: 900 colpi/min
+Munizioni: 9x18
+Caricatore: 20
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- Main Weapons-->
+
+<!-- null-->
+
+<!-- Mosin-->
+<text>
+	<id>232</id>
+	<name>Un fucile prodotto in Russia alla fine del 19° secolo
+Danno: 79-131
+Dispersione: 3
+Velocità di mira: 1
+Rinculo: 20
+Dispersione in movimento: 5
+Cadenza: 46 colpi/min
+Munizioni: 7.62x54
+Caricatore: 5
+</name>
+</text>
+
+<!-- M4-->
+<text>
+	<id>233</id>
+	<name>Un ottimo fucile usato dall'esercito USA
+Danno: 22-38
+Dispersione: 4
+Velocità di mira: 1.5
+Rinculo: 3
+Dispersione in movimento: 2
+Cadenza: 600 colpi/min
+Munizioni: 5.56x45
+Caricatore: 30
+</name>
+</text>
+
+<!-- IZH -->
+<text>
+	<id>234</id>
+	<name>Il migliore amico del cacciatore
+Danno: 22-188
+Dispersione: 13
+Velocità di mira: 1
+Rinculo: 20
+Dispersione in movimento: 2
+Munizioni: calibro 12
+Caricatore: 2
+</name>
+</text>
+
+<!-- AK-74 -->
+<text>
+	<id>235</id>
+	<name>Un fucile sovietico adatto a ogni ambiente ostile
+Danno: 26-44
+Dispersione: 5
+Velocità di mira: 1.5
+Rinculo: 4
+Dispersione in movimento: 2
+Cadenza: 600 colpi/min
+Munizioni: 5.45x39
+Caricatore: 30
+</name>
+</text>
+
+<!-- AKM -->
+<text>
+	<id>236</id>
+	<name>Un'arma derivata da un'arma famosa
+Danno: 30-50
+Dispersione: 5
+Velocità di mira: 1.5
+Rinculo: 5
+Dispersione in movimento: 2
+Cadenza: 460 colpi/min
+Munizioni: 7.62x39
+Caricatore: 30
+</name>
+</text>
+
+<!-- AK-74u -->
+<text>
+	<id>237</id>
+	<name>Una delle principali armi d'ordinanza dell'esercito russo
+Danno: 26-44
+Dispersione: 8
+Velocità di mira: 2
+Rinculo: 4
+Dispersione in movimento: 1
+Cadenza: 750 colpi/min
+Munizioni: 5.45x39
+Caricatore: 30
+</name>
+</text>
+
+<!-- SKS -->
+<text>
+	<id>238</id>
+	<name>Un'arma sovietica dalle buone prestazioni
+Danno: 34-56
+Dispersione: 4
+Velocità di mira: 1.5
+Rinculo: 10
+Dispersione in movimento: 4
+Cadenza: 200 colpi/min
+Munizioni: 7.62x39
+Caricatore: 10
+</name>
+</text>
+
+<!-- L85 -->
+<text>
+	<id>240</id>
+	<name>Una delle armi principali dell'esercito britannico
+Danno: 22-38
+Dispersione: 3
+Velocità di mira: 1.5
+Rinculo: 3
+Dispersione in movimento: 3
+Cadenza: 500 colpi/min
+Munizioni: 5.56x45
+Caricatore: 30
+</name>
+</text>
+
+<!-- Remington -->
+<text>
+	<id>241</id>
+	<name>Un'arma popolare tra i civili americani
+Danno: 22-188
+Dispersione: 15
+Velocità di mira: 1
+Rinculo: 20
+Dispersione in movimento: 2
+Cadenza: 66 colpi/min
+Munizioni: calibro 12
+Caricatore: 6
+</name>
+</text>
+
+<!-- Bow -->
+<text>
+	<id>243</id>
+	<name>Un'arma vecchia di migliaia di anni ancora in uso
+Danno: 37-94
+Dispersione: 6
+Velocità di mira: 2
+Dispersione in movimento: 3
+Munizioni: frecce artigianali/frecce composite
+Caricatore: 1
+</name>
+</text>
+
+<!-- CrossBow -->
+<text>
+	<id>244</id>
+	<name>Una balestra, e terrificante
+Danno: 37-94
+Dispersione: 3
+Velocità di mira: 2
+Dispersione in movimento: 3
+Munizioni: frecce artigianali/frecce composite
+Caricatore: 1
+</name>
+</text>
+
+<!-- Sporter -->
+<text>
+	<id>246</id>
+	<name>Un fucile di piccolo calibro
+Silenziatore integrato
+Danno: 15-25
+Dispersione: 4
+Velocità di mira: 2
+Rinculo: 8
+Dispersione in movimento: 3
+Cadenza: 300 colpi/min
+Munizioni: 22 LR
+Caricatore: 30
+</name>
+</text>
+
+<!-- Repeater -->
+<text>
+	<id>247</id>
+	<name>Un'arma militare usata dalla Gran Bretagna alla fine del 19° secolo
+Danno: 30-50
+Dispersione: 5
+Velocità di mira: 2
+Rinculo: 10
+Dispersione in movimento: 3
+Cadenza: 85 colpi/min
+Munizioni: .357
+Caricatore: 7
+</name>
+</text>
+
+<!-- SVD -->
+<text>
+	<id>248</id>
+	<name>Il fucile di precisione con cui l'esercito sovietico sostituì il Mosin Nagant
+Danno: 71-119
+Dispersione: 3
+Velocità di mira: 1.5
+Rinculo: 13
+Dispersione in movimento: 5
+Cadenza: 150 colpi/min
+Munizioni: 7.62x54
+Caricatore: 10
+</name>
+</text>
+
+<!-- MP5k -->
+<text>
+	<id>249</id>
+	<name>Una pistola mitragliatrice ultracompatta prodotta in Germania
+Impugnatura integrata
+Danno: 21-35
+Dispersione: 10
+Velocità di mira: 2
+Rinculo: 1
+Dispersione in movimento: 0
+Cadenza: 850 colpi/min
+Munizioni: 9 mm
+Caricatore: 30
+</name>
+</text>
+
+<!-- UMP -->
+<text>
+	<id>251</id>
+	<name>Un'arma di autodifesa delle forze speciali USA
+Danno: 21-35
+Dispersione: 9
+Velocità di mira: 2
+Rinculo: 2
+Dispersione in movimento: 0
+Cadenza: 650 colpi/min
+Munizioni: .45 ACP
+Caricatore: 30
+</name>
+</text>
+
+<!-- RPK -->
+<text>
+	<id>252</id>
+	<name>Una mitragliatrice leggera derivata dall'AKM
+Bipiede integrato: dopo essere rimasto fermo per un po' il rinculo cala molto
+Danno: 30-50
+Dispersione: 5
+Velocità di mira: 1.5
+Rinculo: 6
+Dispersione in movimento: 2
+Cadenza: 600 colpi/min
+Munizioni: 7.62x39
+Caricatore: 40
+</name>
+</text>
+
+<!-- FN-FAL -->
+<text>
+	<id>253</id>
+	<name>Un fucile da battaglia sviluppato in Belgio
+Danno: 64-106
+Dispersione: 4
+Velocità di mira: 1.5
+Rinculo: 6
+Dispersione in movimento: 2
+Cadenza: 600 colpi/min
+Munizioni: .308
+Caricatore: 20
+</name>
+</text>
+
+<!-- Saiga12 -->
+<text>
+	<id>254</id>
+	<name>Un fucile da combattimento semiautomatico russo
+Danno: 22-188
+Dispersione: 17
+Velocità di mira: 1
+Rinculo: 19
+Dispersione in movimento: 2
+Cadenza: 200 colpi/min
+Munizioni: calibro 12
+Caricatore: 8
+</name>
+</text>
+
+<!-- AUG -->
+<text>
+	<id>255</id>
+	<name>Il primo fucile d'assalto della storia con struttura bullpup modulare
+Impugnatura integrata, mirino integrato: prob. di colpo alla testa +15%, gittata +20%
+Danno: 25-41
+Dispersione: 3
+Velocità di mira: 1.5
+Rinculo: 1.5
+Dispersione in movimento: 2.5
+Cadenza: 650 colpi/min
+Munizioni: 5.56x45
+Caricatore: 30
+</name>
+</text>
+
+<!-- Bizon -->
+<text>
+	<id>256</id>
+	<name>Una pistola mitragliatrice russa dal design insolito
+Danno: 18-30
+Dispersione: 8
+Velocità di mira: 2
+Rinculo: 3
+Dispersione in movimento: 0
+Cadenza: 550 colpi/min
+Auto: 9x18
+Caricatore: 64
+</name>
+</text>
+
+<!-- Groza -->
+<text>
+	<id>257</id>
+	<name>Un sistema fucile d'assalto + lanciagranate usato dall'esercito russo
+Lanciagranate GP-25 integrato
+Danno: 34-56
+Dispersione: 5
+Velocità di mira: 1.5
+Rinculo: 3
+Dispersione in movimento: 3
+Cadenza: 600 colpi/min
+Munizioni: 9x39
+Caricatore: 30
+</name>
+</text>
+
+<!-- VSS -->
+<text>
+	<id>258</id>
+	<name>Un fucile di precisione silenziato sovietico
+Silenziatore integrato
+Danno: 37-62
+Dispersione: 2
+Velocità di mira: 1.5
+Rinculo: 4
+Dispersione in movimento: 2
+Cadenza: 600 colpi/min
+Munizioni: 9x39
+Caricatore: 20
+</name>
+</text>
+
+<!-- SV98 -->
+<text>
+	<id>259</id>
+	<name>Un fucile di precisione perfezionato a partire dall'SVD
+Danno: 86-144
+Dispersione: 3
+Velocità di mira: 1.5
+Rinculo: 9
+Dispersione in movimento: 5
+Cadenza: 66 colpi/min
+Munizioni: 7.62x54
+Caricatore: 10
+</name>
+</text>
+
+<!-- MAdsen -->
+<text>
+	<id>260</id>
+	<name>La prima mitragliatrice leggera al mondo, ormai coperta di ruggine
+Bipiede integrato: dopo essere rimasto fermo per un po' il rinculo cala molto
+Danno: 56-94
+Dispersione: 6
+Velocità di mira: 1.5
+Rinculo: 6
+Dispersione in movimento: 2
+Cadenza: 500 colpi/min
+Munizioni: 7.62x54
+Caricatore: 30
+</name>
+</text>
+
+<!-- AN94 -->
+<text>
+	<id>261</id>
+	<name>Un fucile moderno di piccolo calibro in servizio in Russia
+Danno: 28-46
+Dispersione: 4
+Velocità di mira: 1.5
+Rinculo: 3
+Dispersione in movimento: 2
+Cadenza: 1800 colpi/min
+Munizioni: 5.45x39
+Caricatore: 30
+</name>
+</text>
+
+
+<!-- Slilenced Remington-->
+<text>
+	<id>262</id>
+	<name>"Quando cerchi di riprenderti ciò che hai perso, rischi di perdere ancora di più..."
+Silenziatore integrato
+Danno: 22-188
+Dispersione: 15
+Velocità di mira: 1.5
+Rinculo: 20
+Dispersione in movimento: 2
+Cadenza: 66 colpi/min
+Munizioni: calibro 12
+Caricatore: 6
+</name>
+</text>
+
+<!-- M16A2-->
+<text>
+	<id>263</id>
+	<name>Uno dei fucili d'ordinanza USA della serie M16
+Danno: 22-38
+Dispersione: 4
+Velocità di mira: 1.5
+Rinculo: 3
+Dispersione in movimento: 3
+Cadenza: 1800 colpi/min
+Munizioni: 5.56x45
+Caricatore: 30
+</name>
+</text>
+
+<!-- Vector-->
+<text>
+	<id>264</id>
+	<name>Una stabilità estrema e una cadenza devastante rendono quest'arma terrificante
+Danno: 21-35
+Dispersione: 10
+Velocità di mira: 2
+Rinculo: 2
+Dispersione in movimento: 0
+Cadenza: 1200 colpi/min
+Munizioni: .45 ACP
+Caricatore: 30
+</name>
+</text>
+
+<!-- M4+-->
+<text>
+	<id>265</id>
+	<name>Un ottimo fucile usato dall'esercito USA
+Danno: 22-38
+Dispersione: 4
+Velocità di mira: 1.5
+Rinculo: 3
+Dispersione in movimento: 2
+Cadenza: 600 colpi/min
+Munizioni: 5.56x45
+Caricatore: 100
+</name>
+</text>
+
+<!-- AKM -->
+<text>
+	<id>266</id>
+	<name>Un'arma derivata da un'arma famosa
+Danno: 30-50
+Dispersione: 5
+Velocità di mira: 1.5
+Rinculo: 5
+Dispersione in movimento: 2
+Cadenza: 460 colpi/min
+Munizioni: 7.62x39
+Caricatore: 75
+</name>
+</text>
+
+<!-- M70 -->
+<text>
+	<id>267</id>
+	<name>Un fucile da caccia a otturatore da cinque colpi con caricatore interno
+Danno: 79-131
+Dispersione: 3
+Velocità di mira: 1
+Rinculo: 20
+Dispersione in movimento: 5
+Cadenza: 46 colpi/min
+Munizioni: .308
+Caricatore: 5
+</name>
+</text>
+
+<!-- Saiga12 -->
+<text>
+	<id>268</id>
+	<name>Un fucile da combattimento semiautomatico russo
+Danno: 22-188
+Dispersione: 17
+Velocità di mira: 1
+Rinculo: 19
+Dispersione in movimento: 2
+Cadenza: 200 colpi/min
+Munizioni: calibro 12
+Caricatore: 20
+</name>
+</text>
+
+<!-- RPK -->
+<text>
+	<id>269</id>
+	<name>Una mitragliatrice leggera derivata dall'AKM
+Bipiede integrato: dopo essere rimasto fermo per un po' il rinculo cala molto
+Danno: 30-50
+Dispersione: 5
+Velocità di mira: 1.5
+Rinculo: 6
+Dispersione in movimento: 2
+Cadenza: 600 colpi/min
+Munizioni: 7.62x39
+Caricatore: 75
+</name>
+</text>
+
+<!-- M16A2-->
+<text>
+	<id>270</id>
+	<name>Uno dei fucili d'ordinanza USA della serie M16
+Danno: 22-38
+Dispersione: 4
+Velocità di mira: 1.5
+Rinculo: 3
+Dispersione in movimento: 3
+Cadenza: 1800 colpi/min
+Munizioni: 5.56x45
+Caricatore: 100
+</name>
+</text>
+
+<!-- AUG -->
+<text>
+	<id>271</id>
+	<name>Il primo fucile d'assalto della storia con struttura bullpup modulare
+Impugnatura integrata, mirino integrato: prob. di colpo alla testa +15%, gittata +20%
+Danno: 25-41
+Dispersione: 3
+Velocità di mira: 1.5
+Rinculo: 1.5
+Dispersione in movimento: 2.5
+Cadenza: 650 colpi/min
+Munizioni: 5.56x45
+Caricatore: 100
+</name>
+</text>
+
+<!-- MGL -->
+<text>
+	<id>272</id>
+	<name>Un lanciagranate a tamburo da 6 granate
+Danno: 45-540
+Dispersione: 5
+Velocità di mira: 1.5
+Rinculo: 4
+Dispersione in movimento: 2.5
+Munizioni: granate da 40 mm
+Caricatore: 6
+</name>
+</text>
+
+<!-- Blaze -->
+<text>
+	<id>273</id>
+	<name>Il suo design a doppia canna le permette di sparare subito il colpo n. 2
+Danno: 71-119
+Dispersione: 5
+Velocità di mira: 1.5
+Rinculo: 6
+Dispersione in movimento: 3
+Munizioni: .308
+Caricatore: 2
+</name>
+</text>
+
+<!-- FAMAS -->
+<text>
+	<id>274</id>
+	<name>Un fucile d'assalto bullpup, compatto per mantenere un'alta cadenza
+Bipiede integrato: dopo essere rimasto fermo per un po' il rinculo cala molto
+Danno: 25-41
+Dispersione: 4
+Velocità di mira: 1.5
+Rinculo: 3
+Dispersione in movimento: 2
+Cadenza: 900 colpi/min
+Munizioni: 5.56x45
+Caricatore: 25
+</name>
+</text>
+
+<!-- mini14 -->
+<text>
+	<id>275</id>
+	<name>Migliorato a partire dall'M14, modificato per il calibro più piccolo 5.56x45
+Danno: 27-45
+Dispersione: 4
+Velocità di mira: 1.5
+Rinculo: 3
+Dispersione in movimento: 2
+Cadenza: 300 colpi/min
+Munizioni: 5.56x45
+Caricatore: 20
+</name>
+</text>
+
+<!-- AK-74 -->
+<text>
+	<id>276</id>
+	<name>Un fucile sovietico adatto a ogni ambiente ostile
+Danno: 26-44
+Dispersione: 5
+Velocità di mira: 1.5
+Rinculo: 4
+Dispersione in movimento: 2
+Cadenza: 600 colpi/min
+Munizioni: 5.45x39
+Caricatore: 95
+</name>
+</text>
+
+<!-- AK-74u -->
+<text>
+	<id>277</id>
+	<name>Una delle principali armi d'ordinanza dell'esercito russo
+Danno: 26-44
+Dispersione: 8
+Velocità di mira: 2
+Rinculo: 4
+Dispersione in movimento: 1
+Cadenza: 750 colpi/min
+Munizioni: 5.45x39
+Caricatore: 95
+</name>
+</text>
+
+<!-- VAL -->
+<text>
+	<id>278</id>
+	<name>Una variante del VSS con slitta Picatinny sul castello
+Silenziatore integrato
+Danno: 37-62
+Dispersione: 3
+Velocità di mira: 1.5
+Rinculo: 4
+Dispersione in movimento: 2
+Cadenza: 800 colpi/min
+Munizioni: 9x39
+Caricatore: 30
+</name>
+</text>
+
+<!-- M249-->
+<text>
+	<id>279</id>
+	<name>Alimentata da una cassetta a nastro da 200 colpi; molto affidabile e potente
+Bipiede integrato: dopo essere rimasto fermo per un po' il rinculo cala molto
+Danno: 25-41
+Dispersione: 5
+Velocità di mira: 1.5
+Rinculo: 4
+Dispersione in movimento: 3
+Cadenza: 1000 colpi/min
+Munizioni: 5.56x45
+Caricatore: 200
+</name>
+</text>
+
+<!-- OSV-96 -->
+<text>
+	<id>280</id>
+	<name>Un fucile di precisione antimateriale semiautomatico di grosso calibro sviluppato negli anni '1990
+Bipiede integrato: dopo essere rimasto fermo per un po' il rinculo cala molto
+Danno: 255-425
+Dispersione: 3
+Velocità di mira: 1.5
+Rinculo: 20
+Dispersione in movimento: 5
+Cadenza: 50 colpi/min
+Munizioni: 12.7x108
+Caricatore: 5
+</name>
+</text>
+
+<!-- fire weapon -->
+<text>
+	<id>281</id>
+	<name>Un vecchio lanciafiamme alimentato da uno zaino di carburante ad anello
+Danno ad area perforante che dà fuoco ai bersagli
+Danno al secondo: 60-300
+Dispersione: 5-6
+Munizioni: benzina
+Richiede: zaino del carburante
+</name>
+</text>
+
+<!-- m134 -->
+<text>
+	<id>282</id>
+	<name>Mitragliatrice a 6 canne sviluppata nel 1960 come M61 Vulcan ridotta
+Un motore elettrico fa ruotare le canne, camera, spara ed espelle i bossoli
+Velocità di movimento ridotta del 10% mentre la impugni
+Danno: 60-100
+Dispersione max: 10
+Cadenza: 1000 colpi/min
+Munizioni: .308
+Caricatore: 300
+</name>
+</text>
+
+<!-- PKM -->
+<text>
+	<id>283</id>
+	<name>Una delle mitragliatrici per uso generale più classiche al mondo
+Bipiede integrato: dopo essere rimasto fermo per un po' il rinculo cala molto
+Danno: 60-100
+Dispersione: 5
+Velocità di mira: 1.5
+Rinculo: 6
+Dispersione in movimento: 2
+Cadenza: 650 colpi/min
+Munizioni: 7.62x54
+Caricatore: 100
+</name>
+</text>
+
+<!-- M14 -->
+<text>
+	<id>284</id>
+	<name>Un fucile da tiratore scelto potentissimo per tiri precisi a lunga distanza
+Danno: 79-131
+Dispersione: 3
+Velocità di mira: 1.5
+Rinculo: 13
+Dispersione in movimento: 5
+Cadenza: 150 colpi/min
+Munizioni: .308
+Caricatore: 20
+</name>
+</text>
+
+
+<!-- Backpacks -->
+<!-- Taloon -->
+<text>
+	<id>301</id>
+	<name>Slot +5
+Contiene maglie e pantaloni
+</name>
+</text>
+
+<text>
+	<id>302</id>
+	<name>Slot +11
+Contiene un elmetto
+Contiene maglie e pantaloni
+</name>
+</text>
+
+<text>
+	<id>303</id>
+	<name>Slot +7
+Contiene maglie e pantaloni
+</name>
+</text>
+
+<text>
+	<id>304</id>
+	<name>Slot +3
+</name>
+</text>
+
+<text>
+	<id>305</id>
+	<name>Slot +4
+Contiene maglie e pantaloni
+</name>
+</text>
+
+<text>
+	<id>306</id>
+	<name>Slot +6
+Contiene maglie e pantaloni
+</name>
+</text>
+
+<text>
+	<id>307</id>
+	<name>Si può posare a terra
+Una volta posizionato, gli oggetti all'interno non spariscono mai
+</name>
+</text>
+
+<text>
+	<id>308</id>
+	<name>Slot +9
+Contiene un elmetto
+Contiene maglie e pantaloni
+</name>
+</text>
+
+<text>
+	<id>309</id>
+	<name>Slot +2
+</name>
+</text>
+
+<text>
+	<id>310</id>
+	<name>Slot +1
+Slot per attrezzi +3
+Contiene coltelli, fiammiferi, accendini, razzi e borracce
+</name>
+</text>
+
+<text>
+	<id>311</id>
+	<name>Slot +1
+Slot medici +3
+Contiene qualsiasi fornitura medica e medicinale
+</name>
+</text>
+
+<text>
+	<id>312</id>
+	<name>Slot +6
+Questa funzione conserva gli oggetti all'interno per la partita successiva
+</name>
+</text>
+
+<text>
+	<id>313</id>
+	<name>Contiene fino a 200% di benzina
+Rifornisce veicoli, motoseghe, generatori e lanciafiamme
+</name>
+</text>
+
+
+
+<!-- Pants -->
+<!-- Jeans -->
+<text>
+	<id>351</id>
+	<name>Slot +2
+Calore +5
+</name>
+</text>
+
+<!-- Worker -->
+<text>
+	<id>352</id>
+	<name>Slot +3
+Calore +5
+</name>
+</text>
+
+<!-- Sport -->
+<text>
+	<id>353</id>
+	<name>Slot +1
+Calore +3
+</name>
+</text>
+
+<!-- Gorka -->
+<text>
+	<id>354</id>
+	<name>Slot +3
+Calore +8
+Armatura +2
+Prob. di parata in mischia +10%
+</name>
+</text>
+
+<!-- Medic -->
+<text>
+	<id>355</id>
+	<name>Slot +2
+Calore +4
+</name>
+</text>
+
+<!-- Orel -->
+<text>
+	<id>356</id>
+	<name>Slot +2
+Calore +5
+Armatura +1
+</name>
+</text>
+
+<!-- Hunter -->
+<text>
+	<id>357</id>
+	<name>Slot +3
+Calore +6
+Armatura +1
+Prob. di parata in mischia +5%
+</name>
+</text>
+
+<!-- fire -->
+<text>
+	<id>358</id>
+	<name>Slot +2
+Calore +5
+Armatura +1
+Prob. di parata in mischia +5%
+
+Ignifugo (indossando anche la giacca da pompiere)
+</name>
+</text>
+
+<!-- Vest -->
+<!-- Bulletproof -->
+<text>
+	<id>401</id>
+	<name>Armatura +8
+Prob. di parata in mischia +10%
+</name>
+</text>
+
+<!-- assault -->
+<text>
+	<id>402</id>
+	<name>Slot +2
+Armatura +3
+Prob. di parata in mischia +5%
+
+Porta fino a 3 granate e fumogeni
+</name>
+</text>
+
+<!-- press -->
+<text>
+	<id>403</id>
+	<name>Slot +1
+Armatura +6
+Prob. di parata in mischia +5%
+</name>
+</text>
+
+<!-- High Capacity -->
+<text>
+	<id>404</id>
+	<name>Slot +3
+Armatura +3
+Prob. di parata in mischia +5%
+
+Porta fino a 3 granate e fumogeni
+</name>
+</text>
+
+<!-- Kevlar -->
+<text>
+	<id>405</id>
+	<name>Slot +3
+Armatura +10
+Prob. di parata in mischia +10%
+
+Porta fino a 3 granate e fumogeni
+</name>
+</text>
+
+<!-- Soviet -->
+<text>
+	<id>406</id>
+	<name>Slot +2
+Armatura +8
+Prob. di parata in mischia +10%
+</name>
+</text>
+
+<!-- FARTUK -->
+<text>
+	<id>407</id>
+	<name>Slot +1
+</name>
+</text>
+
+<!-- jilifu -->
+<text>
+	<id>408</id>
+	<name>Con condizione almeno 50%: ti nasconde dopo essere rimasto fermo per un po'
+Mentre sei nascosto i bersagli vicini non ti vedono; muoverti o attaccare lo annulla
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- M vest -->
+<text>
+	<id>409</id>
+	<name>Armatura +20
+Prob. di parata in mischia +15%
+</name>
+</text>
+
+<!-- fanghuafu -->
+<text>
+	<id>410</id>
+	<name>Una tuta protettiva di livello A ermetica
+	
+Con condizione almeno 50%: protegge da pioggia, radiazioni e contatto chimico
+Si può sigillare contro l'aria contaminata per 2 minuti
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- re fanghuafu -->
+<text>
+	<id>411</id>
+	<name>Slot +3
+Armatura +10
+Prob. di parata in mischia +10%
+
+Porta fino a 3 granate e fumogeni
+
+Con condizione almeno 50%: protegge da pioggia, radiazioni e contatto chimico
+Si può sigillare contro l'aria contaminata per 2 minuti
+</name>
+</text>
+
+<!-- m fanghuafu -->
+<text>
+	<id>412</id>
+	<name>Armatura +20
+Prob. di parata in mischia +15%
+
+Con condizione almeno 50%: protegge da pioggia, radiazioni e contatto chimico
+Si può sigillare contro l'aria contaminata per 2 minuti
+</name>
+</text>
+
+<!-- ji fanghuafu -->
+<text>
+	<id>413</id>
+	<name>Con condizione almeno 50%: ti nasconde dopo essere rimasto fermo per un po'
+Mentre sei nascosto i bersagli vicini non ti vedono; muoverti o attaccare lo annulla
+
+Con condizione almeno 50%: protegge da pioggia, radiazioni e contatto chimico
+Si può sigillare contro l'aria contaminata per 2 minuti
+</name>
+</text>
+
+<!-- c fanghuafu -->
+<text>
+	<id>414</id>
+	<name>Una tuta protettiva di livello C con protezione di base
+	
+Con condizione almeno 50%: protegge da pioggia e contatto chimico
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- b fanghuafu -->
+<text>
+	<id>415</id>
+	<name>Una tuta protettiva di livello B che protegge dalle radiazioni
+	
+Con condizione almeno 50%: protegge da pioggia, radiazioni e contatto chimico
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- a fanghuafu -->
+<text>
+	<id>416</id>
+	<name>Tuta protettiva militare; sopra si possono indossare una tuta ghillie, un giubbotto in kevlar o l'armatura pesante M
+
+Con condizione almeno 50%: protegge da pioggia, radiazioni e contatto chimico
+Si può sigillare contro l'aria contaminata per 2 minuti
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+
+
+
+<!-- Helmets -->
+<text>
+	<id>450</id>
+	<name>Tocca per togliere lo strato interno
+</name>
+</text>
+
+<!-- Moto -->
+<text>
+	<id>451</id>
+	<name>Calore +2
+Armatura +3
+Prob. di parata in mischia +10%
+</name>
+</text>
+
+<!-- Military -->
+<text>
+	<id>452</id>
+	<name>Calore +2
+Armatura +4
+Prob. di parata in mischia +5%
+
+Riduce i danni subiti dai colpi alla testa
+</name>
+</text>
+
+<!-- Hard -->
+<text>
+	<id>453</id>
+	<name>Calore +2
+Armatura +2
+Prob. di parata in mischia +5%
+</name>
+</text>
+
+<!-- Gasmask -->
+<text>
+	<id>454</id>
+	<name>Calore +2
+Filtra l'aria contaminata finché ha condizione; in una zona contaminata la condizione cala di continuo
+</name>
+</text>
+
+<!-- Moto2 -->
+<text>
+	<id>455</id>
+	<name>Calore +2
+Armatura +3
+Prob. di parata in mischia +10%
+</name>
+</text>
+
+<!-- Moto3 -->
+<text>
+	<id>456</id>
+	<name>Calore +2
+Armatura +3
+Prob. di parata in mischia +10%
+</name>
+</text>
+
+<!-- Cap -->
+<text>
+	<id>457</id>
+	<name>Calore +2
+</name>
+</text>
+
+<!-- WarmHat -->
+<text>
+	<id>458</id>
+	<name>Calore +4
+</name>
+</text>
+
+<!-- Ushanka -->
+<text>
+	<id>459</id>
+	<name>Calore +6
+</name>
+</text>
+
+<!-- Beret -->
+<text>
+	<id>460</id>
+	<name>Calore +2
+</name>
+</text>
+
+<!-- Balaklava -->
+<text>
+	<id>461</id>
+	<name>Calore +3
+</name>
+</text>
+
+<!-- Lamp -->
+<text>
+	<id>462</id>
+	<name>Calore +1
+Funziona a batteria
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- Cowboy -->
+<text>
+	<id>463</id>
+	<name>Calore +2
+</name>
+</text>
+
+<!-- Welding -->
+<text>
+	<id>464</id>
+	<name>Calore +1
+Armatura +1
+</name>
+</text>
+
+<!-- Gorka -->
+<text>
+	<id>465</id>
+	<name>Calore +3
+Armatura +5
+Prob. di parata in mischia +10%
+
+Riduce i danni subiti dai colpi alla testa
+</name>
+</text>
+
+<!-- Police Hat -->
+<text>
+	<id>466</id>
+	<name>Calore +2
+</name>
+</text>
+
+<!-- NVG -->
+<text>
+	<id>467</id>
+	<name>Calore +1
+Funziona a batteria
+
+Si può mettere in uno slot come oggetto
+</name>
+</text>
+
+<!-- Bandana -->
+<text>
+	<id>468</id>
+	<name>Calore +2
+Si può strappare in stracci
+</name>
+</text>
+
+<!-- Knight helmet -->
+<text>
+	<id>469</id>
+	<name>Calore +4
+Armatura +5
+Prob. di parata in mischia +15%
+
+Riduce i danni subiti dai colpi alla testa
+</name>
+</text>
+
+<!-- Pilot helmet -->
+<text>
+	<id>470</id>
+	<name>Calore +3
+Armatura +2
+Prob. di parata in mischia +5%
+</name>
+</text>
+
+<!-- m2 helmet -->
+<text>
+	<id>471</id>
+	<name>Calore +3
+Armatura +10
+Prob. di parata in mischia +10%
+
+Riduce i danni subiti dai colpi alla testa
+</name>
+</text>
+
+<!-- m3 helmet -->
+<text>
+	<id>472</id>
+	<name>Calore +3
+Armatura +10
+Prob. di parata in mischia +10%
+
+Riduce i danni subiti dai colpi alla testa
+</name>
+</text>
+
+<!-- gp5 -->
+<text>
+	<id>473</id>
+	<name>Calore +2
+Filtra l'aria contaminata finché ha condizione; in una zona contaminata la condizione cala di continuo
+</name>
+</text>
+
+<!-- joker -->
+<text>
+	<id>474</id>
+	<name>Calore +1
+</name>
+</text>
+
+<!-- tuji -->
+<text>
+	<id>475</id>
+	<name>Calore +3
+Armatura +3
+Prob. di parata in mischia +5%
+
+Riduce i danni subiti dai colpi alla testa
+Può montare un visore notturno e una torcia sotto la canna
+</name>
+</text>
+
+<!-- tuji -->
+<text>
+	<id>476</id>
+	<name>Calore +3
+Armatura +3
+Prob. di parata in mischia +5%
+
+Riduce i danni subiti dai colpi alla testa
+Può montare un visore notturno e una torcia sotto la canna
+</name>
+</text>
+
+<!-- tuji -->
+<text>
+	<id>477</id>
+	<name>Calore +3
+Armatura +3
+Prob. di parata in mischia +5%
+
+Riduce i danni subiti dai colpi alla testa
+Può montare un visore notturno e una torcia sotto la canna
+</name>
+</text>
+
+<!-- tuji -->
+<text>
+	<id>478</id>
+	<name>Calore +3
+Armatura +3
+Prob. di parata in mischia +5%
+
+Riduce i danni subiti dai colpi alla testa
+Può montare un visore notturno e una torcia sotto la canna
+</name>
+</text>
+
+<!-- m2 helmet -->
+<text>
+	<id>479</id>
+	<name>Calore +3
+Armatura +10
+Prob. di parata in mischia +10%
+
+Visore notturno integrato: funziona a batteria
+Riduce i danni subiti dai colpi alla testa
+</name>
+</text>
+
+<!-- Outfits -->
+
+<!-- Hoodie -->
+<text>
+	<id>501</id>
+	<name>Slot +2
+Calore +5
+</name>
+</text>
+
+<!-- Shirt -->
+<text>
+	<id>502</id>
+	<name>Slot +1
+Calore +3
+Si può strappare in stracci
+</name>
+</text>
+
+<!-- Hoodie -->
+<text>
+	<id>504</id>
+	<name>Slot +2
+Calore +5
+</name>
+</text>
+
+<!-- rain -->
+<text>
+	<id>505</id>
+	<name>Slot +2
+Calore +6
+
+Impermeabile, la pioggia non ha effetto
+</name>
+</text>
+
+<!-- rain2 -->
+<text>
+	<id>506</id>
+	<name>Slot +2
+Calore +6
+
+Impermeabile, la pioggia non ha effetto
+</name>
+</text>
+
+<!-- raider jacket -->
+<text>
+	<id>507</id>
+	<name>Slot +2
+Calore +4
+Armatura +2
+Prob. di parata in mischia +5%
+</name>
+</text>
+
+<!-- fur coat -->
+<text>
+	<id>509</id>
+	<name>Slot +1
+Calore +9
+</name>
+</text>
+
+<!-- Gorka -->
+<text>
+	<id>510</id>
+	<name>Slot +3
+Calore +8
+Armatura +2
+Prob. di parata in mischia +10%
+</name>
+</text>
+
+<!-- tshirt -->
+<text>
+	<id>511</id>
+	<name>
+Si può strappare in stracci
+</name>
+</text>
+
+<!-- paramedic -->
+<text>
+	<id>512</id>
+	<name>Slot +2
+Calore +5
+</name>
+</text>
+
+<!-- orel -->
+<text>
+	<id>513</id>
+	<name>Slot +2
+Calore +5
+Armatura +1
+</name>
+</text>
+
+<!-- tracksuit -->
+<text>
+	<id>514</id>
+	<name>Slot +1
+Calore +4
+</name>
+</text>
+
+<!-- Dress -->
+<text>
+	<id>515</id>
+	<name>Slot +1
+Calore +4
+</name>
+</text>
+
+<!-- Down -->
+<text>
+	<id>516</id>
+	<name>Slot +2
+Calore +8
+</name>
+</text>
+
+<!-- Hunter -->
+<text>
+	<id>517</id>
+	<name>Slot +3
+Calore +6
+Armatura +1
+Prob. di parata in mischia +5%
+</name>
+</text>
+
+<!-- Sweater -->
+<text>
+	<id>518</id>
+	<name>Slot +1
+Calore +6
+</name>
+</text>
+
+<!-- Hoodie Red-->
+<text>
+	<id>519</id>
+	<name>Slot +3
+Calore +8
+</name>
+</text>
+
+<!-- fire -->
+<text>
+	<id>520</id>
+	<name>Slot +2
+Calore +5
+Armatura +1
+Prob. di parata in mischia +5%
+
+Ignifugo (indossando anche i pantaloni da pompiere)
+</name>
+</text>
+
+<!-- suolian -->
+<text>
+	<id>521</id>
+	<name>Calore +3
+Armatura +10
+Prob. di parata in mischia +15%
+</name>
+</text>
+
+
+<!-- Melee -->
+
+<!-- Axe -->
+<text>
+	<id>551</id>
+	<name>Danno: 38-63
+Prob. di critico: 25%
+Prob. di parata: 25%
+Intervallo d'attacco: 1.5 s
+
+Può abbattere alberi
+</name>
+</text>
+
+<!-- Shovel -->
+<text>
+	<id>552</id>
+	<name>Danno: 19-31
+Prob. di critico: 15%
+Prob. di parata: 35%
+Intervallo d'attacco: 1.6 s
+
+Si può usare come attrezzo agricolo
+Permette di seppellire i cadaveri dei sopravvissuti
+</name>
+</text>
+
+<!-- Wrench -->
+<text>
+	<id>553</id>
+	<name>Danno: 23-38
+Prob. di critico: 25%
+Prob. di parata: 15%
+Intervallo d'attacco: 1.3 s
+
+Smonta le tue costruzioni e le lamiere delle auto abbandonate
+</name>
+</text>
+
+<!-- Baseball bat -->
+<text>
+	<id>554</id>
+	<name>Danno: 26-44
+Prob. di critico: 25%
+Prob. di parata: 15%
+Intervallo d'attacco: 1 s
+
+Si può creare: mazza spinata (serve filo spinato)
+</name>
+</text>
+
+<!-- Fire axe -->
+<text>
+	<id>555</id>
+	<name>Danno: 45-75
+Prob. di critico: 25%
+Prob. di parata: 25%
+Intervallo d'attacco: 1.6 s
+
+Può abbattere alberi
+Smonta le tue costruzioni e le lamiere delle auto abbandonate
+</name>
+</text>
+
+<!-- Crowbar -->
+<text>
+	<id>556</id>
+	<name>Danno: 19-31
+Prob. di critico: 25%
+Prob. di parata: 15%
+Intervallo d'attacco: 1.2 s
+</name>
+</text>
+
+<!-- Kitchen knife -->
+<text>
+	<id>557</id>
+	<name>Danno: 14-24
+Prob. di critico: 10%
+Prob. di parata: 5%
+Intervallo d'attacco: 0.8 s
+
+Si può scuoiare
+</name>
+</text>
+
+<!-- Hunter knife -->
+<text>
+	<id>558</id>
+	<name>Danno: 15-25
+Prob. di critico: 15%
+Prob. di parata: 5%
+Intervallo d'attacco: 0.8 s
+
+Si può scuoiare
+</name>
+</text>
+
+<!-- Army knife -->
+<text>
+	<id>559</id>
+	<name>Danno: 16-26
+Prob. di critico: 20%
+Prob. di parata: 5%
+Intervallo d'attacco: 0.8 s
+
+Si può scuoiare
+</name>
+</text>
+
+<!-- Pickaxe-->
+<text>
+	<id>560</id>
+	<name>Danno: 33-55
+Prob. di critico: 15%
+Prob. di parata: 35%
+Intervallo d'attacco: 1.3 s
+
+Si può usare come attrezzo agricolo
+</name>
+</text>
+
+<!-- Pitchfork -->
+<text>
+	<id>561</id>
+	<name>Danno: 30-50
+Prob. di critico: 15%
+Prob. di parata: 35%
+Intervallo d'attacco: 1.2 s
+
+Si può usare come attrezzo agricolo
+</name>
+</text>
+
+<!-- Sledgehammer -->
+<text>
+	<id>562</id>
+	<name>Danno: 41-69
+Prob. di critico: 40%
+Prob. di parata: 15%
+Intervallo d'attacco: 1.8 s
+
+Smonta le tue costruzioni e le lamiere delle auto abbandonate
+</name>
+</text>
+
+<!-- Sword -->
+<text>
+	<id>563</id>
+	<name>Un'arma più elegante, ancora affilata e letale
+Danno: 56-94
+Prob. di critico: 35%
+Prob. di parata: 25%
+Intervallo d'attacco: 1.5 s
+
+Può abbattere alberi
+</name>
+</text>
+
+<!-- Pan -->
+<text>
+	<id>564</id>
+	<name>I proiettili riescono a passarlo?
+Danno: 25-41
+Prob. di critico: 40%
+Prob. di parata: 35%
+Intervallo d'attacco: 0.9 s
+
+Si può cucinare: uova fritte (serve uovo + falò), shakshuka (serve uovo + pomodoro + falò)
+carne con peperoni (serve bistecca cruda/coniglio crudo/pollo crudo + peperone + falò)
+</name>
+</text>
+
+<!-- Katana -->
+<text>
+	<id>565</id>
+	<name>Danno: 48-81
+Prob. di critico: 35%
+Prob. di parata: 25%
+Intervallo d'attacco: 1.2 s
+
+Può abbattere alberi
+</name>
+</text>
+
+<!-- Baseball bat+ -->
+<text>
+	<id>566</id>
+	<name>Una mazza da baseball avvolta nel filo spinato che provoca grande dolore alle vittime
+Danno: 38-63
+Prob. di critico: 35%
+Prob. di parata: 20%
+Intervallo d'attacco: 1 s
+</name>
+</text>
+
+<!-- Dianju -->
+<text>
+	<id>567</id>
+	<name>Danno: 0 (spenta)/10 (accesa)
+Prob. di critico: 0% (spenta)/20% (accesa)
+Prob. di parata: 0% (spenta)/40% (accesa)
+Intervallo d'attacco: 0.1 s
+
+Si rifornisce con benzina; accesa consuma carburante di continuo
+Può abbattere alberi (accesa)
+</name>
+</text>
+
+<!-- Fadianji -->
+<text>
+	<id>568</id>
+	<name>Un generatore pesante; per spostarlo servono entrambe le mani
+</name>
+</text>
+
+<!-- Tiepi -->
+<text>
+	<id>569</id>
+	<name>Un'enorme lamiera; per spostarla servono entrambe le mani
+	
+Si può creare: recinzione in lamiera (serve legna), rinforzare un veicolo (servono cannello + veicolo)
+</name>
+</text>
+
+<!-- Fire -->
+<text>
+	<id>570</id>
+	<name>Fa luce mentre la impugni, consumando a poco a poco la condizione
+Dà fuoco ai bersagli
+Danno: 8-13
+Prob. di critico: 0%
+Prob. di parata: 0%
+Intervallo d'attacco: 1.5 s
+
+Accende un kit per falò
+</name>
+</text>
+
+
+<!-- Secret location reveal-->
+<text>
+	<id>150</id>
+	<name>È un luogo segreto!</name>
+</text>
+
+<text>
+	<id>151</id>
+	<name>Chiedi un lancio di rifornimenti!</name>
+</text>
+
+<text>
+	<id>152</id>
+	<name>Carica</name>
+</text>
+
+<text>
+	<id>153</id>
+	<name>Questo veicolo non ha una mitragliatrice</name>
+</text>
+
+<text>
+	<id>154</id>
+	<name>Qui non posso farlo</name>
+</text>
+
+<text>
+	<id>155</id>
+	<name>Scegli la difficoltà
+Alcuni sblocchi si ottengono solo a difficoltà alte
+</name>
+</text>
+
+<text>
+	<id>156</id>
+	<name>Mi serve un'arma con lanciagranate</name>
+</text>
+
+<text>
+	<id>157</id>
+	<name>Munizioni: </name>
+</text>
+
+<text>
+	<id>158</id>
+	<name>Non posso farlo mentre sono malato</name>
+</text>
+
+<text>
+	<id>159</id>
+	<name>Sono troppo debole... non posso ancora farlo</name>
+</text>
+
+<text>
+	<id>160</id>
+	<name>Sto sanguinando!</name>
+</text>
+
+<text>
+	<id>161</id>
+	<name>Rifiuta</name>
+</text>
+
+<text>
+	<id>162</id>
+	<name>Non abbiamo più niente da dirci</name>
+</text>
+
+<!-- Фразы бота при командах-->
+
+
+<text>
+	<id>163</id>
+	<name>Va bene! Andiamo!</name>
+</text>
+
+<text>
+	<id>164</id>
+	<name>Sorveglierò quest'area!</name>
+</text>
+
+<!-- Фразы для сна-->
+
+<text>
+	<id>165</id>
+	<name>Ci sono nemici vicini, ora non posso dormire</name>
+</text>
+
+<text>
+	<id>166</id>
+	<name>Meglio dormire di notte</name>
+</text>
+
+<text>
+	<id>167</id>
+	<name>Puoi dormire di notte. Se sei in forma ti sveglierai alle 6:00 del mattino; se hai fame o sete, prima
+</name>
+</text>
+
+<text>
+	<id>168</id>
+	<name>Dormi</name>
+</text>
+
+<text>
+	<id>169</id>
+	<name>Ora puoi dormire</name>
+</text>
+
+<text>
+	<id>170</id>
+	<name>Qui fa troppo freddo, non riesco a dormire</name>
+</text>
+
+<text>
+	<id>171</id>
+	<name>Ho tanta fame</name>
+</text>
+
+<text>
+	<id>172</id>
+	<name>Ho tanta sete</name>
+</text>
+
+<text>
+	<id>173</id>
+	<name>Sto sanguinando, non posso farlo</name>
+</text>
+
+<text>
+	<id>174</id>
+	<name>Devo dormire in una casa</name>
+</text>
+
+<text>
+	<id>175</id>
+	<name>Non sono in forma, non riesco a dormire</name>
+</text>
+
+<text>
+	<id>176</id>
+	<name>Di giorno non riesco a dormire</name>
+</text>
+
+<text>
+	<id>177</id>
+	<name>Non riesco a dormire</name>
+</text>
+
+<text>
+	<id>178</id>
+	<name>Leggendario</name>
+</text>
+
+<text>
+	<id>179</id>
+	<name>Troppo vicino! Colpirà anche me!</name>
+</text>
+
+<!-- Персонажи -->
+
+<text>
+	<id>180</id>
+	<name>Xavier "Pilota"
+Equipaggiamento iniziale: pantaloni Gorka, maglione, casco da pilota, UMP-45, razzo
+Extra sbloccati: survivalista (liv. 2), ricognitore</name>
+</text>
+
+<text>
+	<id>181</id>
+	<name>Xavier "Pilota"
+Requisito di sblocco: trova 13 siti di schianto militari in una sola partita
+A difficoltà "Leggendario"</name>
+</text>
+
+<text>
+	<id>182</id>
+	<name>Rudolf "Cacciatore"
+Equipaggiamento iniziale: IZh-43, colbacco, munizioni calibro 12 ×10, baionetta 6x4, canna con mulinello
+giacca da caccia, pantaloni da caccia
+Extra sbloccati: cacciatore (liv. 2), vigilanza</name>
+</text>
+
+<text>
+	<id>183</id>
+	<name>Rudolf "Cacciatore"
+Requisito di sblocco: trova e uccidi 3 cervi albini
+A difficoltà "Leggendario"</name>
+</text>
+
+<text>
+	<id>184</id>
+	<name>Taman "Guardia"
+Equipaggiamento iniziale: berretto da poliziotto, giacca Oryol, pantaloni Oryol, AKs-74u, energy drink
+Extra sbloccati: tiratore scelto (liv. 2), contadino di proiettili</name>
+</text>
+
+<text>
+	<id>185</id>
+	<name>Taman "Guardia"
+Requisito di sblocco: uccidi un "Tank" con la mitragliatrice dell'Humvee
+A difficoltà "Leggendario"</name>
+</text>
+
+<text>
+	<id>186</id>
+	<name>Daria "Scienziata"
+Equipaggiamento iniziale: pantaloni da lavoro, grembiule, camicia, tetraciclina, sacca di sangue vuota, vitamine, morfina, benda ×3
+Extra sbloccati: Red+ (liv. 2), velocista</name>
+</text>
+
+<text>
+	<id>187</id>
+	<name>Daria "Scienziata"
+Requisito di sblocco: raggiungi la quinta isola
+A difficoltà "Leggendario"</name>
+</text>
+
+<text>
+	<id>188</id>
+	<name>Affila (+25%)</name>
+</text>
+
+<text>
+	<id>189</id>
+	<name>Pistola Desert Eagle
+Requisito di sblocco: indossa insieme un cappello da cowboy e una camicia e porta una Magnum
+A difficoltà "Normale" o superiore
+Stato attuale:</name>
+</text>
+
+<text>
+	<id>190</id>
+	<name>Pistola Desert Eagle
+Sbloccato
+Posizioni: bunker, armerie</name>
+</text>
+
+<text>
+	<id>191</id>
+	<name>Katana
+Requisito di sblocco: uccidi 100 infetti con un coltello
+A difficoltà "Leggendario"
+Stato attuale:</name>
+</text>
+
+<text>
+	<id>192</id>
+	<name>Katana
+Sbloccato
+Posizioni: armerie</name>
+</text>
+
+<text>
+	<id>193</id>
+	<name>L'arma è più affilata</name>
+</text>
+
+<text>
+	<id>194</id>
+	<name>Quest'arma non si può affilare</name>
+</text>
+
+<text>
+	<id>195</id>
+	<name>Crea corda</name>
+</text>
+
+<text>
+	<id>196</id>
+	<name>Mi servono 3 stracci per farlo</name>
+</text>
+
+<text>
+	<id>197</id>
+	<name>Seguimi!</name>
+</text>
+
+<text>
+	<id>198</id>
+	<name>Pattuglia qui!</name>
+</text>
+
+<text>
+	<id>199</id>
+	<name>Vattene!</name>
+</text>
+
+<text>
+	<id>200</id>
+	<name>Ciao, sopravvissuto!</name>
+</text>
+
+<text>
+	<id>201</id>
+	<name>Qui non posso farlo</name>
+</text>
+
+<text>
+	<id>202</id>
+	<name>Ci sono nemici qui vicino!</name>
+</text>
+
+<text>
+	<id>203</id>
+	<name>Sembra che potrei saltarlo con un'auto</name>
+</text>
+
+<text>
+	<id>204</id>
+	<name>Vuoi davvero saltare sul ponte crollato?
+Non potrai tornare qui, e sul ponte crollato ci sono ancora molti pericoli!</name>
+</text>
+
+<text>
+	<id>205</id>
+	<name>Ciao!</name>
+</text>
+
+<text>
+	<id>206</id>
+	<name>Ehi, sopravvissuto! Puoi aiutarci?</name>
+</text>
+
+<text>
+	<id>207</id>
+	<name>Non sparare! Siamo amici</name>
+</text>
+
+<text>
+	<id>208</id>
+	<name>Ciao</name>
+</text>
+
+<text>
+	<id>209</id>
+	<name>Grazie!</name>
+</text>
+
+<text>
+	<id>210</id>
+	<name>Ehi, sopravvissuto! Abbiamo sentito parlare di te!
+Hai aiutato molte persone in difficoltà
+Vogliamo aiutarti
+Prendi questo, e che Dio ti benedica</name>
+</text>
+
+<text>
+	<id>611</id>
+	<name>Ho imparato qualcosa da questo!</name>
+</text>
+
+<text>
+	<id>612</id>
+	<name>Leggi</name>
+</text>
+
+<text>
+	<id>613</id>
+	<name>Credevo di essere immortale, ma purtroppo non lo sono</name>
+</text>
+
+<text>
+	<id>614</id>
+	<name>minuti</name>
+</text>
+
+<text>
+	<id>615</id>
+	<name>Crea telo</name>
+</text>
+
+<text>
+	<id>616</id>
+	<name>Nascondiglio</name>
+</text>
+
+<text>
+	<id>617</id>
+	<name>•Fame e sete aumentano lentamente
+•Clima mite
+•Gli NPC infliggono meno danni ai giocatori
+</name>
+</text>
+
+<text>
+	<id>618</id>
+	<name>•Fame e sete aumentano moderatamente
+•Clima normale
+•Gli NPC infliggono danni normali ai giocatori
+</name>
+</text>
+
+<text>
+	<id>619</id>
+	<name>•Fame e sete aumentano più in fretta
+•Clima freddo
+•Gli NPC infliggono più danni ai giocatori
+•Più infetti in alcuni luoghi
+</name>
+</text>
+
+<text>
+	<id>620</id>
+	<name>•Fame e sete aumentano più in fretta
+•Clima estremo
+•Gli attacchi a distanza degli NPC possono colpire alla testa
+•Più infetti in alcuni luoghi
+•Le aree inesplorate non compaiono più sulla minimappa
+</name>
+</text>
+
+<text>
+	<id>621</id>
+	<name>Inizia
+</name>
+</text>
+
+<text>
+	<id>622</id>
+	<name>Vuoi davvero andare alla quinta isola?
+Non potrai tornare
+</name>
+</text>
+
+<text>
+	<id>623</id>
+	<name>Vuoi davvero andare alla quinta isola?
+Non potrai tornare
+</name>
+</text>
+
+<text>
+	<id>624</id>
+	<name>La condizione della canna da pesca è troppo bassa
+</name>
+</text>
+
+<text>
+	<id>625</id>
+	<name>Crea molotov
+</name>
+</text>
+
+<text>
+	<id>626</id>
+	<name>MOLOTOV E CORDA
+</name>
+</text>
+
+<text>
+	<id>627</id>
+	<name>Stracci ×3 = corda
+</name>
+</text>
+
+<text>
+	<id>628</id>
+	<name>Whisky + razzo = molotov
+</name>
+</text>
+
+<text>
+	<id>629</id>
+	<name>NASCONDERE RIFORNIMENTI
+</name>
+</text>
+
+<text>
+	<id>630</id>
+	<name>Sacchi di iuta ×2 = telo
+</name>
+</text>
+
+<text>
+	<id>631</id>
+	<name>Telo + legna = nascondiglio
+I rifornimenti nascosti all'interno non spariscono mai
+</name>
+</text>
+
+<text>
+	<id>632</id>
+	<name>Mike "Designer"
+Requisito di sblocco: raggiungi l'isola sconosciuta
+A difficoltà "Leggendario"
+</name>
+</text>
+
+<text>
+	<id>633</id>
+	<name>Mike "Designer"
+Equipaggiamento iniziale: felpa fantastica, pantaloni da lavoro, spada, Vector, energy drink ×4, munizioni .45 ACP ×60
+Extra sbloccati: tiratore scelto, ricognitore, velocista, picchiatore</name>
+</text>
+
+<text>
+	<id>634</id>
+	<name>Cerotto
+Requisito di sblocco: fuggi con Emilio "Doc", Billy "Il rosso" o Dave "Il pugile"</name>
+</text>
+
+<text>
+	<id>635</id>
+	<name>Accendino
+Requisito di sblocco: fuggi con Lee "Il maniaco", Sergey "Lo slavo" o John "Il motociclista"</name>
+</text>
+
+<text>
+	<id>636</id>
+	<name>Fumogeno
+Requisito di sblocco: fuggi con Ganzo "Il drago", Tom "Survivor" o Garry "Il veterano"</name>
+</text>
+
+<text>
+	<id>637</id>
+	<name>Mirino laser
+Requisito di sblocco: fuggi con Kate "Turista", Jasmine "Taglialegna" o Aika "La reporter"</name>
+</text>
+
+<text>
+	<id>638</id>
+	<name>Tessera magnetica
+Requisito di sblocco: fuggi con Xavier "Pilota", Rudolf "Cacciatore", Taman "Guardia" o Daria "Scienziata"</name>
+</text>
+
+<text>
+	<id>639</id>
+	<name>...Ripeto! Vi sentiamo! Saremo lì tra un giorno! Resistete...</name>
+</text>
+
+<text>
+	<id>640</id>
+	<name>Prova con la radio
+Contattare i sopravvissuti nei dintorni?</name>
+</text>
+
+<text>
+	<id>641</id>
+	<name>Fuma</name>
+</text>
+
+<text>
+	<id>642</id>
+	<name>Proteggi</name>
+</text>
+
+<text>
+	<id>643</id>
+	<name>Concima</name>
+</text>
+
+<text>
+	<id>644</id>
+	<name>Oggetti</name>
+</text>
+
+<text>
+	<id>645</id>
+	<name>Cerotto
+Sbloccato
+Posizioni: ospedali, città</name>
+</text>
+
+<text>
+	<id>646</id>
+	<name>Accendino
+Sbloccato
+Posizioni: caserme dei pompieri, magazzini</name>
+</text>
+
+<text>
+	<id>647</id>
+	<name>Fumogeno
+Sbloccato
+Posizioni: bunker, basi militari</name>
+</text>
+
+<text>
+	<id>648</id>
+	<name>Mirino laser
+Sbloccato
+Posizioni: bunker, basi militari</name>
+</text>
+
+<text>
+	<id>649</id>
+	<name>Tessera magnetica
+Sbloccato
+Posizioni: portato dagli ufficiali infetti</name>
+</text>
+
+<text>
+	<id>650</id>
+	<name>Mi serve fuoco per accenderlo</name>
+</text>
+
+<text>
+	<id>651</id>
+	<name>Non posso dormire, non posso perdere l'elicottero di soccorso</name>
+</text>
+
+<text>
+	<id>652</id>
+	<name>Non posso andare nel bunker, non posso perdere l'elicottero di soccorso</name>
+</text>
+
+<text>
+	<id>653</id>
+	<name>Ehi, sopravvissuto! Sono Boris, benvenuto a bordo!</name>
+</text>
+
+<text>
+	<id>654</id>
+	<name>Nadia, voliamo verso est: fai il segnale 4316!</name>
+</text>
+
+<text>
+	<id>655</id>
+	<name>Sopravvissuto fuggito</name>
+</text>
+
+<text>
+	<id>656</id>
+	<name>Devo tornare alla radio!</name>
+</text>
+
+<text>
+	<id>657</id>
+	<name>Isola sconosciuta n.</name>
+</text>
+
+<text>
+	<id>658</id>
+	<name>Pronto a usare l'ascensore?
+Non potrai tornare</name>
+</text>
+
+<text>
+	<id>659</id>
+	<name>Questa porta richiede una tessera magnetica</name>
+</text>
+
+<text>
+	<id>660</id>
+	<name>Mi serve una pianta</name>
+</text>
+
+<text>
+	<id>661</id>
+	<name>Tastiera (WASD)</name>
+</text>
+
+<text>
+	<id>662</id>
+	<name>Grazie!</name>
+</text>
+
+<text>
+	<id>663</id>
+	<name>Crea silenziatore improvvisato</name>
+</text>
+
+<text>
+	<id>664</id>
+	<name>Combina</name>
+</text>
+
+<text>
+	<id>665</id>
+	<name>Costruisci letto</name>
+</text>
+
+<text>
+	<id>666</id>
+	<name>Bob "Squadra dei banditi neri"
+Requisito di sblocco: sblocca tutti i personaggi
+</name>
+</text>
+
+<text>
+	<id>667</id>
+	<name>Bob "Squadra dei banditi neri"
+Equipaggiamento iniziale: elmetto Gorka, mantello, pantaloni da lavoro, giubbotto antiproiettile, AKM, munizioni 7.62x39 ×50, cinghia per fucile
+Extra sbloccati: tiratore scelto (liv. 2), ricognitore (liv. 2)
+Fazione dei banditi neri: karma -100, i compagni partono con lo stesso abbigliamento, i banditi neri non ti attaccano
+</name>
+</text>
+
+<text>
+	<id>668</id>
+	<name>•Include tutte le impostazioni della difficoltà Leggendario
+•Tutti i personaggi partono con l'equipaggiamento di base
+•Tutte le modifiche positive forzate su disattivato
+•Tutte le modifiche negative forzate su attivato
+•Funzioni di espansione disattivate
+</name>
+</text>
+
+
+
+
+<text>
+	<id>700</id>
+	<name>Calore +3
+Velocità di movimento +10%</name>
+</text>
+
+<text>
+	<id>701</id>
+	<name>Ignora la penalità per il saccheggio dei cadaveri
+Calore +1
+Prob. di parata in mischia +5%</name>
+</text>
+
+<text>
+	<id>702</id>
+	<name>Una tuta protettiva di livello A ermetica
+	
+Con condizione almeno 50%: protegge da pioggia, radiazioni e contatto chimico
+Si può sigillare contro l'aria contaminata per 2 minuti</name>
+</text>
+
+<text>
+	<id>703</id>
+	<name>Una tuta protettiva di livello C con protezione di base
+	
+Con condizione almeno 50%: protegge da pioggia e contatto chimico
+</name>
+</text>
+
+<text>
+	<id>704</id>
+	<name>Tamburo da 20 colpi calibro 12
+
+Compatibile con: Saiga-12K
+</name>
+</text>
+
+<text>
+	<id>705</id>
+	<name>Cambia il colore di maglie, pantaloni, zaini e veicoli
+</name>
+</text>
+
+<text>
+	<id>706</id>
+	<name>Calore +1
+Funziona a batteria
+</name>
+</text>
+
+<text>
+	<id>707</id>
+	<name>Calore +1
+Funziona a batteria
+</name>
+</text>
+
+<text>
+	<id>708</id>
+	<name>Sangue +50
+Effetto: ignora le radiazioni per un po'
+Durata: 120 s
+</name>
+</text>
+
+<text>
+	<id>709</id>
+	<name>Fa uscire il cane o lo richiama
+Il cane può portarti il primo oggetto che tocca
+</name>
+</text>
+
+<text>
+	<id>710</id>
+	<name>Sangue +10
+Effetto: prob. di colpo alla testa, prob. di parata e velocità di movimento +20% ciascuna
+Durata: 120 s
+Pila max: 3
+</name>
+</text>
+
+<text>
+	<id>711</id>
+	<name>Tuta protettiva militare; sopra si possono indossare una tuta ghillie, un giubbotto in kevlar o l'armatura pesante M
+
+Con condizione almeno 50%: protegge da pioggia, radiazioni e contatto chimico
+Si può sigillare contro l'aria contaminata per 2 minuti</name>
+</text>
+
+<text>
+	<id>712</id>
+	<name>Rivela la mappa della prossima isola in cui andrai</name>
+</text>
+
+<text>
+	<id>713</id>
+	<name>Una tuta protettiva di livello B che protegge dalle radiazioni
+	
+Con condizione almeno 50%: protegge da pioggia, radiazioni e contatto chimico</name>
+</text>
+
+<text>
+	<id>714</id>
+	<name>Si può creare: letto (serve legna)</name>
+</text>
+
+<text>
+	<id>715</id>
+	<name>Doppio tamburo da 95 colpi 5.45x39
+
+Compatibile con: AK-74, AKs-74u
+</name>
+</text>
+
+<text>
+	<id>716</id>
+	<name>Permette al tuo cane di attaccare</name>
+</text>
+
+<text>
+	<id>717</id>
+	<name>Il tuo cane raccoglie da solo oggetti uguali a quello che porta
+Gli oggetti raccolti automaticamente non si possono portare sull'isola successiva</name>
+</text>
+
+<text>
+	<id>718</id>
+	<name>Cibo +10
+Acqua +10
+Pila max: 3
+
+Si può cucinare: uova fritte (servono falò + padella), shakshuka (servono pomodoro + falò + padella)
+</name>
+</text>
+
+<text>
+	<id>719</id>
+	<name>Cibo +25
+Acqua +10
+50% di probabilità di ammalarsi dopo averlo mangiato
+
+Si può cuocere sul fuoco
+
+Si può cucinare: carne con peperoni (serve peperone + falò + padella)
+</name>
+</text>
+
+<text>
+	<id>720</id>
+	<name>Cibo +35
+Acqua +10
+Sangue +20
+</name>
+</text>
+
+<text>
+	<id>721</id>
+	<name>Dispersione -1
+Prob. di colpo alla testa +5%
+
+Compatibile con: FNX, Glock, Desert Eagle, Remington
+</name>
+</text>
+
+<text>
+	<id>722</id>
+	<name>Offre un po' di silenziamento
+
+Compatibile con: FNX, Colt 1911, Glock, Desert Eagle
+MAC-10, Mini-UZI, MP5K, UMP-45
+Bizon, Vector
+</name>
+</text>
+
+<text>
+	<id>723</id>
+	<name>Montata su una pistola, illumina una piccola zona di notte
+
+Compatibile con: FNX, Colt 1911, Glock
+</name>
+</text>
+
+<text>
+	<id>724</id>
+	<name>Cibo +20
+Acqua +5
+Sangue +5
+Salute +5
+Rigenerazione del sangue raddoppiata per 10 s
+</name>
+</text>
+
+<text>
+	<id>725</id>
+	<name>Cibo +60
+Acqua +15
+Sangue +30
+Salute +30
+Rigenerazione del sangue raddoppiata per 60 s
+</name>
+</text>
+
+<text>
+	<id>726</id>
+	<name>Cibo +35
+Acqua +20
+Sangue +10
+Salute +10
+Rigenerazione del sangue raddoppiata per 30 s
+</name>
+</text>
+
+<text>
+	<id>727</id>
+	<name>Un faro che fa luce; per funzionare serve un generatore
+</name>
+</text>
+
+<text>
+	<id>728</id>
+	<name>Cibo +5
+Salute -10
+Pila max: 10
+
+Ripristina la condizione di una canna da pesca
+</name>
+</text>
+
+<text>
+	<id>729</id>
+	<name>Esplode dopo essere stato lanciato
+</name>
+</text>
+
+<text>
+	<id>730</id>
+	<name>Una pistola maneggevole, amata dai più
+Danno: 21-35
+Dispersione: 6
+Velocità di mira: 4
+Rinculo: 9
+Dispersione in movimento: 2
+Munizioni: .45 ACP
+Caricatore: 15
+</name>
+</text>
+
+<text>
+	<id>731</id>
+	<name>Una pistola spesso usata in battaglia dall'esercito USA
+Danno: 18-30
+Dispersione: 6
+Velocità di mira: 4
+Rinculo: 10
+Dispersione in movimento: 2
+Munizioni: .45 ACP
+Caricatore: 7
+</name>
+</text>
+
+<text>
+	<id>732</id>
+	<name>Una delle pistole più potenti al mondo
+Danno: 34-56
+Dispersione: 6
+Velocità di mira: 2
+Rinculo: 15
+Dispersione in movimento: 3
+Munizioni: .357
+Caricatore: 6
+</name>
+</text>
+
+<text>
+	<id>733</id>
+	<name>Una pistola per i sommozzatori d'assalto della marina
+Silenziatore integrato
+Danno: 11-19
+Dispersione: 4
+Velocità di mira: 4
+Rinculo: 9
+Dispersione in movimento: 3
+Munizioni: 22 LR
+Caricatore: 10
+</name>
+</text>
+
+<text>
+	<id>734</id>
+	<name>Una pistola prodotta in Austria
+Danno: 15-25
+Dispersione: 5
+Velocità di mira: 4
+Rinculo: 10
+Dispersione in movimento: 2
+Munizioni: 9 mm
+Caricatore: 18
+</name>
+</text>
+
+<text>
+	<id>735</id>
+	<name>Versione a canne mozze del fucile IZh-43
+Danno: 22-188
+Dispersione: 13
+Velocità di mira: 3
+Rinculo: 20
+Dispersione in movimento: 2
+Munizioni: calibro 12
+Caricatore: 2
+</name>
+</text>
+
+<text>
+	<id>736</id>
+	<name>Versione a canna mozza del fucile Mosin Nagant
+Danno: 79-131
+Dispersione: 12
+Velocità di mira: 3
+Rinculo: 25
+Dispersione in movimento: 1
+Munizioni: 7.62x54
+Caricatore: 5
+</name>
+</text>
+
+<text>
+	<id>737</id>
+	<name>Una pistola Colt incisa con cura
+Danno: 18-30
+Dispersione: 5
+Velocità di mira: 4
+Rinculo: 10
+Dispersione in movimento: 2
+Munizioni: .45 ACP
+Caricatore: 12
+</name>
+</text>
+
+<text>
+	<id>738</id>
+	<name>Versione a canna mozza della carabina a leva Rossi M92
+Danno: 34-56
+Dispersione: 11
+Velocità di mira: 3
+Rinculo: 17
+Dispersione in movimento: 2
+Munizioni: .357
+Caricatore: 7
+</name>
+</text>
+
+<text>
+	<id>739</id>
+	<name>Piccola e leggera, la preferita degli ufficiali sovietici
+Danno: 18-30
+Dispersione: 8
+Velocità di mira: 4
+Rinculo: 10
+Dispersione in movimento: 2
+Munizioni: 9x18
+Caricatore: 8
+</name>
+</text>
+
+<text>
+	<id>740</id>
+	<name>Un'arma sovietica da omicidio mirato; forse qualcuno ti sta mirando alla testa proprio ora
+Silenziatore integrato
+Danno: 18-30
+Dispersione: 9
+Velocità di mira: 4
+Rinculo: 8
+Dispersione in movimento: 2
+Munizioni: 9x18
+Caricatore: 8
+</name>
+</text>
+
+<text>
+	<id>741</id>
+	<name>La preferita dei collezionisti d'armi
+Danno: 30-50
+Dispersione: 6
+Velocità di mira: 3
+Rinculo: 13
+Dispersione in movimento: 2
+Munizioni: .357
+Caricatore: 9
+</name>
+</text>
+
+<text>
+	<id>742</id>
+	<name>Può sembrare antiquata, ma funziona ancora
+Danno: 45-540
+Dispersione: 8
+Velocità di mira: 3
+Rinculo: 6
+Dispersione in movimento: 2
+Munizioni: granate da 40 mm
+Caricatore: 1
+</name>
+</text>
+
+<text>
+	<id>743</id>
+	<name>Versione a canne mozze del fucile doppietta Blaze
+Danno: 71-119
+Dispersione: 12
+Velocità di mira: 3
+Rinculo: 10
+Dispersione in movimento: 2
+Munizioni: .308
+Caricatore: 2
+</name>
+</text>
+
+<text>
+	<id>744</id>
+	<name>Contiene un solo colpo, ma il mirino integrato le dà una precisione altissima
+Mirino integrato: prob. di colpo alla testa +25%, gittata +50%
+Danno: 79-131
+Dispersione: 1
+Velocità di mira: 2
+Rinculo: 25
+Dispersione in movimento: 2
+Munizioni: .308
+Caricatore: 1
+</name>
+</text>
+
+<text>
+	<id>745</id>
+	<name>Una delle armi più famose al mondo, prodotta negli USA
+Danno: 15-25
+Dispersione: 10
+Velocità di mira: 3
+Rinculo: 2
+Dispersione in movimento: 0
+Cadenza: 650 colpi/min
+Munizioni: 9 mm
+Caricatore: 30
+</name>
+</text>
+
+<text>
+	<id>746</id>
+	<name>Una pistola mitragliatrice leggera prodotta in Israele
+Danno: 18-30
+Dispersione: 10
+Velocità di mira: 3
+Rinculo: 2
+Dispersione in movimento: 0
+Cadenza: 600 colpi/min
+Munizioni: .45 ACP
+Caricatore: 22
+</name>
+</text>
+
+<text>
+	<id>747</id>
+	<name>Un esplosivo potentissimo; una volta piazzato e attivato il timer, attira di continuo gli infetti
+Esplode dopo un conto alla rovescia di 15 s
+</name>
+</text>
+
+<text>
+	<id>748</id>
+	<name>Oggetto estetico
+Un cappello rosso festivo
+
+*Dal pacchetto di Natale*
+</name>
+</text>
+
+<text>
+	<id>749</id>
+	<name>Un regalo dell'inverno
+	
+*Dal pacchetto di Natale*
+</name>
+</text>
+
+<text>
+	<id>750</id>
+	<name>Se hai stomaco e nessun limite morale, in caso di emergenza si può mangiare
+	
+Cibo +15
+Acqua +10
+Salute -10
+100% di probabilità di ammalarsi dopo averlo mangiato
+</name>
+</text>
+
+<text>
+	<id>751</id>
+	<name>Se hai stomaco e nessun limite morale, in caso di emergenza si può mangiare
+
+Cibo +25
+Acqua +10
+Salute -10
+50% di probabilità di ammalarsi dopo averlo mangiato
+</name>
+</text>
+
+<text>
+	<id>752</id>
+	<name>Slot +2
+</name>
+</text>
+
+<text>
+	<id>753</id>
+	<name>Slot +1
+Slot per attrezzi +3
+Contiene coltelli, fiammiferi, accendini, razzi e borracce
+</name>
+</text>
+
+<text>
+	<id>754</id>
+	<name>Slot +1
+Slot medici +3
+Contiene qualsiasi fornitura medica e medicinale
+</name>
+</text>
+
+<text>
+	<id>755</id>
+	<name>Ripone o estrae un'arma principale
+</name>
+</text>
+
+<text>
+	<id>756</id>
+	<name>Si porta in vita e permette di tenere un'arma secondaria in più
+</name>
+</text>
+
+
+<text>
+	<id>757</id>
+	<name>Ignora la penalità per il saccheggio dei cadaveri
+Calore +2
+Prob. di critico in mischia +5%
+</name>
+</text>
+
+<text>
+	<id>758</id>
+	<name>Per: OSV-96
+Pila max: 30
+</name>
+</text>
+
+<text>
+	<id>759</id>
+	<name>Acqua +12
+Ogni uso consuma 25% della capacità
+
+Filtra l'acqua del lago; poi le pastiglie di carbone ripristinano il filtro
+Si può riempire a una pompa dell'acqua
+Lasciala a terra quando piove per raccogliere l'acqua piovana
+</name>
+</text>
+
+<text>
+	<id>760</id>
+	<name>Acqua +12
+Ogni uso consuma 25% della capacità
+
+Filtra l'acqua del lago; poi le pastiglie di carbone ripristinano il filtro
+Si può riempire a una pompa dell'acqua
+Lasciala a terra quando piove per raccogliere l'acqua piovana
+</name>
+</text>
+
+<text>
+	<id>761</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>762</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>763</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>764</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>765</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>766</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>767</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>768</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>769</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>770</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>771</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>772</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>773</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>774</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>775</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>776</id>
+	<name>Contiene munizioni fino a 10x il limite della pila
+</name>
+</text>
+
+<text>
+	<id>777</id>
+	<name>Cibo +10
+Acqua +20
+Pila max: 3
+</name>
+</text>
+
+<text>
+	<id>778</id>
+	<name>In questo sacco c'è una gallina viva
+Una gallina liberata non sparisce mai e non si allontana da una mangiatoia
+</name>
+</text>
+
+<text>
+	<id>779</id>
+	<name>In questo sacco c'è un maiale vivo
+Un maiale liberato non sparisce mai e non si allontana da una mangiatoia
+</name>
+</text>
+
+<text>
+	<id>780</id>
+	<name>Un pezzo di carne di lupo dal sapore non granché, come gran parte della carne di predatore
+e siccome si è nutrito di infetti, può avvelenarti
+
+Cibo +20
+Acqua +10
+Salute -10
+50% di probabilità di ammalarsi dopo averlo mangiato
+50% di probabilità di avvelenarsi dopo averlo mangiato
+
+Si può cuocere sul fuoco
+</name>
+</text>
+
+<text>
+	<id>781</id>
+	<name>Un pezzo di carne di lupo dal sapore non granché, come gran parte della carne di predatore
+e siccome si è nutrito di infetti, può avvelenarti
+
+Cibo +40
+Acqua +10
+Salute -10
+50% di probabilità di avvelenarsi dopo averlo mangiato
+</name>
+</text>
+
+<text>
+	<id>782</id>
+	<name>Un pezzo di carne d'orso dal sapore non granché, come gran parte della carne di predatore
+e siccome si è nutrito di infetti, può avvelenarti
+
+Cibo +30
+Acqua +10
+Salute -10
+50% di probabilità di ammalarsi dopo averlo mangiato
+50% di probabilità di avvelenarsi dopo averlo mangiato
+
+Si può cuocere sul fuoco
+</name>
+</text>
+
+<text>
+	<id>783</id>
+	<name>Un pezzo di carne d'orso dal sapore non granché, come gran parte della carne di predatore
+e siccome si è nutrito di infetti, può avvelenarti
+
+Cibo +60
+Acqua +10
+Salute -10
+50% di probabilità di avvelenarsi dopo averlo mangiato
+</name>
+</text>
+
+<text>
+	<id>784</id>
+	<name>Si può creare: letto (serve legna)</name>
+</text>
+
+<text>
+	<id>785</id>
+	<name>Danno: 71-119/22-188
+Dispersione: 12     Velocità di mira: 3
+Rinculo: 10     Dispersione in movimento: 2
+Munizioni: .308/calibro 12     Caricatore: 2/1
+
+Danno: 38-63     Prob. di critico: 25%
+Prob. di parata: 25%     Intervallo d'attacco: 1.5 s
+
+Può abbattere alberi
+Si può mettere in uno slot come oggetto</name>
+</text>
+
+<text>
+	<id>786</id>
+	<name>Oggetto estetico
+Una testa di zucca festiva con un debole bagliore all'interno
+
+*Dal pacchetto di Halloween*</name>
+</text>
+
+<text>
+	<id>787</id>
+	<name>Oggetto estetico
+"Brucialo!"
+
+*Dal pacchetto di Halloween*</name>
+</text>
+
+<text>
+	<id>788</id>
+	<name>Si può mettere su una tenda per renderla più festiva
+Per funzionare serve un generatore
+
+*Dal pacchetto di Natale*</name>
+</text>
+
+<text>
+	<id>789</id>
+	<name>Una pistola mitragliatrice compatta alimentata da caricatore rimovibile
+Danno: 18-30
+Dispersione: 10
+Velocità di mira: 3
+Rinculo: 2
+Dispersione in movimento: 0
+Cadenza: 900 colpi/min
+Munizioni: 9x18
+Caricatore: 20
+
+Si può mettere in uno slot come oggetto</name>
+</text>
+
+<text>
+	<id>790</id>
+	<name>Dispersione -3
+Prob. di colpo alla testa +25%
+Gittata di mira +50%
+
+Compatibile con: AK-74, AN-94, AKM, Groza
+SVD, VSS, OSV-96</name>
+</text>
+
+<text>
+	<id>791</id>
+	<name>Silenzia un'arma da fuoco
+
+Compatibile con: SVD, SV-98, PKM</name>
+</text>
+
+<text>
+	<id>792</id>
+	<name>Silenzia un'arma da fuoco
+
+Compatibile con: FN-FAL, M14</name>
+</text>
+
+<text>
+	<id>793</id>
+	<name>Ignora la penalità per il saccheggio dei cadaveri
+Calore +3</name>
+</text>
+
+<text>
+	<id>794</id>
+	<name>Ignora la penalità per il saccheggio dei cadaveri
+Calore +2
+Prob. di critico in mischia +5%
+Prob. di parata in mischia +5%</name>
+</text>
+
+<text>
+	<id>795</id>
+	<name>Calore +2
+Velocità di movimento +15%</name>
+</text>
+
+<text>
+	<id>796</id>
+	<name>Ignora il rallentamento della palude
+Calore +2
+Velocità di movimento +5%</name>
+</text>
+
+<text>
+	<id>797</id>
+	<name>Cibo +15
+Acqua +20
+</name>
+</text>
+
+<text>
+	<id>798</id>
+	<name>Cibo +25
+Acqua +10
+</name>
+</text>
+
+<text>
+	<id>799</id>
+	<name>Cibo da +0 a 40
+Acqua da +0 a 20
+Salute da -0 a 20
+</name>
+</text>
+
+<text>
+	<id>800</id>
+	<name>Cibo +15
+Acqua +10
+</name>
+</text>
+
+<text>
+	<id>801</id>
+	<name>Danno: 30-50
+Prob. di critico: 25%
+Prob. di parata: 10%
+Intervallo d'attacco: 0.8 s
+
+Si può scuoiare
+
+Dà a un'arma da fuoco attacchi e parate in mischia
+Compatibile con: AKs-74u, AN-94, AK-74, AKM
+</name>
+</text>
+
+<text>
+	<id>802</id>
+	<name>Danno: 30-50
+Prob. di critico: 25%
+Prob. di parata: 10%
+Intervallo d'attacco: 0.8 s
+
+Si può scuoiare
+
+Dà a un'arma da fuoco attacchi e parate in mischia
+Compatibile con: M4, M16A2, L85, AUG, M249
+</name>
+</text>
+
+
+<text>
+	<id>803</id>
+	<name>Una chiave misteriosa; forse apre una porta in qualche zona pericolosa
+
+È un oggetto della storia e non ricompare</name>
+</text>
+
+<text>
+	<id>804</id>
+	<name>Una tessera d'accesso dalla zona ad alta radioattività; apre il cancello speciale del bunker dell'isola C
+
+È un oggetto della storia e non ricompare</name>
+</text>
+
+
+<text>
+	<id>64</id>
+	<name>Impugnatura AK🔄Impugnatura per slitta  Silenziatore 5.45🔄Silenziatore 5.56
+Lanciagranate GP-25🔄Lanciagranate M203
+Granata da 40 mm🔄Granata VOG
+Magpull🔄Bandoliera  Mirino ACOG🔄Mirino PSO-1
+Kit di pulizia🔄Cannello  Pipsi🔄Nota-Cola
+Mirino 1PN51🔄Mirino PVS-4
+Tamburo C-MAG (5.45)🔄Tamburo C-MAG (5.56)
+Tamburo 7.62x39🔄Tamburo calibro 12
+</name>
+</text>
+
+<text>
+	<id>65</id>
+	<name>Slot +6
+Questa funzione conserva gli oggetti all'interno per la partita successiva
+</name>
+</text>
+
+<text>
+	<id>66</id>
+	<name>Durante il posizionamento, annullare con X non restituisce più l'oggetto: viene conservato all'interno
+</name>
+</text>
+
+<text>
+	<id>67</id>
+	<name>L'elenco dei rifornimenti casuali si rinnova ogni giorno alle 0:00
+</name>
+</text>
+
+</list>

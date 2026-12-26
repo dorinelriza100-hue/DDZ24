@@ -1,0 +1,3275 @@
+<?xml version="1.0" ?>
+
+<list>
+<!-- Main menu buttons-->
+<text>
+	<id>1</id>
+	<name>New game</name>
+</text>
+
+<text>
+	<id>2</id>
+	<name>Continue</name>
+</text>
+
+<text>
+	<id>3</id>
+	<name>Achievements</name>
+</text>
+
+<text>
+	<id>4</id>
+	<name>Communities</name>
+</text>
+
+<text>
+	<id>5</id>
+	<name>Changelog</name>
+</text>
+
+<text>
+	<id>6</id>
+	<name>Log out</name>
+</text>
+
+<text>
+	<id>7</id>
+	<name>Novice</name>
+</text>
+
+<text>
+	<id>8</id>	
+	<name>Regular</name>
+</text>
+
+<text>
+	<id>9</id>
+	<name>Veteran</name>
+</text>
+
+<text>
+	<id>10</id>
+	<name>Back</name>
+</text>
+
+<text>
+	<id>11</id>
+	<name>Resume</name>
+</text>
+
+<!-- Main menu player achieves labels-->
+
+<text>
+	<id>12</id>
+	<name>Minutes alive</name>
+</text>
+
+<text>
+	<id>13</id>
+	<name>infected killed</name>
+</text>
+
+<text>
+	<id>14</id>
+	<name>Bandits killed</name>
+</text>
+
+<text>
+	<id>15</id>
+	<name>Difficulty</name>
+</text>
+
+<!-- Level loading-->
+
+<text>
+	<id>16</id>
+	<name>Generating world</name>
+</text>
+
+<text>
+	<id>18</id>
+	<name>Placing roads (step 1)</name>
+</text>
+
+<text>
+	<id>19</id>
+	<name>Placing roads (step 2)</name>
+</text>
+
+<text>
+	<id>20</id>
+	<name>Adding secret places</name>
+</text>
+
+<text>
+	<id>21</id>
+	<name>Tilemap drawings</name>
+</text>
+
+<text>
+	<id>22</id>
+	<name>Creating minimap</name>
+</text>
+
+<!-- Menu btns-->
+
+<text>
+	<id>23</id>
+	<name>Skip Tutorial</name>
+</text>
+
+<text>
+	<id>24</id>
+	<name>Yes</name>
+</text>
+
+<text>
+	<id>25</id>
+	<name>No</name>
+</text>
+
+<text>
+	<id>26</id>
+	<name>Are you sure you want to skip the tutorial?</name>
+</text>
+
+<!--MENU ADDITIONS -->
+
+<text>
+	<id>27</id>
+	<name>Character</name>
+</text>
+
+<text>
+	<id>28</id>
+	<name>Overall stats</name>
+</text>
+
+<text>
+	<id>29</id>
+	<name>Minutes alive:</name>
+</text>
+
+<text>
+	<id>30</id>
+	<name>Infected killed total:</name>
+</text>
+
+<text>
+	<id>31</id>
+	<name>Bandits killed total:</name>
+</text>
+
+<text>
+	<id>32</id>
+	<name>Deaths</name>
+</text>
+
+<text>
+	<id>33</id>
+	<name>Movement: By tap</name>
+</text>
+
+<text>
+	<id>34</id>
+	<name>Movement: Stick</name>
+</text>
+
+<text>
+	<id>35</id>
+	<name>Sounds: ON</name>
+</text>
+
+<text>
+	<id>36</id>
+	<name>Sounds: OFF</name>
+</text>
+
+<text>
+	<id>37</id>
+	<name>Go to menu</name>
+</text>
+
+<text>
+	<id>38</id>
+	<name>Bronze</name>
+</text>
+
+<text>
+	<id>39</id>
+	<name>Silver</name>
+</text>
+
+<text>
+	<id>40</id>
+	<name>Gold</name>
+</text>
+
+<!-- level changing dialog window -->
+
+<text>
+	<id>41</id>
+	<name>Ok</name>
+</text>
+
+<text>
+	<id>42</id>
+	<name>You need wood piles to repair this boat.</name>
+</text>
+
+<text>
+	<id>43</id>
+	<name>You need a duct tape to repair this boat.</name>
+</text>
+
+<text>
+	<id>44</id>
+	<name>Repair</name>
+</text>
+
+<text>
+	<id>45</id>
+	<name>Leave</name>
+</text>
+
+<text>
+	<id>46</id>
+	<name>You can repair this boat with wood piles you have.</name>
+</text>
+
+<text>
+	<id>47</id>
+	<name>You can repair this boat with a duct tape you have.</name>
+</text>
+
+<text>
+	<id>48</id>
+	<name>Ready</name>
+</text>
+
+<text>
+	<id>49</id>
+	<name>Not ready</name>
+</text>
+
+<text>
+	<id>50</id>
+	<name>Boat is repaired, are you ready to move to the next island? You will be unable to come back.</name>
+</text>
+
+<text>
+	<id>51</id>
+	<name>Select</name>
+</text>
+
+<text>
+	<id>52</id>
+	<name>Supplies will be dropped after the video ad.</name>
+</text>
+
+<text>
+	<id>53</id>
+	<name>Food</name>
+</text>
+
+<text>
+	<id>54</id>
+	<name>Drinks</name>
+</text>
+
+<text>
+	<id>55</id>
+	<name>Bandage</name>
+</text>
+
+<text>
+	<id>56</id>
+	<name>“Hello, do you want to exchange some items? This is what I offer:”</name>
+</text>
+
+<text>
+	<id>57</id>
+	<name>Offer:</name>
+</text>
+
+<text>
+	<id>58</id>
+	<name>Price:</name>
+</text>
+
+<text>
+	<id>59</id>
+	<name>Never mind</name>
+</text>
+
+<text>
+	<id>60</id>
+	<name>Exchange</name>
+</text>
+
+<text>
+	<id>61</id>
+	<name>Next</name>
+</text>
+
+<text>
+	<id>62</id>
+	<name>Choose</name>
+</text>
+
+<text>
+	<id>63</id>
+	<name>Locked</name>
+</text>
+
+<text>
+	<id>64</id>
+	<name>Current</name>
+</text>
+
+<text>
+	<id>65</id>
+	<name>New character unlocked!</name>
+</text>
+
+<text>
+	<id>66</id>
+	<name>Box may include anything, from food to guns.</name>
+</text>
+
+<text>
+	<id>67</id>
+	<name>‼(•'╻'• )꒳ᵒ꒳ᵎᵎᵎ</name>
+</text>
+
+<text>
+	<id>68</id>
+	<name>Options</name>
+</text>
+
+<text>
+	<id>69</id>
+	<name>Stick position</name>
+</text>
+
+<text>
+	<id>70</id>
+	<name>Language</name>
+</text>
+
+<text>
+	<id>71</id>
+	<name>Billy "Red"
+Unlock requirement: Kill 5 zombies with any shotgun.
+On any difficulty.</name>
+</text>
+
+<text>
+	<id>72</id>
+	<name>Emilio "Doc"
+Unlock requirement: Stop bleeding 6 times.
+On any difficulty.</name>
+</text>
+
+<text>
+	<id>73</id>
+	<name>Dave "Boxer"
+Unlock requirement: Kill 10 zombies with bare hands.
+On any difficulty.</name>
+</text>
+
+<text>
+	<id>74</id>
+	<name>Lee "Maniac"
+Unlock Requirement: Kill a hostile survivor with any axe.
+Difficulty Requirement: "Regular" or higher</name>
+</text>
+
+<text>
+	<id>75</id>
+	<name>Sergey "Slav"
+Unlock Requirement: Kill 3 other survivors in a single run.
+Difficulty Requirement: "Regular" or higher</name>
+</text>
+
+<text>
+	<id>76</id>
+	<name>John "Biker"
+Unlock Requirement: Carry a rider set (moto helmet, jacket, pipe wrench) in a single run.
+Difficulty Requirement: "Regular" or higher</name>
+</text>
+
+<text>
+	<id>77</id>
+	<name>Ganzo "Dragon"
+Unlock Requirement: Kill 4 hostile survivors armed with a firearm.
+Difficulty Requirement: "Veteran" or higher</name>
+</text>
+
+<text>
+	<id>78</id>
+	<name>Tom "Survivor"
+Unlock Requirement: Survive for 7 days.
+Difficulty Requirement: "Veteran" or higher</name>
+</text>
+
+<text>
+	<id>79</id>
+	<name>Garry "Veteran"
+Unlock Requirement: Carry a gorka set (gorka helmet, gorka jacket, gorka pants) in a single run.
+Difficulty Requirement: "Veteran" or higher</name>
+</text>
+
+<text>
+	<id>80</id>
+	<name>Survivor 1
+Starting gear: jeans, t-shirt.
+Unlocked perks: None</name>
+</text>
+
+<text>
+	<id>81</id>
+	<name>Survivor 2
+Starting gear: jeans, t-shirt.
+Unlocked perks: None</name>
+</text>
+
+<text>
+	<id>82</id>
+	<name>Survivor 3
+Starting gear: jeans, t-shirt.
+Unlocked perks: None</name>
+</text>
+
+<text>
+	<id>83</id>
+	<name>Billy "Red"
+Starting gear: jeans, t-shirt, bandana.
+Unlocked perks: Sharpshooter.</name>
+</text>
+
+<text>
+	<id>84</id>
+	<name>Emilio "Doc"
+Starting gear: paramedic pants, t-shirt, bandage.
+Unlocked perks: Red+.</name>
+</text>
+
+<text>
+	<id>85</id>
+	<name>Dave "Boxer"
+Starting gear: jeans, t-shirt, rags.
+Unlocked perks: Blocker.</name>
+</text>
+
+<text>
+	<id>86</id>
+	<name>Lee "Maniac"
+Starting gear: jeans, dress, gasmask, butcher knife.
+Unlocked perks: Sweet home</name>
+</text>
+
+<text>
+	<id>87</id>
+	<name>John "Biker"
+Starting gear: jeans, rider jacket, moto helmet, pipe wrench.
+Unlocked perks: Sprinter.</name>
+</text>
+
+<text>
+	<id>88</id>
+	<name>Sergey "Slav"
+Starting gear: tracksuit pants, tracksuit jacket, balaclava, baseball bat.
+Unlocked perks: Puncher.</name>
+</text>
+
+<text>
+	<id>89</id>
+	<name>Ganzo "Dragon"
+Starting gear: hunter pants, bow, 5 composite arrows
+Unlocked perks: Sprinter, Snowborn.</name>
+</text>
+
+<text>
+	<id>90</id>
+	<name>Tom "Survivor"
+Starting gear: jeans, t-shirt, cowboy hat, hunter knife, bag
+Unlocked perks: Hunter, Survivalist.</name>
+</text>
+
+<text>
+	<id>91</id>
+	<name>Garry "Veteran"
+Starting gear: jeans, t-shirt, cap, bulletproof vest, colt 1911, ammo.
+Unlocked perks: Sharpshooter, Scout.</name>
+</text>
+
+<text>
+	<id>95</id>
+	<name>No connection to the airdrop center! Please restore your internet connection.</name>
+</text>
+
+<text>
+	<id>96</id>
+	<name>No connection to airdrop center!</name>
+</text>
+
+<text>
+	<id>97</id>
+	<name>Reset</name>
+</text>
+
+<text>
+	<id>98</id>
+	<name>Save</name>
+</text>
+
+<text>
+	<id>99</id>
+	<name>!!!</name>
+</text>
+<!-- Achievements-->
+
+
+<text>
+	<id>101</id>
+	<name>24 hours</name>
+</text>
+
+<text>
+	<id>102</id>
+	<name>Mummy</name>
+</text>
+
+<text>
+	<id>103</id>
+	<name>Vampire</name>
+</text>
+
+<text>
+	<id>104</id>
+	<name>Blackbox Collector</name>
+</text>
+
+<text>
+	<id>105</id>
+	<name>Handgunner</name>
+</text>
+
+<text>
+	<id>106</id>
+	<name>Boomstick</name>
+</text>
+
+<text>
+	<id>107</id>
+	<name>Assault</name>
+</text>
+
+<text>
+	<id>108</id>
+	<name>Terminator</name>
+</text>
+
+<text>
+	<id>109</id>
+	<name>Robin Hood</name>
+</text>
+
+<text>
+	<id>110</id>
+	<name>Super Vegan Guy</name>
+</text>
+
+<text>
+	<id>111</id>
+	<name>Survivor God</name>
+</text>
+
+<text>
+	<id>112</id>
+	<name>Manic: The Gathering</name>
+</text>
+
+<text>
+	<id>113</id>
+	<name>Rifleman</name>
+</text>
+
+<text>
+	<id>114</id>
+	<name>Zedkiller</name>
+</text>
+
+<text>
+	<id>115</id>
+	<name>Tourist</name>
+</text>
+
+<text>
+	<id>116</id>
+	<name>Gluttony</name>
+</text>
+
+<text>
+	<id>117</id>
+	<name>Trunk Raider</name>
+</text>
+
+<text>
+	<id>118</id>
+	<name>Level Up</name>
+</text>
+
+<text>
+	<id>119</id>
+	<name>The Wall</name>
+</text>
+
+<text>
+	<id>120</id>
+	<name>Souls of the Dark</name>
+</text>
+
+<text>
+	<id>121</id>
+	<name>Merciless Killer</name>
+</text>
+
+<text>
+	<id>122</id>
+	<name>Ninja</name>
+</text>
+
+<text>
+	<id>123</id>
+	<name>Farmer</name>
+</text>
+
+<text>
+	<id>124</id>
+	<name>Shelter</name>
+</text>
+
+<text>
+	<id>125</id>
+	<name>Lumberjack</name>
+</text>
+
+<text>
+	<id>126</id>
+	<name>BRO</name>
+</text>
+
+<text>
+	<id>127</id>
+	<name>Camel</name>
+</text>
+
+<text>
+	<id>128</id>
+	<name>Deerhunter</name>
+</text>
+
+<text>
+	<id>129</id>
+	<name>⚔️ The last knight</name>
+</text>
+
+<text>
+	<id>130</id>
+	<name>🚪"Safe" zone</name>
+</text>
+
+<text>
+	<id>131</id>
+	<name>Full Protection</name>
+</text>
+
+<text>
+	<id>132</id>
+	<name>The Secret to Making People</name>
+</text>
+
+<text>
+	<id>133</id>
+	<name>Hell is Empty</name>
+</text>
+<!-- Achievements descriptions-->
+
+<text>
+	<id>151</id>
+	<name>Survive for 1/2/3 days</name>
+</text>
+
+<text>
+	<id>152</id>
+	<name>Stop bleeding 2/4/6 times</name>
+</text>
+
+<text>
+	<id>153</id>
+	<name>Use 1/2/3 blood bags or saline bags</name>
+</text>
+
+<text>
+	<id>154</id>
+	<name>Find 1/2/3 helicopter crash sites</name>
+</text>
+
+<text>
+	<id>155</id>
+	<name>Kill 5/15/30 infected with a handgun</name>
+</text>
+
+<text>
+	<id>156</id>
+	<name>Kill 5/15/30 infected with a shotgun</name>
+</text>
+
+<text>
+	<id>157</id>
+	<name>Kill 5/15/30 infected with an assault rifle or an SMG</name>
+</text>
+
+<text>
+	<id>158</id>
+	<name>Survive 10/20/30 bullet hits</name>
+</text>
+
+<text>
+	<id>159</id>
+	<name>Kill 5/15/30 infected with a bow or a crossbow</name>
+</text>
+
+<text>
+	<id>160</id>
+	<name>Survive 10/20/30 infected or wolf hits</name>
+</text>
+
+<text>
+	<id>161</id>
+	<name>Learn all perks</name>
+</text>
+
+<text>
+	<id>162</id>
+	<name>Gather 5/10/15 berries</name>
+</text>
+
+<text>
+	<id>163</id>
+	<name>Kill 5/15/30 infected with a semi-auto or a bolt action rifle</name>
+</text>
+
+<text>
+	<id>164</id>
+	<name>Kill 20/40/80 infected</name>
+</text>
+
+<text>
+	<id>165</id>
+	<name>Visit at least one city on 1/2/3 islands (levels)</name>
+</text>
+
+<text>
+	<id>166</id>
+	<name>Eat 15/30/50 food items</name>
+</text>
+
+<text>
+	<id>167</id>
+	<name>Open 50/100/150 car trunks</name>
+</text>
+
+<text>
+	<id>168</id>
+	<name>Drink a Nuko Cola</name>
+</text>
+
+<text>
+	<id>169</id>
+	<name>Build 1/2/3 barricades or barbed wires</name>
+</text>
+
+<text>
+	<id>170</id>
+	<name>Light 1/2/3 campfires</name>
+</text>
+
+<text>
+	<id>171</id>
+	<name>Kill 1/2/3 survivors</name>
+</text>
+
+<text>
+	<id>172</id>
+	<name>Avoid damage for 12/24/36 in-game hours</name>
+</text>
+
+<text>
+	<id>173</id>
+	<name>Place 5/10/15 plants</name>
+</text>
+
+<text>
+	<id>174</id>
+	<name>Deploy 1/2/3 civilian tents</name>
+</text>
+
+<text>
+	<id>175</id>
+	<name>Chop down 3/6/10 trees</name>
+</text>
+
+<text>
+	<id>176</id>
+	<name>Meet a friendly survivor</name>
+</text>
+
+<text>
+	<id>177</id>
+	<name>Drink 10/20/30 drinks</name>
+</text>
+
+<text>
+	<id>178</id>
+	<name>Flay 1/2/3 animals</name>
+</text>
+
+<text>
+	<id>179</id>
+	<name>Find the medieval castle; A testament to a glorious era</name>
+</text>
+
+<text>
+	<id>180</id>
+	<name>Enter the bunker; A military fortress that failed to stop the virus</name>
+</text>
+
+<text>
+	<id>181</id>
+	<name>Equip a complete protective suit with gas mask</name>
+</text>
+
+<text>
+	<id>182</id>
+	<name>Cook human meat once</name>
+</text>
+
+<text>
+	<id>183</id>
+	<name>Kill every type of infected on "Nightmare" difficulty</name>
+</text>
+
+<!--TUTORIAL PAD -->
+<text>
+	<id>228</id>
+	<name>FIGHTING</name>
+</text>
+
+<text>
+	<id>229</id>
+	<name>You can fight with bare hands or with melee weapons.
+Melee fights happen automatically when you get close to an enemy.
+Every melee weapon has a chance to block or to deal a critical hit.</name>
+</text>
+
+<text>
+	<id>230</id>
+	<name>With ranged weapons, aiming is automatic,
+but shooting is manual. Accuracy drops a lot while running.</name>
+</text>
+
+<text>
+	<id>231</id>
+	<name>A campfire gives you heat, light and a place to cook food.
+Once placed, it can be lit up to three times.
+</name>
+</text>
+
+<text>
+	<id>232</id>
+	<name>You can grow vegetables for food,
+but they may wither because of the weather.</name>
+</text>
+
+<text>
+	<id>233</id>
+	<name>You can craft with items.
+You can find and gather them.</name>
+</text>
+
+<text>
+	<id>234</id>
+	<name>When you are injured, you may start bleeding.
+While bleeding, your blood does not regenerate and you keep losing it.
+Stop the bleeding with a bandage, rags or adhesive plaster,
+or wait for it to stop by itself.</name>
+</text>
+
+<text>
+	<id>235</id>
+	<name>Entering some places without protective gear, or being attacked by a few rare infected,
+can poison you; if your heat drops too low, you get sick.
+While sick or poisoned, your blood does not regenerate and your health keeps dropping.
+To cure sickness or poisoning, take tetracycline,
+or keep your health up and your water, food and heat above 80%.</name>
+</text>
+
+<text>
+	<id>236</id>
+	<name>CONDITIONS</name>
+</text>
+
+<text>
+	<id>237</id>
+	<name>Cold weather lowers your body temperature.
+It gets colder at night and when it rains or snows.
+After midnight, the night becomes completely dark.</name>
+</text>
+
+<text>
+	<id>238</id>
+	<name>Keep your water, food, health and heat above 50%,
+otherwise your blood will not regenerate.</name>
+</text>
+
+<text>
+	<id>239</id>
+	<name>PLAYER STATS: HUNGER/THIRST</name>
+</text>
+
+<text>
+	<id>240</id>
+	<name>LOCAL MAP</name>
+</text>
+
+<text>
+	<id>241</id>
+	<name>GLOBAL MAP</name>
+</text>
+
+<text>
+	<id>250</id>
+	<name>Guides</name>
+</text>
+
+<text>
+	<id>251</id>
+	<name>Crafting</name>
+</text>
+
+<text>
+	<id>252</id>
+	<name>Map</name>
+</text>
+
+<text>
+	<id>253</id>
+	<name>PLAYER STATS: BLOOD</name>
+</text>
+
+<text>
+	<id>254</id>
+	<name>If your blood drops to 0, you die.
+You may start bleeding when you are injured.
+If your water, food, health or body temperature drops to 0,
+you also start losing blood.</name>
+</text>
+
+<text>
+	<id>255</id>
+	<name>You can stop bleeding with bandages or rags (some clothes can be torn into rags).</name>
+</text>
+
+<text>
+	<id>256</id>
+	<name>Use blood bags and saline bags to restore blood.</name>
+</text>
+
+<text>
+	<id>257</id>
+	<name>If your water, food, health and heat
+are all above 50%, you start regenerating blood.</name>
+</text>
+
+<text>
+	<id>258</id>
+	<name>PLAYER STATS: HUNGER/THIRST</name>
+</text>
+
+<text>
+	<id>259</id>
+	<name>PLAYER STATS: HEAT</name>
+</text>
+
+<text>
+	<id>260</id>
+	<name>Hide inside buildings to warm up.</name>
+</text>
+
+<text>
+	<id>261</id>
+	<name>Find warm clothing in a good condition to warm up.</name>
+</text>
+
+<text>
+	<id>262</id>
+	<name>Drinking whiskey or beer restores heat.</name>
+</text>
+
+<text>
+	<id>263</id>
+	<name>Start a campfire to warm up.</name>
+</text>
+
+<text>
+	<id>264</id>
+	<name>Find and deploy a tent; you can warm up inside it too.</name>
+</text>
+
+
+<text>
+	<id>265</id>
+	<name>LOOTING</name>
+</text>
+
+<text>
+	<id>266</id>
+	<name>Most of the loot can be found in buildings.</name>
+</text>
+
+<text>
+	<id>267</id>
+	<name>Loot can also be found in car trunks.</name>
+</text>
+
+<text>
+	<id>268</id>
+	<name>You can find edible berries on some bushes.</name>
+</text>
+
+
+<text>
+	<id>269</id>
+	<name>RESOURCES</name>
+</text>
+
+<text>
+	<id>270</id>
+	<name>You can chop down trees with a hatchet or a fire axe.
+Different trees give different amounts of wood.
+All other useful resources can be found around the world.</name>
+</text>
+
+
+<text>
+	<id>271</id>
+	<name>NIGHT</name>
+</text>
+
+<text>
+	<id>272</id>
+	<name>Find a headlamp or night vision goggles to see in the dark.
+They need batteries to work.</name>
+</text>
+
+<text>
+	<id>273</id>
+	<name>Flares can illuminate a small area for a brief period after they’re thrown.</name>
+</text>
+
+<text>
+	<id>274</id>
+	<name>The fireplace can also illuminate an area for a longer period during the night.</name>
+</text>
+
+
+<text>
+	<id>275</id>
+	<name>WATER PUMPS</name>
+</text>
+
+<text>
+	<id>276</id>
+	<name>Water pumps contain drinking water.
+You can drink from them directly,
+but a pump only has so much water per day.</name>
+</text>
+
+<text>
+	<id>277</id>
+	<name>You can fill a water bottle or a canteen at a water pump.
+When it rains, a water bottle dropped on the ground fills up too.</name>
+</text>
+
+
+<text>
+	<id>278</id>
+	<name>REPAIRS</name>
+</text>
+
+<text>
+	<id>279</id>
+	<name>Duct tape adds 15% condition to an item.</name>
+</text>
+
+<text>
+	<id>280</id>
+	<name>A sewing kit adds 50% condition to clothing.</name>
+</text>
+
+<text>
+	<id>281</id>
+	<name>A cleaning kit adds 25% condition to a firearm.</name>
+</text>
+
+
+<text>
+	<id>282</id>
+	<name>HUNTING</name>
+</text>
+
+<text>
+	<id>283</id>
+	<name>You can find deer and rabbits in the wild. They are wary,
+so you need a ranged weapon to hunt them.</name>
+</text>
+
+<text>
+	<id>284</id>
+	<name>Skin a dead deer or rabbit with a knife
+to get meat steaks.</name>
+</text>
+
+<text>
+	<id>285</id>
+	<name>Meat steaks can be cooked with a fireplace.</name>
+</text>
+
+
+<text>
+	<id>286</id>
+	<name>IMPROVISED BOW</name>
+</text>
+
+<text>
+	<id>287</id>
+	<name>Ashwood stick + rope = bow</name>
+</text>
+
+<text>
+	<id>288</id>
+	<name>Wooden sticks + any knife = arrows</name>
+</text>
+
+
+<text>
+	<id>289</id>
+	<name>IMPROVISED BACKPACKS</name>
+</text>
+
+<text>
+	<id>290</id>
+	<name>Rope + Burlap sack = improvised bag (3 slots)</name>
+</text>
+
+<text>
+	<id>291</id>
+	<name>Improvised bag + 3 wooden sticks = improvised backpack (5 slots)</name>
+</text>
+
+
+<text>
+	<id>292</id>
+	<name>FIREPLACE</name>
+</text>
+
+<text>
+	<id>293</id>
+	<name>Wood piles + rags/wooden sticks/papers = fireplace kit</name>
+</text>
+
+<text>
+	<id>294</id>
+	<name>Place a fireplace kit on the ground and light it with matches.</name>
+</text>
+
+<text>
+	<id>295</id>
+	<name>Map will be available after the tutorial.</name>
+</text>
+
+<text>
+	<id>296</id>
+	<name>BOATS</name>
+</text>
+
+<text>
+	<id>297</id>
+	<name>Boats can be found on the east coast; once repaired, they take you to the next island.
+Warning! Once you reach the next island,
+you can't go back to the previous one.</name>
+</text>
+
+<text>
+	<id>298</id>
+	<name>BASE BUILDING</name>
+</text>
+
+<text>
+	<id>299</id>
+	<name>Civilian tents can be deployed to store items and give heat.
+Items in a tent never respawn.
+</name>
+</text>
+
+<text>
+	<id>300</id>
+	<name>Wooden barricade (woodpiles + wooden sticks x5) blocks enemies.
+Barbed wire hurts enemies and slows them down.</name>
+</text>
+
+
+
+
+<!-- INVENTORY-->
+
+<text>
+	<id>301</id>
+	<name>Ruined</name>
+</text>
+
+<!-- Ammo ejecting from ranged weapon-->
+<text>
+	<id>302</id>
+	<name>Eject</name>
+</text>
+
+<text>
+	<id>303</id>
+	<name>Tear into rags</name>
+</text>
+
+<!-- for NVG and headlamp-->
+<text>
+	<id>304</id>
+	<name>Toggle</name>
+</text>
+
+<!-- for fireplace kit, barberwire, landmine and beartrap -->
+<text>
+	<id>305</id>
+	<name>Deploy</name>
+</text>
+
+<text>
+	<id>306</id>
+	<name>Stack</name>
+</text>
+
+<text>
+	<id>307</id>
+	<name>Load main</name>
+</text>
+
+<text>
+	<id>308</id>
+	<name>Craft bag</name>
+</text>
+
+<text>
+	<id>309</id>
+	<name>Craft bow</name>
+</text>
+
+<text>
+	<id>310</id>
+	<name>Craft arrows</name>
+</text>
+
+<text>
+	<id>311</id>
+	<name>Craft fireplace kit</name>
+</text>
+
+<text>
+	<id>312</id>
+	<name>Clean</name>
+</text>
+
+<text>
+	<id>313</id>
+	<name>Take as melee</name>
+</text>
+
+<text>
+	<id>314</id>
+	<name>Holster knife</name>
+</text>
+
+<text>
+	<id>315</id>
+	<name>Patch</name>
+</text>
+
+<text>
+	<id>316</id>
+	<name>Attach battery</name>
+</text>
+
+<text>
+	<id>317</id>
+	<name>Craft backpack</name>
+</text>
+
+<text>
+	<id>318</id>
+	<name>Eat</name>
+</text>
+
+<text>
+	<id>319</id>
+	<name>Drink</name>
+</text>
+
+<text>
+	<id>320</id>
+	<name>Plant</name>
+</text>
+
+<text>
+	<id>321</id>
+	<name>Flay</name>
+</text>
+
+<!-- for waterbottle and canteen-->
+<text>
+	<id>322</id>
+	<name>Fill with water</name>
+</text>
+
+<text>
+	<id>323</id>
+	<name>Cook</name>
+</text>
+
+<text>
+	<id>324</id>
+	<name>Use</name>
+</text>
+
+<text>
+	<id>325</id>
+	<name>Apply bandage</name>
+</text>
+
+<text>
+	<id>326</id>
+	<name>Blood transfusion</name>
+</text>
+
+<!-- for flare-->
+<text>
+	<id>327</id>
+	<name>Light and throw</name>
+</text>
+
+<text>
+	<id>328</id>
+	<name>Throw grenade</name>
+</text>
+
+<text>
+	<id>329</id>
+	<name>Light the fireplace</name>
+</text>
+
+<text>
+	<id>330</id>
+	<name>Saline transfusion</name>
+</text>
+
+<text>
+	<id>331</id>
+	<name>Split</name>
+</text>
+
+<text>
+	<id>332</id>
+	<name>Take tetracycline</name>
+</text>
+
+<text>
+	<id>333</id>
+	<name>Eat vitamins</name>
+</text>
+
+<text>
+	<id>334</id>
+	<name>Build fence</name>
+</text>
+
+<text>
+	<id>335</id>
+	<name>Light up</name>
+</text>
+
+<text>
+	<id>336</id>
+	<name>Crit </name>
+</text>
+
+<text>
+	<id>337</id>
+	<name>XP </name>
+</text>
+
+<text>
+	<id>338</id>
+	<name>Scan Area</name>
+</text>
+
+<text>
+	<id>339</id>
+	<name>Load secondary</name>
+</text>
+
+<!-- Perks Title and Description-->
+
+<text>
+	<id>400</id>
+	<name>Sharpshooter
+lvl 1: Increased chance to make a headshot with ranged weapon by 10%.
+lvl 2: Increased headshot damage by 30%.
+</name>
+</text>
+
+<text>
+	<id>401</id>
+	<name>Scout
+lvl 1: You can spot other survivors from a greater distance.
+lvl 2: You can detect the hostility of other survivors.
+</name>
+</text>
+
+<text>
+	<id>402</id>
+	<name>Sprinter
+lvl 1: Movement speed increased by 5%
+lvl 2: Movement speed increased to a total of 10%
+</name>
+</text>
+
+<text>
+	<id>403</id>
+	<name>Camel
+lvl 1: Thirst rate decreases by 10%.
+lvl 2: All canned drinks gives additionaly +10 Water.
+</name>
+</text>
+
+<text>
+	<id>404</id>
+	<name>Hamster
+lvl 1: Hunger rate decreases by 10%.
+lvl 2: All canned goods gives additionaly +10 Food.
+</name>
+</text>
+
+<text>
+	<id>405</id>
+	<name>Snowborn
+lvl 1: Raining and snowing drains heat 50% slower.
+lvl 2: You get +2 heat constantly.
+</name>
+</text>
+
+<text>
+	<id>406</id>
+	<name>Bullet Farmer
+lvl 1: All found weapons will contain at least one bullet.
+lvl 2: All ammo stacks you find will contain 10 more bullets.
+</name>
+</text>
+
+<text>
+	<id>407</id>
+	<name>Survivalist
+lvl 1: Regeneration speed doubles if your health drops under 50%.
+lvl 2: You get +10% movement speed if your health drops under 20%.
+</name>
+</text>
+
+<text>
+	<id>408</id>
+	<name>Blocker
+lvl 1: Increased chance to block enemy attacks in melee fight by 5%.
+lvl 2: Increased chance to block enemy attacks in melee fight by a total of 10%.
+</name>
+</text>
+
+<text>
+	<id>409</id>
+	<name>Puncher
+lvl 1: Increased chance to deal critical hits in melee fight by 10%.
+lvl 2: Increased critical hit damage in melee fight by 30%.
+</name>
+</text>
+
+<text>
+	<id>410</id>
+	<name>Trunk Digger
+lvl 1: +20% chance to find loot in car trunks.
+lvl 2: Adds 10% chance to find 2 items in car trunks.
+</name>
+</text>
+
+<text>
+	<id>411</id>
+	<name>Hunter
+lvl 1: Animals have a smaller chance to spot you.
+lvl 2: You get 50% chance to get additional meat when skinning animals.
+</name>
+</text>
+
+<text>
+	<id>412</id>
+	<name>Sweet home
+lvl 1: Staying inside buildings adds 50% more heat.
+lvl 2: When sleeping your hunger and thirst are reduced by 30%.
+</name>
+</text>
+
+<text>
+	<id>413</id>
+	<name>Red+
+lvl 1: Lowers the blood loss when bleeding by 50%.
+lvl 2: Bleeding stops 2 times faster.
+</name>
+</text>
+
+<text>
+	<id>414</id>
+	<name>Vigilance
+Lv 1: You can spot hidden enemies more easily.
+Lv 2: You see a little better in the night.
+</name>
+</text>
+
+<text>
+	<id>415</id>
+	<name>Agronomist
+lvl 1: You get 50% chance to get more berries when gathering wild berries.
+lvl 2: You get 50% chance to get more harvest from your plants.
+</name>
+</text>
+
+
+<!--1.2.0 Content-->
+
+
+<text>
+	<id>340</id>
+	<name>Attach</name>
+</text>
+
+<text>
+	<id>341</id>
+	<name>Detach</name>
+</text>
+
+<text>
+	<id>342</id>
+	<name>Scope</name>
+</text>
+
+<text>
+	<id>343</id>
+	<name>Silencer</name>
+</text>
+
+<text>
+	<id>344</id>
+	<name>Bandolier</name>
+</text>
+
+<text>
+	<id>345</id>
+	<name>Saw off rifle</name>
+</text>
+
+<text>
+	<id>346</id>
+	<name>Saw off rifle</name>
+</text>
+
+<text>
+	<id>347</id>
+	<name>Heat </name>
+</text>
+
+<text>
+	<id>348</id>
+	<name>Armor </name>
+</text>
+
+<text>
+	<id>349</id>
+	<name>You can fuel this boat with a gas canister you have.</name>
+</text>
+
+<text>
+	<id>350</id>
+	<name>Fuel</name>
+</text>
+
+<text>
+	<id>351</id>
+	<name>You need a full gas canister to fuel this boat.</name>
+</text>
+
+<text>
+	<id>352</id>
+	<name>Do you want to enter the bunker?</name>
+</text>
+
+<text>
+	<id>353</id>
+	<name>Do you want to leave the bunker?
+Take your supplies with you.</name>
+</text>
+
+<text>
+	<id>354</id>
+	<name>Airdrops unavailable while underground.</name>
+</text>
+
+<text>
+	<id>355</id>
+	<name>You are unconscious.</name>
+</text>
+
+<text>
+	<id>356</id>
+	<name>Watch the ad to wake up.</name>
+</text>
+
+<text>
+	<id>357</id>
+	<name>Time until the bunker opens: </name>
+</text>
+
+<text>
+	<id>358</id>
+	<name>MDZ+ WIKI</name>
+</text>
+
+<text>
+	<id>359</id>
+	<name>You are about to die. Your only chance to continue playing is using this adrenaline injection after watching the video ad.</name>
+</text>
+
+<text>
+	<id>360</id>
+	<name>You need internet connection to proceed.</name>
+</text>
+
+<text>
+	<id>361</id>
+	<name>Use</name>
+</text>
+
+<text>
+	<id>362</id>
+	<name>Reject</name>
+</text>
+
+<!--PAD-->
+
+<text>
+	<id>242</id>
+	<name>Attachments</name>
+</text>
+
+<text>
+	<id>243</id>
+	<name>Bandolier - increases reload speed by 30%</name>
+</text>
+
+<text>
+	<id>244</id>
+	<name>RDS scope - slightly reduces spread</name>
+</text>
+
+<text>
+	<id>245</id>
+	<name>Optic scopes - reduce spread, +10% headshot chance</name>
+</text>
+
+<text>
+	<id>246</id>
+	<name>Suppressor - removes the muzzle flash and the shot noise</name>
+</text>
+
+<!--1.3.0 Content-->
+
+<text>
+	<id>363</id>
+	<name>Repair car</name>
+</text>
+
+<text>
+	<id>92</id>
+	<name>Kate "Tourist"
+Starting gear: jeans, raincoat, civilian tent, headlamp.
+Unlocked perks: Hunter, Vigilance.</name>
+</text>
+
+<text>
+	<id>93</id>
+	<name>Jasmine "Lumber"
+Starting gear: hunter pants, tshirt, beret, hatchet, duct tape.
+Unlocked perks: Hamster, Camel, Snowborn.</name>
+</text>
+
+<text>
+	<id>94</id>
+	<name>Aika "Stringer"
+Starting gear: jeans, t-shirt, cap, press vest, canteen, radio.
+Unlocked perks: Sprinter, Scout.</name>
+</text>
+
+<text>
+	<id>140</id>
+	<name>Kate "Tourist"
+Unlock Requirement: Find two different drivable vehicles on the 4th island or later.
+Difficulty Requirement: "Veteran" or higher difficulty.
+</name>
+</text>
+
+<text>
+	<id>141</id>
+	<name>Jasmine "Lumber"
+Unlock Requirement: Drop your karma to -100 and then rise it to +100 in a single run.
+Difficulty Requirement: "Veteran" or higher difficulty.
+</name>
+</text>
+
+<text>
+	<id>142</id>
+	<name>Aika "Stringer"
+Unlock Requirement: Complete 3 tasks from survivors in a single run.
+Difficulty Requirement: "Veteran" or higher difficulty.
+</name>
+</text>
+
+
+<text>
+	<id>138</id>
+	<name>Completed</name>
+</text>
+
+<text>
+	<id>139</id>
+	<name>Tasks</name>
+</text>
+
+<text>
+	<id>364</id>
+	<name>Hello there! Our group is looking for </name>
+</text>
+
+<text>
+	<id>365</id>
+	<name>As a reward you will get </name>
+</text>
+
+<text>
+	<id>366</id>
+	<name>Thanks a lot! Your reward has been marked on the map.</name>
+</text>
+
+<text>
+	<id>367</id>
+	<name>No active task at this moment.</name>
+</text>
+
+<text>
+	<id>368</id>
+	<name>Coordinates where a drivable vehicle is located</name>
+</text>
+
+<text>
+	<id>369</id>
+	<name>Coordinates of an underground bunker entrance</name>
+</text>
+
+<text>
+	<id>370</id>
+	<name>Coordinates of an interesting place</name>
+</text>
+
+<text>
+	<id>371</id>
+	<name>A group of survivors is looking for this item:</name>
+</text>
+
+<text>
+	<id>372</id>
+	<name>Hey, we need help! A group of bandits set up a camp not far from here. Eliminate them and we will reward you.</name>
+</text>
+
+<text>
+	<id>373</id>
+	<name>Did you find what we are looking for?</name>
+</text>
+
+<text>
+	<id>374</id>
+	<name>Karma</name>
+</text>
+
+<text>
+	<id>375</id>
+	<name>Open</name>
+</text>
+
+<text>
+	<id>376</id>
+	<name>Coordinates of a boat we saw on the east coast.</name>
+</text>
+
+<text>
+	<id>377</id>
+	<name>Hey! We got ambushed and lost our loot case. If you bring it back to us, we will reward you.</name>
+</text>
+
+<text>
+	<id>378</id>
+	<name>Take care of the bandits first, come back then.</name>
+</text>
+
+<text>
+	<id>379</id>
+	<name>Did you find our loot case?</name>
+</text>
+
+<text>
+	<id>380</id>
+	<name>Thanks a lot! Your reward has been marked on the map.</name>
+</text>
+
+<text>
+	<id>381</id>
+	<name>Reward for this task is:</name>
+</text>
+
+<text>
+	<id>382</id>
+	<name>A group of survivors has lost their loot case. I can find it and bring it back, or I can open it and steal all the stuff.</name>
+</text>
+
+<text>
+	<id>383</id>
+	<name>A group of survivors asked me to deal with bandits.</name>
+</text>
+
+<text>
+	<id>384</id>
+	<name>Time left: </name>
+</text>
+
+<text>
+	<id>385</id>
+	<name>Days survived</name>
+</text>
+
+<text>
+	<id>386</id>
+	<name>Bandits eliminated. I need to get back to survivors for my reward.</name>
+</text>
+
+<text>
+	<id>387</id>
+	<name>Current task failed.</name>
+</text>
+
+<text>
+	<id>388</id>
+	<name>Start fishing</name>
+</text>
+
+<text>
+	<id>389</id>
+	<name>Craft fishing rod</name>
+</text>
+
+<text>
+	<id>390</id>
+	<name>Unlocks</name>
+</text>
+
+<text>
+	<id>391</id>
+	<name>Weapons</name>
+</text>
+
+<text>
+	<id>392</id>
+	<name>MAC-10
+Unlock Requirement: Kill 200 infected in total with any pistols.
+Difficulty Requirement: "Regular" or higher difficulty.
+Current Progress:</name>
+</text>
+
+<text>
+	<id>393</id>
+	<name>Saiga-12K
+Unlock Requirement: Kill 150 infected in total with any shotguns.
+Difficulty Requirement: "Regular" or higher difficulty.
+Current Progress:</name>
+</text>
+
+<text>
+	<id>394</id>
+	<name>AUG A1
+Unlock Requirement: Kill 200 infected in total with any full-auto weapon or SMG.
+Difficulty Requirement: "Regular" or higher difficulty.
+Current Progress:</name>
+</text>
+
+<text>
+	<id>395</id>
+	<name>MAC-10
+Unlocked
+Spawn Locations: Gun shops, NATO vehicle crash sites, Underground bunkers
+</name>
+</text>
+
+<text>
+	<id>396</id>
+	<name>Saiga-12K
+Unlocked
+Spawn Locations: Gun shops, EAST Military bases, Underground bunkers
+</name>
+</text>
+
+<text>
+	<id>397</id>
+	<name>AUG A1
+Unlocked
+Spawn Locations: NATO vehicle crash sites, NATO Military bases, Underground bunkers
+</name>
+</text>
+
+<text>
+	<id>398</id>
+	<name>New weapon unlocked!</name>
+</text>
+
+<!--1.4.0 Content-->
+
+<text>
+	<id>416</id>
+	<name>AS-VAL
+Unlock Requirement: Find 6 military crash sites in one run.
+Difficulty Requirement: "Legendary" or higher difficulty
+Current Progress:</name>
+</text>
+
+<text>
+	<id>417</id>
+	<name>AS-VAL
+Unlocked
+Spawn locations: Underground bunkers</name>
+</text>
+
+<text>
+	<id>418</id>
+	<name>SV-98
+Unlock Requirement: Kill 200 infected with sniper rifles.
+Difficulty Requirement: "Veteran" or higher
+Current status:</name>
+</text>
+
+<text>
+	<id>419</id>
+	<name>SV-98
+Unlocked
+Spawn Locations: Underground bunkers</name>
+</text>
+
+<text>
+	<id>420</id>
+	<name>Milkor MGL
+Unlock Requirement: Kill "The Tank" 3 times with explosives.
+Difficulty Requirement: "Legendary" or higher difficulty
+Current Progress:</name>
+</text>
+
+<text>
+	<id>421</id>
+	<name>Milkor MGL
+Unlocked
+Spawn locations: Radiation zone bunkers</name>
+</text>
+
+<text>
+	<id>422</id>
+	<name>Push this button when ready for next wave.</name>
+</text>
+
+<text>
+	<id>423</id>
+	<name>Infecteds are coming!</name>
+</text>
+
+<text>
+	<id>424</id>
+	<name>Area cleared, supplies will arrive soon.</name>
+</text>
+
+<text>
+	<id>425</id>
+	<name>Christmas</name>
+</text>
+
+<text>
+	<id>426</id>
+	<name>Halloween</name>
+</text>
+
+<text>
+	<id>427</id>
+	<name>Expansion</name>
+</text>
+
+<text>
+	<id>428</id>
+	<name>• New festive infected appear during snow.
+• New cosmetic item: Santa Hat
+• New item: Christmas Presents</name>
+</text>
+
+<text>
+	<id>429</id>
+	<name>• Traders at night will have unique appearance.
+• New cosmetic item: Jack o' Lantern, Witch Hat
+• New Location: The Graveyard</name>
+</text>
+
+<text>
+	<id>430</id>
+	<name>• Includes a set of expansion features</name>
+</text>
+
+<text>
+	<id>431</id>
+	<name>Feature: Equivalent Exchange
+• Allows converting certain item types to its equivalent</name>
+</text>
+
+<text>
+	<id>432</id>
+	<name>Feature: Item Carryover
+• +6 extra capacity
+• Allows items inside to be carried to the next game
+Saved: </name>
+</text>
+
+<text>
+	<id>433</id>
+	<name>Feature: Building Mode
+• Allows unconditional storage of all placeable structures</name>
+</text>
+
+<text>
+	<id>434</id>
+	<name>Feature: Experience Shop
+• Allows exchanging experience for supplies</name>
+</text>
+
+<!--以下娱乐模式-->
+
+<text>
+	<id>435</id>
+	<name>• Weapons, gear and vehicles don't break
+• (Turning this on may lessen the survival experience)</name>
+</text>
+
+<text>
+	<id>436</id>
+	<name>• Infinite item stacking</name>
+</text>
+
+<text>
+	<id>437</id>
+	<name>• Max blood +50%
+• Max food and water doubled</name>
+</text>
+
+<text>
+	<id>438</id>
+	<name>• Respawn on the west coast after death</name>
+</text>
+
+<text>
+	<id>439</id>
+	<name>• Creature health bars hidden
+• Greatly increased infected count</name>
+</text>
+
+<text>
+	<id>440</id>
+	<name>• Special infected appear more often
+• From island 3: infected health and damage +50%
+• From island 5: infected health and damage doubled</name>
+</text>
+
+<text>
+	<id>441</id>
+	<name>• Not sleeping at night makes you tired
+• A blood moon every 7 days
+• During a blood moon every infected can sense you</name>
+</text>
+
+<text>
+	<id>442</id>
+	<name>• NPCs with automatic weapons fire continuously</name>
+</text>
+
+<text>
+	<id>443</id>
+	<name>Achievements can't be unlocked in special modes</name>
+</text>
+
+<!--以上娱乐模式-->
+
+<text>
+	<id>444</id>
+	<name>Survival</name>
+</text>
+
+<text>
+	<id>445</id>
+	<name>Special</name>
+</text>
+
+<text>
+	<id>446</id>
+	<name>Start</name>
+</text>
+
+<text>
+	<id>447</id>
+	<name>Wave</name>
+</text>
+
+<!--1.7-->
+
+<text>
+	<id>448</id>
+	<name>Take out</name>
+</text>
+
+<text>
+	<id>449</id>
+	<name>Unslot</name>
+</text>
+
+<text>
+	<id>450</id>
+	<name>Split</name>
+</text>
+
+<text>
+	<id>451</id>
+	<name>Stow</name>
+</text>
+
+<text>
+	<id>452</id>
+	<name>Equip</name>
+</text>
+
+<text>
+	<id>453</id>
+	<name>Unequip</name>
+</text>
+
+<text>
+	<id>454</id>
+	<name>Turn on</name>
+</text>
+
+<text>
+	<id>455</id>
+	<name>Turn off</name>
+</text>
+
+<text>
+	<id>456</id>
+	<name>Refuel</name>
+</text>
+
+<text>
+	<id>457</id>
+	<name>Fill with fuel</name>
+</text>
+
+<text>
+	<id>458</id>
+	<name>Out of fuel</name>
+</text>
+
+<text>
+	<id>459</id>
+	<name>Convert</name>
+</text>
+
+<text>
+	<id>460</id>
+	<name>Island A</name>
+</text>
+
+<text>
+	<id>461</id>
+	<name>Build feeding trough</name>
+</text>
+
+<text>
+	<id>462</id>
+	<name>Put in backpack</name>
+</text>
+
+<text>
+	<id>463</id>
+	<name>Take out</name>
+</text>
+
+<text>
+	<id>464</id>
+	<name>Store</name>
+</text>
+
+<text>
+	<id>465</id>
+	<name>Refill</name>
+</text>
+
+<text>
+	<id>466</id>
+	<name>Craft barbed bat</name>
+</text>
+
+<text>
+	<id>467</id>
+	<name>Holster in boots</name>
+</text>
+
+<text>
+	<id>468</id>
+	<name>Recall dog</name>
+</text>
+
+<text>
+	<id>469</id>
+	<name>Strap grenade</name>
+</text>
+
+<text>
+	<id>470</id>
+	<name>Store main firearm</name>
+</text>
+
+<text>
+	<id>471</id>
+	<name>Strap smoke grenade</name>
+</text>
+
+<text>
+	<id>472</id>
+	<name>Remove knife</name>
+</text>
+
+<text>
+	<id>473</id>
+	<name>Map: Opaque</name>
+</text>
+
+<text>
+	<id>474</id>
+	<name>Map: Translucent</name>
+</text>
+
+<text>
+	<id>475</id>
+	<name>Change vehicle paint</name>
+</text>
+
+<text>
+	<id>476</id>
+	<name>Revert vehicle paint</name>
+</text>
+
+<text>
+	<id>477</id>
+	<name>Detach drum mag</name>
+</text>
+
+<text>
+	<id>478</id>
+	<name>Dye color</name>
+</text>
+
+<text>
+	<id>479</id>
+	<name>Remove dye</name>
+</text>
+
+<text>
+	<id>480</id>
+	<name>Switch</name>
+</text>
+
+<text>
+	<id>481</id>
+	<name>Remove farm plot</name>
+</text>
+
+<text>
+	<id>482</id>
+	<name>Dye black</name>
+</text>
+
+<text>
+	<id>483</id>
+	<name>Change map style</name>
+</text>
+
+<text>
+	<id>484</id>
+	<name>Dog bark: off</name>
+</text>
+
+<text>
+	<id>485</id>
+	<name>Dog bark: on</name>
+</text>
+
+<text>
+	<id>486</id>
+	<name>Set timer and throw</name>
+</text>
+
+<text>
+	<id>487</id>
+	<name>Filter lake water</name>
+</text>
+
+<text>
+	<id>488</id>
+	<name>Remove NVG</name>
+</text>
+
+<text>
+	<id>489</id>
+	<name>Install flashlight</name>
+</text>
+
+<text>
+	<id>490</id>
+	<name>Install NVG</name>
+</text>
+
+<text>
+	<id>491</id>
+	<name>Remove flashlight</name>
+</text>
+
+<text>
+	<id>492</id>
+	<name>Release</name>
+</text>
+
+<text>
+	<id>493</id>
+	<name>Dig a grave</name>
+</text>
+
+<text>
+	<id>494</id>
+	<name>Till a farm plot</name>
+</text>
+
+<text>
+	<id>495</id>
+	<name>Reinforce vehicle</name>
+</text>
+
+<text>
+	<id>496</id>
+	<name>Deploy generator</name>
+</text>
+
+<text>
+	<id>497</id>
+	<name>Deploy searchlight</name>
+</text>
+
+<text>
+	<id>498</id>
+	<name>View normal island</name>
+</text>
+
+<text>
+	<id>499</id>
+	<name>View snow island</name>
+</text>
+
+<text>
+	<id>500</id>
+	<name>View contaminated island</name>
+</text>
+
+<text>
+	<id>501</id>
+	<name>Seal (block contaminated air)</name>
+</text>
+
+<text>
+	<id>502</id>
+	<name>Craft improvised grenade</name>
+</text>
+
+<text>
+	<id>503</id>
+	<name>Put in ammo box</name>
+</text>
+
+<text>
+	<id>504</id>
+	<name>Take out ammo</name>
+</text>
+
+<text>
+	<id>505</id>
+	<name>Bag chicken</name>
+</text>
+
+<text>
+	<id>506</id>
+	<name>Bag pig</name>
+</text>
+
+<text>
+	<id>507</id>
+	<name>Nightmare</name>
+</text>
+
+<text>
+	<id>508</id>
+	<name>Give blood to teammate</name>
+</text>
+
+<text>
+	<id>509</id>
+	<name>Build metal fence</name>
+</text>
+
+<text>
+	<id>510</id>
+	<name>Full-auto mode</name>
+</text>
+
+<text>
+	<id>511</id>
+	<name>Semi-auto mode</name>
+</text>
+
+<text>
+	<id>512</id>
+	<name>...</name>
+</text>
+
+<text>
+	<id>513</id>
+	<name>Pack up</name>
+</text>
+
+<text>
+	<id>514</id>
+	<name>Charge battery</name>
+</text>
+
+<text>
+	<id>515</id>
+	<name>Dismantle</name>
+</text>
+
+<text>
+	<id>516</id>
+	<name>Detach attachments</name>
+</text>
+
+<text>
+	<id>517</id>
+	<name>Cook fried eggs</name>
+</text>
+
+<text>
+	<id>518</id>
+	<name>Cook pepper steak</name>
+</text>
+
+<text>
+	<id>519</id>
+	<name>Cook shakshuka</name>
+</text>
+
+
+
+
+
+	<text>
+		<id>520</id>
+		<name>简体中文</name>
+	</text>
+	<text>
+		<id>521</id>
+		<name>Français</name>
+	</text>
+	<text>
+		<id>522</id>
+		<name>Italiano</name>
+	</text>
+	<text>
+		<id>523</id>
+		<name>Deutsch</name>
+	</text>
+	<text>
+		<id>524</id>
+		<name>Español</name>
+	</text>
+	<text>
+		<id>525</id>
+		<name>English</name>
+	</text>
+
+	<text>
+		<id>526</id>
+		<name>Русский язык</name>
+	</text>
+	<text>
+		<id>527</id>
+		<name>Português</name>
+	</text>
+<text>
+	<id>528</id>
+	<name>001</name>
+</text>
+<text>
+	<id>529</id>
+	<name>002</name>
+</text>
+
+<text>
+	<id>530</id>
+	<name>You must meet the conditions within a single life to unlock an achievement.
+Achievements have three tiers: bronze, silver and gold.
+Higher difficulties unlock higher tiers.
+</name>
+</text>
+
+<text>
+	<id>531</id>
+	<name>Stats</name>
+</text>
+
+<text>
+	<id>532</id>
+	<name>Perks</name>
+</text>
+
+<text>
+	<id>533</id>
+	<name>Score</name>
+</text>
+
+<text>
+	<id>534</id>
+	<name>Options</name>
+</text>
+
+<text>
+	<id>535</id>
+	<name>Leaderboards</name>
+</text>
+
+<text>
+	<id>536</id>
+	<name>Score to unlock: </name>
+</text>
+
+<text>
+	<id>537</id>
+	<name>Quit</name>
+</text>
+
+<text>
+	<id>538</id>
+	<name>Slow internet connection!</name>
+</text>
+
+<text>
+	<id>539</id>
+	<name>Cancel</name>
+</text>
+
+<text>
+	<id>540</id>
+	<name>Are you sure you want to exit the game? Tutorial progress will not be saved.</name>
+</text>
+
+<text>
+	<id>541</id>
+	<name>Are you sure you want to exit the game? Your game will be saved.</name>
+</text>
+
+<text>
+	<id>542</id>
+	<name>You are dead</name>
+</text>
+
+<text>
+	<id>543</id>
+	<name>Saving items</name>
+</text>
+
+<text>
+	<id>544</id>
+	<name>Deploy civilian tent</name>
+</text>
+
+<text>
+	<id>545</id>
+	<name>Deploy barbed wire</name>
+</text>
+
+<text>
+	<id>546</id>
+	<name>Deploy landmine</name>
+</text>
+
+<text>
+	<id>547</id>
+	<name>Deploy claymore</name>
+</text>
+
+<text>
+	<id>548</id>
+	<name>Deploy loot stash</name>
+</text>
+
+<text>
+	<id>549</id>
+	<name>Deploy wooden barricade</name>
+</text>
+
+<text>
+	<id>550</id>
+	<name>Deploy metal fence</name>
+</text>
+
+<text>
+	<id>551</id>
+	<name>Deploy generator</name>
+</text>
+
+<text>
+	<id>552</id>
+	<name>Deploy searchlight</name>
+</text>
+
+<text>
+	<id>553</id>
+	<name>Deploy bed</name>
+</text>
+
+<text>
+	<id>554</id>
+	<name>Deploy feeding trough</name>
+</text>
+
+<text>
+	<id>555</id>
+	<name>Store headwear</name>
+</text>
+
+<text>
+	<id>556</id>
+	<name>Store top-wear</name>
+</text>
+
+<text>
+	<id>557</id>
+	<name>Store pants</name>
+</text>
+
+<text>
+	<id>558</id>
+	<name>Teammate defense: </name>
+</text>
+
+<text>
+	<id>559</id>
+	<name>Give current headwear to teammate</name>
+</text>
+
+<text>
+	<id>560</id>
+	<name>Give current vest to teammate</name>
+</text>
+
+<text>
+	<id>561</id>
+	<name>Give current top to teammate</name>
+</text>
+
+<text>
+	<id>562</id>
+	<name>Give current pants to teammate</name>
+</text>
+
+<text>
+	<id>563</id>
+	<name>Install over tent</name>
+</text>
+
+<text>
+	<id>564</id>
+	<name>Craft torch</name>
+</text>
+
+
+
+
+
+
+<text>
+	<id>601</id>
+	<name>Rabbit
+A common wild hare that flees at great speed from anything that comes near.
+Health: 5</name>
+</text>
+
+<text>
+	<id>602</id>
+	<name>Deer
+A common wild deer, wary of every creature around it.
+Health: 80</name>
+</text>
+
+<text>
+	<id>603</id>
+	<name>Albino Deer
+An extremely rare albino deer; its snow-white fur seems to melt into the snow.
+Health: 80</name>
+</text>
+
+<text>
+	<id>604</id>
+	<name>Wolf
+A dangerous creature of the wild that usually moves in packs.
+Health: 50</name>
+</text>
+
+<text>
+	<id>605</id>
+	<name>Bear
+The most dangerous creature of the wild, with a powerful build and terrifying attacks.
+Health: 500</name>
+</text>
+
+<text>
+	<id>606</id>
+	<name>Chicken
+Once livestock, it can still be found on farms.
+Health: 5
+Favourite food: cranberries, cloudberries, raspberries, elderberries, earthworms</name>
+</text>
+
+<text>
+	<id>607</id>
+	<name>Pig
+Once livestock, it can still be found on farms.
+Health: 20
+Favourite food: tomatoes, apples, bananas, zucchini, bell peppers,
+oranges, cranberries, cloudberries, raspberries, elderberries</name>
+</text>
+
+<text>
+	<id>608</id>
+	<name>Dog
+The most reliable companion, able to help you in many ways.
+Health: none</name>
+</text>
+
+<text>
+	<id>609</id>
+	<name>Infected
+An ordinary person who did not survive the outbreak, now trying to tear apart every living thing it sees.
+Health: 60 / 120 (radiation zone)</name>
+</text>
+
+<text>
+	<id>610</id>
+	<name>Crawler
+Moves faster than a common infected and is more dangerous.
+Health: 80 / 160 (radiation zone)</name>
+</text>
+
+<text>
+	<id>611</id>
+	<name>Lurker
+Unlike other infected it does not hunt for targets; it hides and strikes careless passers-by with a deadly blow.
+Health: 60 / 120 (radiation zone)</name>
+</text>
+
+<text>
+	<id>612</id>
+	<name>Infected Soldier
+An infected soldier with a body stronger than a common infected.
+Health: 100 / 200 (radiation zone)</name>
+</text>
+
+<text>
+	<id>613</id>
+	<name>Yellow Hazmat Infected
+A swollen infected; its suit is full of deadly corrosive liquid that gushes out when it dies.
+Health: 80 / 160 (radiation zone)</name>
+</text>
+
+<text>
+	<id>614</id>
+	<name>Red Hazmat Infected
+Long contact with chemicals mutated it: it moves faster and leaves even more poison behind.
+Health: 120 / 240 (radiation zone)</name>
+</text>
+
+<text>
+	<id>615</id>
+	<name>Screamer
+This frail infected can't hurt you, but its scream draws nearby infected to attack you all at once.
+Health: 50 / 100 (radiation zone)</name>
+</text>
+
+<text>
+	<id>616</id>
+	<name>Infected Police Officer
+The virus left it the instinct to shoot, which makes it more dangerous than a common infected.
+Health: 100 / 200 (radiation zone)</name>
+</text>
+
+<text>
+	<id>617</id>
+	<name>Infected Officer
+An army officer before infection: stronger than a common infected, and it kept the instinct to shoot.
+Health: 120 / 240 (radiation zone)</name>
+</text>
+
+<text>
+	<id>618</id>
+	<name>Riot Infected
+This fellow was armed to the teeth in life and is now one of the infected.
+Health: 250 / 500 (radiation zone)</name>
+</text>
+
+<text>
+	<id>619</id>
+	<name>Jumper
+The virus greatly boosted its jumping, letting it pounce on its target.
+Health: 150 / 300 (radiation zone)</name>
+</text>
+
+<text>
+	<id>620</id>
+	<name>Spitter
+Its mouth, reshaped by the virus, holds a large amount of deadly liquid that it spits at any living thing it sees.
+Health: 100 / 200 (radiation zone)</name>
+</text>
+
+<text>
+	<id>621</id>
+	<name>Runner
+Once a fine athlete; its old agility lets it try to dodge your ranged attacks.
+Health: 100 / 200 (radiation zone)</name>
+</text>
+
+<text>
+	<id>622</id>
+	<name>Infected Drill Instructor
+The virus kept his strength and agility, and he tries to dodge your ranged attacks.
+Health: 120 / 240 (radiation zone)</name>
+</text>
+
+<text>
+	<id>623</id>
+	<name>Smoker
+This repulsive infected has an extremely long tongue and tries to drag in any creature it sees.
+Health: 100 / 200 (radiation zone)</name>
+</text>
+
+<text>
+	<id>624</id>
+	<name>Infected Grenadier
+This infected still carries several unused grenades; attack it the right way and keep your distance.
+Health: 100 / 200 (radiation zone)</name>
+</text>
+
+<text>
+	<id>625</id>
+	<name>Armed Gorka
+A well-equipped infected that kept the instinct to shoot; it fires bursts at any living thing it sees.
+Health: 175 / 350 (radiation zone)</name>
+</text>
+
+<text>
+	<id>626</id>
+	<name>Heavy Armor Infected
+A well-equipped infected; the heavy armor it wore in life now protects it extremely well.
+Health: none / 1000 (radiation zone)</name>
+</text>
+
+<text>
+	<id>627</id>
+	<name>Witch
+A seemingly harmless infected, sitting on the ground and crying non-stop. Better not disturb her...
+Health: 500 / 1000 (radiation zone)</name>
+</text>
+
+<text>
+	<id>628</id>
+	<name>Irradiated Infected
+Long exposure to radiation mutated it horribly: more lethal and faster.
+Health: none / 500 (radiation zone)</name>
+</text>
+
+<text>
+	<id>629</id>
+	<name>Infected Researcher
+A scientist who tried to find a cure; infected, he injected a failed cure and mutated horribly.
+Health: none / 1000 (radiation zone)</name>
+</text>
+
+<text>
+	<id>630</id>
+	<name>Wrecker
+One of this terrifying infected's limbs has withered away, replaced by a huge, powerful claw.
+Health: none / 1500 (radiation zone)</name>
+</text>
+
+<text>
+	<id>631</id>
+	<name>Tank
+An extremely terrifying infected; the virus hugely strengthened its body and power. Fighting it up close may be a foolish choice.
+Health: 2000 / 4000 (radiation zone)</name>
+</text>
+
+<text>
+	<id>632</id>
+	<name>Survivors
+Neutral survivors: won't attack you on their own and can trade with you
+Hostile survivors: lone wolves of the apocalypse who attack every survivor
+Friendly survivors: will never attack you and want to survive with you
+Health: 100</name>
+</text>
+
+<text>
+	<id>633</id>
+	<name>Black Bandit
+Dangerous men who move in groups in the apocalypse; well armed, they try to attack other survivors.
+Health: 110</name>
+</text>
+
+<text>
+	<id>634</id>
+	<name>Gorka Black Bandit
+A senior unit of the black bandits, better equipped and more threatening.
+Health: 250</name>
+</text>
+
+<text>
+	<id>635</id>
+	<name>Hazmat Black Bandit
+The black bandits' expedition team in the radiation zones; very well armed and extremely dangerous.
+Health: 150</name>
+</text>
+
+<text>
+	<id>636</id>
+	<name>Altyn Black Bandit
+The best-armored black bandits, with an extremely strong urge to attack.
+Health: 400</name>
+</text>
+
+<text>
+	<id>637</id>
+	<name>Army
+The top neutral faction unit; it can give you better trades and shelter.
+Health: 300</name>
+</text>
+
+<text>
+	<id>638</id>
+	<name>Heavy Armor Rebel
+One of the strongest hostile faction units, with fine weapons and the strongest armor.
+Health: 600</name>
+</text>
+
+<text>
+	<id>639</id>
+	<name>Ghillie Rebel
+One of the strongest hostile faction units, extremely stealthy and aggressive.
+Health: 300</name>
+</text>
+
+
+
+
+<text>
+	<id>645</id>
+	<name>Casual Modes:</name>
+</text>
+
+<text>
+	<id>646</id>
+	<name>Breach</name>
+</text>
+
+<text>
+	<id>647</id>
+	<name>Are you sure you want to exit the game?
+Progress in this mode is not saved</name>
+</text>
+
+<text>
+	<id>648</id>
+	<name>No map in this mode</name>
+</text>
+
+<text>
+	<id>649</id>
+	<name>Breach</name>
+</text>
+
+<text>
+	<id>650</id>
+	<name>Tutorial</name>
+</text>
+
+<text>
+	<id>651</id>
+	<name>You can repair this boat with logs to go to the next island. Use an axe to chop down a tree and get logs.</name>
+</text>
+
+<text>
+	<id>652</id>
+	<name>There seem to be some supplies here. Get closer to pick them up.</name>
+</text>
+
+<text>
+	<id>653</id>
+	<name>You can check your items in the inventory.</name>
+</text>
+
+<text>
+	<id>654</id>
+	<name>This is your hotbar. It's usable even without equipment slots. Tap to select an item.</name>
+</text>
+
+<text>
+	<id>655</id>
+	<name>Welcome, survivor. You are stranded on a small island. Your only way to other islands is to find a boat or bridge on the east coast.</name>
+</text>
+
+<text>
+	<id>656</id>
+	<name>Tap or drag to move your character.</name>
+</text>
+
+<text>
+	<id>657</id>
+	<name>Use the virtual stick to move.</name>
+</text>
+
+<text>
+	<id>658</id>
+	<name>Choose your preferred movement method. You can change it anytime in settings.</name>
+</text>
+
+<text>
+	<id>659</id>
+	<name>As you kill enemies and play longer, you gain experience points. You can use XP to unlock new skills.</name>
+</text>
+
+<text>
+	<id>660</id>
+	<name>Select a skill to invest points and learn it. Each skill has two levels.</name>
+</text>
+
+<text>
+	<id>661</id>
+	<name>Press the interact button to pick up items or interact.</name>
+</text>
+
+<text>
+	<id>662</id>
+	<name>Now you have a ranged weapon. Equipping it automatically aims. Press the fire button to shoot.</name>
+</text>
+
+<text>
+	<id>663</id>
+	<name>When you have the appropriate ammo, press the reload button to reload.</name>
+</text>
+
+<text>
+	<id>664</id>
+	<name>Switch between melee and ranged weapons. Order: Melee -&gt; Primary -&gt; Secondary.</name>
+</text>
+
+<text>
+	<id>665</id>
+	<name>You are bleeding.
+Find a bandage or tear your T-shirt into rags to bandage.</name>
+</text>
+
+<text>
+	<id>666</id>
+	<name>Your health is empty. In the tutorial, you will be healed to full to continue.</name>
+</text>
+
+<text>
+	<id>667</id>
+	<name>You can drag items to organize your inventory.</name>
+</text>
+
+<text>
+	<id>668</id>
+	<name>That's a gun. Firearms can usually be found at military bases and gun stores.</name>
+</text>
+
+<text>
+	<id>669</id>
+	<name>There's an infected ahead. Your character will attack automatically when close.</name>
+</text>
+
+<text>
+	<id>670</id>
+	<name>That's a wolf. Often appears in packs, quite dangerous.</name>
+</text>
+
+<text>
+	<id>671</id>
+	<name>That's a water pump. You can drink directly from it or fill containers.</name>
+</text>
+
+<text>
+	<id>672</id>
+	<name>That's a wrecked car. You can search the trunk for supplies.</name>
+</text>
+
+<text>
+	<id>673</id>
+	<name>You can hunt deer and use a knife to get venison.</name>
+</text>
+
+<text>
+	<id>674</id>
+	<name>You can hunt rabbits and use a knife to get rabbit meat.</name>
+</text>
+
+<text>
+	<id>675</id>
+	<name>You can look around and pick berries from some bushes.</name>
+</text>
+
+<text>
+	<id>676</id>
+	<name>Do you want to enter the irradiated submarine?</name>
+</text>
+
+<text>
+	<id>677</id>
+	<name>Do you want to leave the irradiated submarine?</name>
+</text>
+
+<text>
+	<id>678</id>
+	<name>Island B</name>
+</text>
+
+<text>
+	<id>679</id>
+	<name>Island C</name>
+</text>
+
+
+
+<text>
+	<id>701</id>
+	<name>UAZ light off-roader
+Can be reinforced (when reinforced, collisions cost no durability)
+Durability: 800
+Fuel tank: 150
+Speed: 225</name>
+</text>
+
+<text>
+	<id>702</id>
+	<name>Volga sedan
+Can be reinforced (when reinforced, collisions cost no durability)
+Durability: 550
+Fuel tank: 100
+Speed: 275</name>
+</text>
+
+<text>
+	<id>703</id>
+	<name>Humvee military vehicle
+Can be reinforced (when reinforced, collisions cost no durability)
+Durability: 800
+Fuel tank: 150
+Speed: 275</name>
+</text>
+
+<text>
+	<id>704</id>
+	<name>V3S truck
+Can be reinforced (when reinforced, collisions cost no durability), ramming damage +50%
+Durability: 800
+Fuel tank: 300
+Speed: 175</name>
+</text>
+
+<text>
+	<id>705</id>
+	<name>BRDM-2 amphibious armored car
+Can't be reinforced; collisions cost no durability; reduced bullet damage
+Durability: 800
+Fuel tank: 200
+Speed: 250</name>
+</text>
+
+<text>
+	<id>706</id>
+	<name>Ural M62 heavy motorcycle
+Durability: none
+Fuel tank: 100
+Speed: 300</name>
+</text>
+
+
+</list>
